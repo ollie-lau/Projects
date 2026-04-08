@@ -1,0 +1,3237 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 43 /Kids [5 0 R 7 0 R 9 0 R 11 0 R 13 0 R 15 0 R 17 0 R 19 0 R 21 0 R 23 0 R 25 0 R 27 0 R 29 0 R 31 0 R 33 0 R 35 0 R 37 0 R 39 0 R 41 0 R 43 0 R 45 0 R 47 0 R 49 0 R 51 0 R 53 0 R 55 0 R 57 0 R 59 0 R 61 0 R 63 0 R 65 0 R 67 0 R 69 0 R 71 0 R 73 0 R 75 0 R 77 0 R 79 0 R 81 0 R 83 0 R 85 0 R 87 0 R 89 0 R] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Length 3492 >>
+stream
+BT
+/F1 10 Tf
+45 784 Td
+12 TL
+(Hike 1: Light to Light Walk) Tj
+T* () Tj
+T* (Find the best route geometry you can for this Australian multi-day hike. Prioritise) Tj
+T* (official park or trail sources first. If an official GPX, KML, GeoJSON, map guide, camp) Tj
+T* (sequence, daily stage plan, route description, huts, beaches, passes, camps, or) Tj
+T* (trailheads exist, use them. If exact downloadable geometry does not exist, reconstruct) Tj
+T* (the route from the most authoritative sources you can find.) Tj
+T* () Tj
+T* (Use this process:) Tj
+T* (1. Identify the exact named start location and exact named finish location for the walk.) Tj
+T* (2. Find the exact start and finish coordinates from official or highly authoritative) Tj
+T* (sources whenever possible.) Tj
+T* (3. Find intermediate waypoint-style coordinates or named locations along the walk in) Tj
+T* (hiking order.) Tj
+T* (4. Build the route by connecting those real points along the actual walking corridor.) Tj
+T* (5. Prefer exact route anchors and official waypoint locations over broad visual) Tj
+T* (approximation.) Tj
+T* () Tj
+T* (Before returning the answer, do an internal quality check:) Tj
+T* (- confirm the route truly starts at the named start location) Tj
+T* (- confirm the route truly ends at the named finish location) Tj
+T* (- confirm the line follows the intended coast, ridge, valley, or track corridor rather) Tj
+T* (than a broad shortcut) Tj
+T* (- if the route still looks like a rough corridor, refine it before answering) Tj
+T* () Tj
+T* (Return JSON only in exactly this shape:) Tj
+T* () Tj
+T* ({) Tj
+T* (  "id": "same hike id",) Tj
+T* (  "verified_start": "name of exact start place used",) Tj
+T* (  "verified_finish": "name of exact finish place used",) Tj
+T* (  "route_quality": "short description like Official GPX-derived or Estimated from) Tj
+T* (  official itinerary",) Tj
+T* (  "route_source": "main source url",) Tj
+T* (  "supporting_sources": ["url1", "url2"],) Tj
+T* (  "route_notes": "1-2 sentence explanation of how the route was built",) Tj
+T* (  "route": [[lat, lng], [lat, lng], [lat, lng]]) Tj
+T* (}) Tj
+T* () Tj
+T* (Rules:) Tj
+T* (- The id must exactly match the hike id.) Tj
+T* (- The route must be in hiking order from start to finish.) Tj
+T* (- Aim for about one point every 500 m.) Tj
+T* (- Start by locking the exact start and finish points before shaping the middle of the) Tj
+T* (route.) Tj
+T* (- The first route coordinate must be the verified start point, you need to get this) Tj
+T* (point exactly on or you will have fucked up the entire route and i would be very) Tj
+T* (disappointed and have to go back in a prompt you.) Tj
+T* (- The last route coordinate must also be exactly on point or ill also kill you.) Tj
+T* (- The route must pass through real named intermediate locations in the correct order) Tj
+T* (whenever those are known.) Tj
+T* (- In route_notes, explicitly state the exact named start used and the exact named finish) Tj
+T* (used.) Tj
+T* (- In route_notes, explicitly state the key intermediate named locations used to shape) Tj
+T* (the route.) Tj
+T* (- Prefer many smaller shape-following segments over a few broad diagonal segments.) Tj
+T* (- Do not smooth over major bends, headlands, beaches, ridgelines, or obvious turns in) Tj
+T* (the route.) Tj
+T* (- Do not guess a broad corridor if the exact endpoints are known.) Tj
+T* (- Use official waypoint-style coordinates if they exist.) Tj
+T* (- Keep the route aligned to the actual walking corridor.) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Length 3115 >>
+stream
+BT
+/F1 10 Tf
+45 784 Td
+12 TL
+(- If exact endpoints are known but the returned first or last coordinate does not match) Tj
+T* (them closely, revise the route before answering.) Tj
+T* (- Do not return markdown.) Tj
+T* (- Do not wrap the JSON in backticks.) Tj
+T* () Tj
+T* (Here is the hike:) Tj
+T* (Extra accuracy notes for this hike:) Tj
+T* (- The route should hug the visible coastline very closely rather than drifting inland.) Tj
+T* (- Avoid broad smoothing through the middle of the walk; keep the line following the) Tj
+T* (coastal corridor.) Tj
+T* (- Do not create a loop or hook around the Green Cape end.) Tj
+T* (- The southern end should finish cleanly at Green Cape without doubling back.) Tj
+T* (- If you must estimate, prefer matching the visible coast shape over drawing a) Tj
+T* (simplified arc.) Tj
+T* () Tj
+T* ({) Tj
+T* (  "id": "light-to-light-walk",) Tj
+T* (  "name": "Light to Light Walk",) Tj
+T* (  "state": "NSW",) Tj
+T* (  "days_min": 3,) Tj
+T* (  "days_max": 3,) Tj
+T* (  "distance_km": 32,) Tj
+T* (  "lat": -37.199,) Tj
+T* (  "lng": 149.985,) Tj
+T* (  "location": "Ben Boyd National Park, Sapphire Coast",) Tj
+T* (  "region": "South Coast",) Tj
+T* (  "description": "A coastal multi-day walk between Boyds Tower and Green Cape with) Tj
+T* (  beachside camping platforms.",) Tj
+T* (  "source":) Tj
+T* (  "https://www.nationalparks.nsw.gov.au/things-to-do/walking-tracks/light-to-light-walk") Tj
+T* (}) Tj
+T* () Tj
+T* (can you insert it in my code for me on one line.) Tj
+T* () Tj
+T* (----------------------------------------------------------------------------------------) Tj
+T* () Tj
+T* (Hike 2: Murramarang South Coast Walk) Tj
+T* () Tj
+T* (Find the best route geometry you can for this Australian multi-day hike. Prioritise) Tj
+T* (official park or trail sources first. If an official GPX, KML, GeoJSON, map guide, camp) Tj
+T* (sequence, daily stage plan, route description, huts, beaches, passes, camps, or) Tj
+T* (trailheads exist, use them. If exact downloadable geometry does not exist, reconstruct) Tj
+T* (the route from the most authoritative sources you can find.) Tj
+T* () Tj
+T* (Use this process:) Tj
+T* (1. Identify the exact named start location and exact named finish location for the walk.) Tj
+T* (2. Find the exact start and finish coordinates from official or highly authoritative) Tj
+T* (sources whenever possible.) Tj
+T* (3. Find intermediate waypoint-style coordinates or named locations along the walk in) Tj
+T* (hiking order.) Tj
+T* (4. Build the route by connecting those real points along the actual walking corridor.) Tj
+T* (5. Prefer exact route anchors and official waypoint locations over broad visual) Tj
+T* (approximation.) Tj
+T* () Tj
+T* (Before returning the answer, do an internal quality check:) Tj
+T* (- confirm the route truly starts at the named start location) Tj
+T* (- confirm the route truly ends at the named finish location) Tj
+T* (- confirm the line follows the intended coast, ridge, valley, or track corridor rather) Tj
+T* (than a broad shortcut) Tj
+T* (- if the route still looks like a rough corridor, refine it before answering) Tj
+T* () Tj
+ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 6 0 R >>
+endobj
+8 0 obj
+<< /Length 3142 >>
+stream
+BT
+/F1 10 Tf
+45 784 Td
+12 TL
+(Return JSON only in exactly this shape:) Tj
+T* () Tj
+T* ({) Tj
+T* (  "id": "same hike id",) Tj
+T* (  "verified_start": "name of exact start place used",) Tj
+T* (  "verified_finish": "name of exact finish place used",) Tj
+T* (  "route_quality": "short description like Official GPX-derived or Estimated from) Tj
+T* (  official itinerary",) Tj
+T* (  "route_source": "main source url",) Tj
+T* (  "supporting_sources": ["url1", "url2"],) Tj
+T* (  "route_notes": "1-2 sentence explanation of how the route was built",) Tj
+T* (  "route": [[lat, lng], [lat, lng], [lat, lng]]) Tj
+T* (}) Tj
+T* () Tj
+T* (Rules:) Tj
+T* (- The id must exactly match the hike id.) Tj
+T* (- The route must be in hiking order from start to finish.) Tj
+T* (- Aim for about one point every 500 m.) Tj
+T* (- Start by locking the exact start and finish points before shaping the middle of the) Tj
+T* (route.) Tj
+T* (- The first route coordinate must be the verified start point, you need to get this) Tj
+T* (point exactly on or you will have fucked up the entire route and i would be very) Tj
+T* (disappointed and have to go back in a prompt you.) Tj
+T* (- The last route coordinate must also be exactly on point or ill also kill you.) Tj
+T* (- The route must pass through real named intermediate locations in the correct order) Tj
+T* (whenever those are known.) Tj
+T* (- In route_notes, explicitly state the exact named start used and the exact named finish) Tj
+T* (used.) Tj
+T* (- In route_notes, explicitly state the key intermediate named locations used to shape) Tj
+T* (the route.) Tj
+T* (- Prefer many smaller shape-following segments over a few broad diagonal segments.) Tj
+T* (- Do not smooth over major bends, headlands, beaches, ridgelines, or obvious turns in) Tj
+T* (the route.) Tj
+T* (- Do not guess a broad corridor if the exact endpoints are known.) Tj
+T* (- Use official waypoint-style coordinates if they exist.) Tj
+T* (- Keep the route aligned to the actual walking corridor.) Tj
+T* (- If exact endpoints are known but the returned first or last coordinate does not match) Tj
+T* (them closely, revise the route before answering.) Tj
+T* (- Do not return markdown.) Tj
+T* (- Do not wrap the JSON in backticks.) Tj
+T* () Tj
+T* (Here is the hike:) Tj
+T* (Extra accuracy notes for this hike:) Tj
+T* (- The start at Pretty Beach should be exact.) Tj
+T* (- The finish at Maloneys Beach should be exact.) Tj
+T* (- The route should stay on the visible coastal corridor rather than cutting inland.) Tj
+T* (- Try to match the red reference line closely through Pebbly Beach, Depot Beach, South) Tj
+T* (Durras, Oaky Beach, North Head, and Maloneys Beach.) Tj
+T* (- Prefer following the beach and headland shape over drawing a simplified diagonal line.) Tj
+T* (- If you must estimate, keep most intermediate points close to the visible coast) Tj
+T* (alignment.) Tj
+T* () Tj
+T* ({) Tj
+T* (  "id": "murramarang-south-coast-walk",) Tj
+T* (  "name": "Murramarang South Coast Walk",) Tj
+T* (  "state": "NSW",) Tj
+T* (  "days_min": 3,) Tj
+T* (  "days_max": 3,) Tj
+T* (  "distance_km": 34,) Tj
+T* (  "lat": -35.584,) Tj
+T* (  "lng": 150.314,) Tj
+ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 8 0 R >>
+endobj
+10 0 obj
+<< /Length 3290 >>
+stream
+BT
+/F1 10 Tf
+45 784 Td
+12 TL
+(  "location": "Murramarang National Park",) Tj
+T* (  "region": "South Coast",) Tj
+T* (  "description": "A coastal walk through spotted gum forest, beaches and headlands from) Tj
+T* (  Pretty Beach to Maloneys Beach.",) Tj
+T* (  "source":) Tj
+T* (  "https://www.nationalparks.nsw.gov.au/things-to-do/walking-tracks/murramarang-south-coast-walk/visitor-info") Tj
+T* (}) Tj
+T* () Tj
+T* (can you insert it in my code for me on one line.) Tj
+T* () Tj
+T* (----------------------------------------------------------------------------------------) Tj
+T* () Tj
+T* (Hike 3: Tomaree Coastal Walk) Tj
+T* () Tj
+T* (Find the best route geometry you can for this Australian multi-day hike. Prioritise) Tj
+T* (official park or trail sources first. If an official GPX, KML, GeoJSON, map guide, camp) Tj
+T* (sequence, daily stage plan, route description, huts, beaches, passes, camps, or) Tj
+T* (trailheads exist, use them. If exact downloadable geometry does not exist, reconstruct) Tj
+T* (the route from the most authoritative sources you can find.) Tj
+T* () Tj
+T* (Use this process:) Tj
+T* (1. Identify the exact named start location and exact named finish location for the walk.) Tj
+T* (2. Find the exact start and finish coordinates from official or highly authoritative) Tj
+T* (sources whenever possible.) Tj
+T* (3. Find intermediate waypoint-style coordinates or named locations along the walk in) Tj
+T* (hiking order.) Tj
+T* (4. Build the route by connecting those real points along the actual walking corridor.) Tj
+T* (5. Prefer exact route anchors and official waypoint locations over broad visual) Tj
+T* (approximation.) Tj
+T* () Tj
+T* (Before returning the answer, do an internal quality check:) Tj
+T* (- confirm the route truly starts at the named start location) Tj
+T* (- confirm the route truly ends at the named finish location) Tj
+T* (- confirm the line follows the intended coast, ridge, valley, or track corridor rather) Tj
+T* (than a broad shortcut) Tj
+T* (- if the route still looks like a rough corridor, refine it before answering) Tj
+T* () Tj
+T* (Return JSON only in exactly this shape:) Tj
+T* () Tj
+T* ({) Tj
+T* (  "id": "same hike id",) Tj
+T* (  "verified_start": "name of exact start place used",) Tj
+T* (  "verified_finish": "name of exact finish place used",) Tj
+T* (  "route_quality": "short description like Official GPX-derived or Estimated from) Tj
+T* (  official itinerary",) Tj
+T* (  "route_source": "main source url",) Tj
+T* (  "supporting_sources": ["url1", "url2"],) Tj
+T* (  "route_notes": "1-2 sentence explanation of how the route was built",) Tj
+T* (  "route": [[lat, lng], [lat, lng], [lat, lng]]) Tj
+T* (}) Tj
+T* () Tj
+T* (Rules:) Tj
+T* (- The id must exactly match the hike id.) Tj
+T* (- The route must be in hiking order from start to finish.) Tj
+T* (- Aim for about one point every 500 m.) Tj
+T* (- Start by locking the exact start and finish points before shaping the middle of the) Tj
+T* (route.) Tj
+T* (- The first route coordinate must be the verified start point, you need to get this) Tj
+T* (point exactly on or you will have fucked up the entire route and i would be very) Tj
+T* (disappointed and have to go back in a prompt you.) Tj
+T* (- The last route coordinate must also be exactly on point or ill also kill you.) Tj
+ET
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 10 0 R >>
+endobj
+12 0 obj
+<< /Length 3178 >>
+stream
+BT
+/F1 10 Tf
+45 784 Td
+12 TL
+(- The route must pass through real named intermediate locations in the correct order) Tj
+T* (whenever those are known.) Tj
+T* (- In route_notes, explicitly state the exact named start used and the exact named finish) Tj
+T* (used.) Tj
+T* (- In route_notes, explicitly state the key intermediate named locations used to shape) Tj
+T* (the route.) Tj
+T* (- Prefer many smaller shape-following segments over a few broad diagonal segments.) Tj
+T* (- Do not smooth over major bends, headlands, beaches, ridgelines, or obvious turns in) Tj
+T* (the route.) Tj
+T* (- Do not guess a broad corridor if the exact endpoints are known.) Tj
+T* (- Use official waypoint-style coordinates if they exist.) Tj
+T* (- Keep the route aligned to the actual walking corridor.) Tj
+T* (- If exact endpoints are known but the returned first or last coordinate does not match) Tj
+T* (them closely, revise the route before answering.) Tj
+T* (- Do not return markdown.) Tj
+T* (- Do not wrap the JSON in backticks.) Tj
+T* () Tj
+T* (Here is the hike:) Tj
+T* (Extra accuracy notes for this hike:) Tj
+T* (- The start at Tomaree Head should be exact.) Tj
+T* (- The finish at Birubi Point should be exact.) Tj
+T* (- The route should stay on the visible coastal corridor rather than cutting across town) Tj
+T* (or inland.) Tj
+T* (- Try to match the coastal sequence through Zenith Beach, Box Beach, Fingal Beach, One) Tj
+T* (Mile Beach, and Birubi Point.) Tj
+T* (- Prefer following the beach and headland shape over drawing a simplified shortcut arc.) Tj
+T* (- If exact start or finish points are known, the first and last coordinates must match) Tj
+T* (them very closely.) Tj
+T* () Tj
+T* ({) Tj
+T* (  "id": "tomaree-coastal-walk",) Tj
+T* (  "name": "Tomaree Coastal Walk",) Tj
+T* (  "state": "NSW",) Tj
+T* (  "days_min": 3,) Tj
+T* (  "days_max": 3,) Tj
+T* (  "distance_km": 27,) Tj
+T* (  "lat": -32.721,) Tj
+T* (  "lng": 152.143,) Tj
+T* (  "location": "Tomaree National Park, Port Stephens",) Tj
+T* (  "region": "North Coast",) Tj
+T* (  "description": "A relaxed 3-day self-guided version of the Tomaree Coastal Walk from) Tj
+T* (  Tomaree Head to Birubi Point.",) Tj
+T* (  "source":) Tj
+T* (  "https://www.nationalparks.nsw.gov.au/things-to-do/experiences/tomaree-coastal-walk") Tj
+T* (}) Tj
+T* () Tj
+T* (can you insert it in my code for me on one line.) Tj
+T* () Tj
+T* (----------------------------------------------------------------------------------------) Tj
+T* () Tj
+T* (Hike 4: Snowies Alpine Walk) Tj
+T* () Tj
+T* (Find the best route geometry you can for this Australian multi-day hike. Prioritise) Tj
+T* (official park or trail sources first. If an official GPX, KML, GeoJSON, map guide, camp) Tj
+T* (sequence, daily stage plan, route description, huts, beaches, passes, camps, or) Tj
+T* (trailheads exist, use them. If exact downloadable geometry does not exist, reconstruct) Tj
+T* (the route from the most authoritative sources you can find.) Tj
+T* () Tj
+T* (Use this process:) Tj
+T* (1. Identify the exact named start location and exact named finish location for the walk.) Tj
+T* (2. Find the exact start and finish coordinates from official or highly authoritative) Tj
+ET
+endstream
+endobj
+13 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 12 0 R >>
+endobj
+14 0 obj
+<< /Length 3191 >>
+stream
+BT
+/F1 10 Tf
+45 784 Td
+12 TL
+(sources whenever possible.) Tj
+T* (3. Find intermediate waypoint-style coordinates or named locations along the walk in) Tj
+T* (hiking order.) Tj
+T* (4. Build the route by connecting those real points along the actual walking corridor.) Tj
+T* (5. Prefer exact route anchors and official waypoint locations over broad visual) Tj
+T* (approximation.) Tj
+T* () Tj
+T* (Before returning the answer, do an internal quality check:) Tj
+T* (- confirm the route truly starts at the named start location) Tj
+T* (- confirm the route truly ends at the named finish location) Tj
+T* (- confirm the line follows the intended coast, ridge, valley, or track corridor rather) Tj
+T* (than a broad shortcut) Tj
+T* (- if the route still looks like a rough corridor, refine it before answering) Tj
+T* () Tj
+T* (Return JSON only in exactly this shape:) Tj
+T* () Tj
+T* ({) Tj
+T* (  "id": "same hike id",) Tj
+T* (  "verified_start": "name of exact start place used",) Tj
+T* (  "verified_finish": "name of exact finish place used",) Tj
+T* (  "route_quality": "short description like Official GPX-derived or Estimated from) Tj
+T* (  official itinerary",) Tj
+T* (  "route_source": "main source url",) Tj
+T* (  "supporting_sources": ["url1", "url2"],) Tj
+T* (  "route_notes": "1-2 sentence explanation of how the route was built",) Tj
+T* (  "route": [[lat, lng], [lat, lng], [lat, lng]]) Tj
+T* (}) Tj
+T* () Tj
+T* (Rules:) Tj
+T* (- The id must exactly match the hike id.) Tj
+T* (- The route must be in hiking order from start to finish.) Tj
+T* (- Aim for about one point every 500 m.) Tj
+T* (- Start by locking the exact start and finish points before shaping the middle of the) Tj
+T* (route.) Tj
+T* (- The first route coordinate must be the verified start point, you need to get this) Tj
+T* (point exactly on or you will have fucked up the entire route and i would be very) Tj
+T* (disappointed and have to go back in a prompt you.) Tj
+T* (- The last route coordinate must also be exactly on point or ill also kill you.) Tj
+T* (- The route must pass through real named intermediate locations in the correct order) Tj
+T* (whenever those are known.) Tj
+T* (- In route_notes, explicitly state the exact named start used and the exact named finish) Tj
+T* (used.) Tj
+T* (- In route_notes, explicitly state the key intermediate named locations used to shape) Tj
+T* (the route.) Tj
+T* (- Prefer many smaller shape-following segments over a few broad diagonal segments.) Tj
+T* (- Do not smooth over major bends, headlands, beaches, ridgelines, or obvious turns in) Tj
+T* (the route.) Tj
+T* (- Do not guess a broad corridor if the exact endpoints are known.) Tj
+T* (- Use official waypoint-style coordinates if they exist.) Tj
+T* (- Keep the route aligned to the actual walking corridor.) Tj
+T* (- If exact endpoints are known but the returned first or last coordinate does not match) Tj
+T* (them closely, revise the route before answering.) Tj
+T* (- Do not return markdown.) Tj
+T* (- Do not wrap the JSON in backticks.) Tj
+T* () Tj
+T* (Here is the hike:) Tj
+T* ({) Tj
+T* (  "id": "snowies-alpine-walk",) Tj
+T* (  "name": "Snowies Alpine Walk",) Tj
+T* (  "state": "NSW",) Tj
+T* (  "days_min": 4,) Tj
+ET
+endstream
+endobj
+15 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 14 0 R >>
+endobj
+16 0 obj
+<< /Length 3031 >>
+stream
+BT
+/F1 10 Tf
+45 784 Td
+12 TL
+(  "days_max": 4,) Tj
+T* (  "distance_km": 56,) Tj
+T* (  "lat": -36.449,) Tj
+T* (  "lng": 148.407,) Tj
+T* (  "location": "Kosciuszko National Park",) Tj
+T* (  "region": "Snowy Mountains",) Tj
+T* (  "description": "A 4-day self-guided alpine walk linking Guthega, Perisher Valley and) Tj
+T* (  Charlotte Pass.",) Tj
+T* (  "source":) Tj
+T* (  "https://www.nationalparks.nsw.gov.au/things-to-do/experiences/snowies-alpine-walk") Tj
+T* (}) Tj
+T* () Tj
+T* (can you insert it in my code for me on one line.) Tj
+T* () Tj
+T* (----------------------------------------------------------------------------------------) Tj
+T* () Tj
+T* (Hike 5: Gidjuum Gulganyi Walk) Tj
+T* () Tj
+T* (Find the best route geometry you can for this Australian multi-day hike. Prioritise) Tj
+T* (official park or trail sources first. If an official GPX, KML, GeoJSON, map guide, camp) Tj
+T* (sequence, daily stage plan, route description, huts, beaches, passes, camps, or) Tj
+T* (trailheads exist, use them. If exact downloadable geometry does not exist, reconstruct) Tj
+T* (the route from the most authoritative sources you can find.) Tj
+T* () Tj
+T* (Use this process:) Tj
+T* (1. Identify the exact named start location and exact named finish location for the walk.) Tj
+T* (2. Find the exact start and finish coordinates from official or highly authoritative) Tj
+T* (sources whenever possible.) Tj
+T* (3. Find intermediate waypoint-style coordinates or named locations along the walk in) Tj
+T* (hiking order.) Tj
+T* (4. Build the route by connecting those real points along the actual walking corridor.) Tj
+T* (5. Prefer exact route anchors and official waypoint locations over broad visual) Tj
+T* (approximation.) Tj
+T* () Tj
+T* (Before returning the answer, do an internal quality check:) Tj
+T* (- confirm the route truly starts at the named start location) Tj
+T* (- confirm the route truly ends at the named finish location) Tj
+T* (- confirm the line follows the intended coast, ridge, valley, or track corridor rather) Tj
+T* (than a broad shortcut) Tj
+T* (- if the route still looks like a rough corridor, refine it before answering) Tj
+T* () Tj
+T* (Return JSON only in exactly this shape:) Tj
+T* () Tj
+T* ({) Tj
+T* (  "id": "same hike id",) Tj
+T* (  "verified_start": "name of exact start place used",) Tj
+T* (  "verified_finish": "name of exact finish place used",) Tj
+T* (  "route_quality": "short description like Official GPX-derived or Estimated from) Tj
+T* (  official itinerary",) Tj
+T* (  "route_source": "main source url",) Tj
+T* (  "supporting_sources": ["url1", "url2"],) Tj
+T* (  "route_notes": "1-2 sentence explanation of how the route was built",) Tj
+T* (  "route": [[lat, lng], [lat, lng], [lat, lng]]) Tj
+T* (}) Tj
+T* () Tj
+T* (Rules:) Tj
+T* (- The id must exactly match the hike id.) Tj
+T* (- The route must be in hiking order from start to finish.) Tj
+T* (- Aim for about one point every 500 m.) Tj
+T* (- Start by locking the exact start and finish points before shaping the middle of the) Tj
+T* (route.) Tj
+ET
+endstream
+endobj
+17 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 16 0 R >>
+endobj
+18 0 obj
+<< /Length 3231 >>
+stream
+BT
+/F1 10 Tf
+45 784 Td
+12 TL
+(- The first route coordinate must be the verified start point, you need to get this) Tj
+T* (point exactly on or you will have fucked up the entire route and i would be very) Tj
+T* (disappointed and have to go back in a prompt you.) Tj
+T* (- The last route coordinate must also be exactly on point or ill also kill you.) Tj
+T* (- The route must pass through real named intermediate locations in the correct order) Tj
+T* (whenever those are known.) Tj
+T* (- In route_notes, explicitly state the exact named start used and the exact named finish) Tj
+T* (used.) Tj
+T* (- In route_notes, explicitly state the key intermediate named locations used to shape) Tj
+T* (the route.) Tj
+T* (- Prefer many smaller shape-following segments over a few broad diagonal segments.) Tj
+T* (- Do not smooth over major bends, headlands, beaches, ridgelines, or obvious turns in) Tj
+T* (the route.) Tj
+T* (- Do not guess a broad corridor if the exact endpoints are known.) Tj
+T* (- Use official waypoint-style coordinates if they exist.) Tj
+T* (- Keep the route aligned to the actual walking corridor.) Tj
+T* (- If exact endpoints are known but the returned first or last coordinate does not match) Tj
+T* (them closely, revise the route before answering.) Tj
+T* (- Do not return markdown.) Tj
+T* (- Do not wrap the JSON in backticks.) Tj
+T* () Tj
+T* (Here is the hike:) Tj
+T* ({) Tj
+T* (  "id": "gidjuum-gulganyi-walk",) Tj
+T* (  "name": "Gidjuum Gulganyi Walk",) Tj
+T* (  "state": "NSW",) Tj
+T* (  "days_min": 4,) Tj
+T* (  "days_max": 4,) Tj
+T* (  "distance_km": 42,) Tj
+T* (  "lat": -28.468,) Tj
+T* (  "lng": 153.279,) Tj
+T* (  "location": "Mount Jerusalem National Park",) Tj
+T* (  "region": "Northern Rivers",) Tj
+T* (  "description": "A 4-day rainforest and ridgeline walk through the Tweed caldera) Tj
+T* (  landscapes.",) Tj
+T* (  "source":) Tj
+T* (  "https://www.nationalparks.nsw.gov.au/things-to-do/walking-tracks/gidjuum-gulganyi-walk") Tj
+T* (}) Tj
+T* () Tj
+T* (can you insert it in my code for me on one line.) Tj
+T* () Tj
+T* (----------------------------------------------------------------------------------------) Tj
+T* () Tj
+T* (Hike 6: New England Wilderness Walk) Tj
+T* () Tj
+T* (Find the best route geometry you can for this Australian multi-day hike. Prioritise) Tj
+T* (official park or trail sources first. If an official GPX, KML, GeoJSON, map guide, camp) Tj
+T* (sequence, daily stage plan, route description, huts, beaches, passes, camps, or) Tj
+T* (trailheads exist, use them. If exact downloadable geometry does not exist, reconstruct) Tj
+T* (the route from the most authoritative sources you can find.) Tj
+T* () Tj
+T* (Use this process:) Tj
+T* (1. Identify the exact named start location and exact named finish location for the walk.) Tj
+T* (2. Find the exact start and finish coordinates from official or highly authoritative) Tj
+T* (sources whenever possible.) Tj
+T* (3. Find intermediate waypoint-style coordinates or named locations along the walk in) Tj
+T* (hiking order.) Tj
+T* (4. Build the route by connecting those real points along the actual walking corridor.) Tj
+T* (5. Prefer exact route anchors and official waypoint locations over broad visual) Tj
+T* (approximation.) Tj
+T* () Tj
+ET
+endstream
+endobj
+19 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 18 0 R >>
+endobj
+20 0 obj
+<< /Length 3135 >>
+stream
+BT
+/F1 10 Tf
+45 784 Td
+12 TL
+(Before returning the answer, do an internal quality check:) Tj
+T* (- confirm the route truly starts at the named start location) Tj
+T* (- confirm the route truly ends at the named finish location) Tj
+T* (- confirm the line follows the intended coast, ridge, valley, or track corridor rather) Tj
+T* (than a broad shortcut) Tj
+T* (- if the route still looks like a rough corridor, refine it before answering) Tj
+T* () Tj
+T* (Return JSON only in exactly this shape:) Tj
+T* () Tj
+T* ({) Tj
+T* (  "id": "same hike id",) Tj
+T* (  "verified_start": "name of exact start place used",) Tj
+T* (  "verified_finish": "name of exact finish place used",) Tj
+T* (  "route_quality": "short description like Official GPX-derived or Estimated from) Tj
+T* (  official itinerary",) Tj
+T* (  "route_source": "main source url",) Tj
+T* (  "supporting_sources": ["url1", "url2"],) Tj
+T* (  "route_notes": "1-2 sentence explanation of how the route was built",) Tj
+T* (  "route": [[lat, lng], [lat, lng], [lat, lng]]) Tj
+T* (}) Tj
+T* () Tj
+T* (Rules:) Tj
+T* (- The id must exactly match the hike id.) Tj
+T* (- The route must be in hiking order from start to finish.) Tj
+T* (- Aim for about one point every 500 m.) Tj
+T* (- Start by locking the exact start and finish points before shaping the middle of the) Tj
+T* (route.) Tj
+T* (- The first route coordinate must be the verified start point, you need to get this) Tj
+T* (point exactly on or you will have fucked up the entire route and i would be very) Tj
+T* (disappointed and have to go back in a prompt you.) Tj
+T* (- The last route coordinate must also be exactly on point or ill also kill you.) Tj
+T* (- The route must pass through real named intermediate locations in the correct order) Tj
+T* (whenever those are known.) Tj
+T* (- In route_notes, explicitly state the exact named start used and the exact named finish) Tj
+T* (used.) Tj
+T* (- In route_notes, explicitly state the key intermediate named locations used to shape) Tj
+T* (the route.) Tj
+T* (- Prefer many smaller shape-following segments over a few broad diagonal segments.) Tj
+T* (- Do not smooth over major bends, headlands, beaches, ridgelines, or obvious turns in) Tj
+T* (the route.) Tj
+T* (- Do not guess a broad corridor if the exact endpoints are known.) Tj
+T* (- Use official waypoint-style coordinates if they exist.) Tj
+T* (- Keep the route aligned to the actual walking corridor.) Tj
+T* (- If exact endpoints are known but the returned first or last coordinate does not match) Tj
+T* (them closely, revise the route before answering.) Tj
+T* (- Do not return markdown.) Tj
+T* (- Do not wrap the JSON in backticks.) Tj
+T* () Tj
+T* (Here is the hike:) Tj
+T* ({) Tj
+T* (  "id": "new-england-wilderness-walk",) Tj
+T* (  "name": "New England Wilderness Walk",) Tj
+T* (  "state": "NSW",) Tj
+T* (  "days_min": 3,) Tj
+T* (  "days_max": 3,) Tj
+T* (  "distance_km": 33,) Tj
+T* (  "lat": -30.49,) Tj
+T* (  "lng": 152.423,) Tj
+T* (  "location": "New England National Park",) Tj
+T* (  "region": "North Coast and Country",) Tj
+T* (  "description": "A challenging 3-day route with lookouts, river flats and creek) Tj
+ET
+endstream
+endobj
+21 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 20 0 R >>
+endobj
+22 0 obj
+<< /Length 3318 >>
+stream
+BT
+/F1 10 Tf
+45 784 Td
+12 TL
+(  crossings in the New England wilderness.",) Tj
+T* (  "source":) Tj
+T* (  "https://www.nationalparks.nsw.gov.au/things-to-do/walking-tracks/new-england-wilderness-walk") Tj
+T* (}) Tj
+T* () Tj
+T* (can you insert it in my code for me on one line.) Tj
+T* () Tj
+T* (----------------------------------------------------------------------------------------) Tj
+T* () Tj
+T* (Hike 7: Ngaro Track) Tj
+T* () Tj
+T* (Find the best route geometry you can for this Australian multi-day hike. Prioritise) Tj
+T* (official park or trail sources first. If an official GPX, KML, GeoJSON, map guide, camp) Tj
+T* (sequence, daily stage plan, route description, huts, beaches, passes, camps, or) Tj
+T* (trailheads exist, use them. If exact downloadable geometry does not exist, reconstruct) Tj
+T* (the route from the most authoritative sources you can find.) Tj
+T* () Tj
+T* (Use this process:) Tj
+T* (1. Identify the exact named start location and exact named finish location for the walk.) Tj
+T* (2. Find the exact start and finish coordinates from official or highly authoritative) Tj
+T* (sources whenever possible.) Tj
+T* (3. Find intermediate waypoint-style coordinates or named locations along the walk in) Tj
+T* (hiking order.) Tj
+T* (4. Build the route by connecting those real points along the actual walking corridor.) Tj
+T* (5. Prefer exact route anchors and official waypoint locations over broad visual) Tj
+T* (approximation.) Tj
+T* () Tj
+T* (Before returning the answer, do an internal quality check:) Tj
+T* (- confirm the route truly starts at the named start location) Tj
+T* (- confirm the route truly ends at the named finish location) Tj
+T* (- confirm the line follows the intended coast, ridge, valley, or track corridor rather) Tj
+T* (than a broad shortcut) Tj
+T* (- if the route still looks like a rough corridor, refine it before answering) Tj
+T* () Tj
+T* (Return JSON only in exactly this shape:) Tj
+T* () Tj
+T* ({) Tj
+T* (  "id": "same hike id",) Tj
+T* (  "verified_start": "name of exact start place used",) Tj
+T* (  "verified_finish": "name of exact finish place used",) Tj
+T* (  "route_quality": "short description like Official GPX-derived or Estimated from) Tj
+T* (  official itinerary",) Tj
+T* (  "route_source": "main source url",) Tj
+T* (  "supporting_sources": ["url1", "url2"],) Tj
+T* (  "route_notes": "1-2 sentence explanation of how the route was built",) Tj
+T* (  "route": [[lat, lng], [lat, lng], [lat, lng]]) Tj
+T* (}) Tj
+T* () Tj
+T* (Rules:) Tj
+T* (- The id must exactly match the hike id.) Tj
+T* (- The route must be in hiking order from start to finish.) Tj
+T* (- Aim for about one point every 500 m.) Tj
+T* (- Start by locking the exact start and finish points before shaping the middle of the) Tj
+T* (route.) Tj
+T* (- The first route coordinate must be the verified start point, you need to get this) Tj
+T* (point exactly on or you will have fucked up the entire route and i would be very) Tj
+T* (disappointed and have to go back in a prompt you.) Tj
+T* (- The last route coordinate must also be exactly on point or ill also kill you.) Tj
+T* (- The route must pass through real named intermediate locations in the correct order) Tj
+T* (whenever those are known.) Tj
+T* (- In route_notes, explicitly state the exact named start used and the exact named finish) Tj
+ET
+endstream
+endobj
+23 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 22 0 R >>
+endobj
+24 0 obj
+<< /Length 3144 >>
+stream
+BT
+/F1 10 Tf
+45 784 Td
+12 TL
+(used.) Tj
+T* (- In route_notes, explicitly state the key intermediate named locations used to shape) Tj
+T* (the route.) Tj
+T* (- Prefer many smaller shape-following segments over a few broad diagonal segments.) Tj
+T* (- Do not smooth over major bends, headlands, beaches, ridgelines, or obvious turns in) Tj
+T* (the route.) Tj
+T* (- Do not guess a broad corridor if the exact endpoints are known.) Tj
+T* (- Use official waypoint-style coordinates if they exist.) Tj
+T* (- Keep the route aligned to the actual walking corridor.) Tj
+T* (- If exact endpoints are known but the returned first or last coordinate does not match) Tj
+T* (them closely, revise the route before answering.) Tj
+T* (- Do not return markdown.) Tj
+T* (- Do not wrap the JSON in backticks.) Tj
+T* () Tj
+T* (Here is the hike:) Tj
+T* ({) Tj
+T* (  "id": "ngaro-track",) Tj
+T* (  "name": "Ngaro Track",) Tj
+T* (  "state": "QLD",) Tj
+T* (  "days_min": 3,) Tj
+T* (  "days_max": 3,) Tj
+T* (  "distance_km": 32,) Tj
+T* (  "lat": -20.183,) Tj
+T* (  "lng": 149.029,) Tj
+T* (  "location": "Whitsunday Island, Whitsunday Islands National Park",) Tj
+T* (  "region": "Whitsundays",) Tj
+T* (  "description": "A 3-day island traverse from Whitehaven Beach to Hill Inlet with two) Tj
+T* (  bespoke campsites.",) Tj
+T* (  "source": "https://parks.qld.gov.au/parks/whitsunday-islands/journeys/ngaro-track") Tj
+T* (}) Tj
+T* () Tj
+T* (can you insert it in my code for me on one line.) Tj
+T* () Tj
+T* (----------------------------------------------------------------------------------------) Tj
+T* () Tj
+T* (Hike 8: Sunshine Coast Hinterland Great Walk) Tj
+T* () Tj
+T* (Find the best route geometry you can for this Australian multi-day hike. Prioritise) Tj
+T* (official park or trail sources first. If an official GPX, KML, GeoJSON, map guide, camp) Tj
+T* (sequence, daily stage plan, route description, huts, beaches, passes, camps, or) Tj
+T* (trailheads exist, use them. If exact downloadable geometry does not exist, reconstruct) Tj
+T* (the route from the most authoritative sources you can find.) Tj
+T* () Tj
+T* (Use this process:) Tj
+T* (1. Identify the exact named start location and exact named finish location for the walk.) Tj
+T* (2. Find the exact start and finish coordinates from official or highly authoritative) Tj
+T* (sources whenever possible.) Tj
+T* (3. Find intermediate waypoint-style coordinates or named locations along the walk in) Tj
+T* (hiking order.) Tj
+T* (4. Build the route by connecting those real points along the actual walking corridor.) Tj
+T* (5. Prefer exact route anchors and official waypoint locations over broad visual) Tj
+T* (approximation.) Tj
+T* () Tj
+T* (Before returning the answer, do an internal quality check:) Tj
+T* (- confirm the route truly starts at the named start location) Tj
+T* (- confirm the route truly ends at the named finish location) Tj
+T* (- confirm the line follows the intended coast, ridge, valley, or track corridor rather) Tj
+T* (than a broad shortcut) Tj
+T* (- if the route still looks like a rough corridor, refine it before answering) Tj
+T* () Tj
+T* (Return JSON only in exactly this shape:) Tj
+ET
+endstream
+endobj
+25 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 24 0 R >>
+endobj
+26 0 obj
+<< /Length 2986 >>
+stream
+BT
+/F1 10 Tf
+45 784 Td
+12 TL
+() Tj
+T* ({) Tj
+T* (  "id": "same hike id",) Tj
+T* (  "verified_start": "name of exact start place used",) Tj
+T* (  "verified_finish": "name of exact finish place used",) Tj
+T* (  "route_quality": "short description like Official GPX-derived or Estimated from) Tj
+T* (  official itinerary",) Tj
+T* (  "route_source": "main source url",) Tj
+T* (  "supporting_sources": ["url1", "url2"],) Tj
+T* (  "route_notes": "1-2 sentence explanation of how the route was built",) Tj
+T* (  "route": [[lat, lng], [lat, lng], [lat, lng]]) Tj
+T* (}) Tj
+T* () Tj
+T* (Rules:) Tj
+T* (- The id must exactly match the hike id.) Tj
+T* (- The route must be in hiking order from start to finish.) Tj
+T* (- Aim for about one point every 500 m.) Tj
+T* (- Start by locking the exact start and finish points before shaping the middle of the) Tj
+T* (route.) Tj
+T* (- The first route coordinate must be the verified start point, you need to get this) Tj
+T* (point exactly on or you will have fucked up the entire route and i would be very) Tj
+T* (disappointed and have to go back in a prompt you.) Tj
+T* (- The last route coordinate must also be exactly on point or ill also kill you.) Tj
+T* (- The route must pass through real named intermediate locations in the correct order) Tj
+T* (whenever those are known.) Tj
+T* (- In route_notes, explicitly state the exact named start used and the exact named finish) Tj
+T* (used.) Tj
+T* (- In route_notes, explicitly state the key intermediate named locations used to shape) Tj
+T* (the route.) Tj
+T* (- Prefer many smaller shape-following segments over a few broad diagonal segments.) Tj
+T* (- Do not smooth over major bends, headlands, beaches, ridgelines, or obvious turns in) Tj
+T* (the route.) Tj
+T* (- Do not guess a broad corridor if the exact endpoints are known.) Tj
+T* (- Use official waypoint-style coordinates if they exist.) Tj
+T* (- Keep the route aligned to the actual walking corridor.) Tj
+T* (- If exact endpoints are known but the returned first or last coordinate does not match) Tj
+T* (them closely, revise the route before answering.) Tj
+T* (- Do not return markdown.) Tj
+T* (- Do not wrap the JSON in backticks.) Tj
+T* () Tj
+T* (Here is the hike:) Tj
+T* ({) Tj
+T* (  "id": "sunshine-coast-hinterland-great-walk",) Tj
+T* (  "name": "Sunshine Coast Hinterland Great Walk",) Tj
+T* (  "state": "QLD",) Tj
+T* (  "days_min": 4,) Tj
+T* (  "days_max": 4,) Tj
+T* (  "distance_km": 58.8,) Tj
+T* (  "lat": -26.705,) Tj
+T* (  "lng": 152.87,) Tj
+T* (  "location": "Blackall Range",) Tj
+T* (  "region": "Sunshine Coast Hinterland",) Tj
+T* (  "description": "A 4-day great walk through Kondalilla, Mapleton Falls and Mapleton) Tj
+T* (  national parks.",) Tj
+T* (  "source": "https://parks.qld.gov.au/parks/great-walks-sunshine-coast/walking") Tj
+T* (}) Tj
+T* () Tj
+T* (can you insert it in my code for me on one line.) Tj
+T* () Tj
+T* (----------------------------------------------------------------------------------------) Tj
+T* () Tj
+ET
+endstream
+endobj
+27 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 26 0 R >>
+endobj
+28 0 obj
+<< /Length 3492 >>
+stream
+BT
+/F1 10 Tf
+45 784 Td
+12 TL
+(Hike 9: Cooloola Great Walk) Tj
+T* () Tj
+T* (Find the best route geometry you can for this Australian multi-day hike. Prioritise) Tj
+T* (official park or trail sources first. If an official GPX, KML, GeoJSON, map guide, camp) Tj
+T* (sequence, daily stage plan, route description, huts, beaches, passes, camps, or) Tj
+T* (trailheads exist, use them. If exact downloadable geometry does not exist, reconstruct) Tj
+T* (the route from the most authoritative sources you can find.) Tj
+T* () Tj
+T* (Use this process:) Tj
+T* (1. Identify the exact named start location and exact named finish location for the walk.) Tj
+T* (2. Find the exact start and finish coordinates from official or highly authoritative) Tj
+T* (sources whenever possible.) Tj
+T* (3. Find intermediate waypoint-style coordinates or named locations along the walk in) Tj
+T* (hiking order.) Tj
+T* (4. Build the route by connecting those real points along the actual walking corridor.) Tj
+T* (5. Prefer exact route anchors and official waypoint locations over broad visual) Tj
+T* (approximation.) Tj
+T* () Tj
+T* (Before returning the answer, do an internal quality check:) Tj
+T* (- confirm the route truly starts at the named start location) Tj
+T* (- confirm the route truly ends at the named finish location) Tj
+T* (- confirm the line follows the intended coast, ridge, valley, or track corridor rather) Tj
+T* (than a broad shortcut) Tj
+T* (- if the route still looks like a rough corridor, refine it before answering) Tj
+T* () Tj
+T* (Return JSON only in exactly this shape:) Tj
+T* () Tj
+T* ({) Tj
+T* (  "id": "same hike id",) Tj
+T* (  "verified_start": "name of exact start place used",) Tj
+T* (  "verified_finish": "name of exact finish place used",) Tj
+T* (  "route_quality": "short description like Official GPX-derived or Estimated from) Tj
+T* (  official itinerary",) Tj
+T* (  "route_source": "main source url",) Tj
+T* (  "supporting_sources": ["url1", "url2"],) Tj
+T* (  "route_notes": "1-2 sentence explanation of how the route was built",) Tj
+T* (  "route": [[lat, lng], [lat, lng], [lat, lng]]) Tj
+T* (}) Tj
+T* () Tj
+T* (Rules:) Tj
+T* (- The id must exactly match the hike id.) Tj
+T* (- The route must be in hiking order from start to finish.) Tj
+T* (- Aim for about one point every 500 m.) Tj
+T* (- Start by locking the exact start and finish points before shaping the middle of the) Tj
+T* (route.) Tj
+T* (- The first route coordinate must be the verified start point, you need to get this) Tj
+T* (point exactly on or you will have fucked up the entire route and i would be very) Tj
+T* (disappointed and have to go back in a prompt you.) Tj
+T* (- The last route coordinate must also be exactly on point or ill also kill you.) Tj
+T* (- The route must pass through real named intermediate locations in the correct order) Tj
+T* (whenever those are known.) Tj
+T* (- In route_notes, explicitly state the exact named start used and the exact named finish) Tj
+T* (used.) Tj
+T* (- In route_notes, explicitly state the key intermediate named locations used to shape) Tj
+T* (the route.) Tj
+T* (- Prefer many smaller shape-following segments over a few broad diagonal segments.) Tj
+T* (- Do not smooth over major bends, headlands, beaches, ridgelines, or obvious turns in) Tj
+T* (the route.) Tj
+T* (- Do not guess a broad corridor if the exact endpoints are known.) Tj
+T* (- Use official waypoint-style coordinates if they exist.) Tj
+T* (- Keep the route aligned to the actual walking corridor.) Tj
+ET
+endstream
+endobj
+29 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 28 0 R >>
+endobj
+30 0 obj
+<< /Length 3009 >>
+stream
+BT
+/F1 10 Tf
+45 784 Td
+12 TL
+(- If exact endpoints are known but the returned first or last coordinate does not match) Tj
+T* (them closely, revise the route before answering.) Tj
+T* (- Do not return markdown.) Tj
+T* (- Do not wrap the JSON in backticks.) Tj
+T* () Tj
+T* (Here is the hike:) Tj
+T* ({) Tj
+T* (  "id": "cooloola-great-walk",) Tj
+T* (  "name": "Cooloola Great Walk",) Tj
+T* (  "state": "QLD",) Tj
+T* (  "days_min": 5,) Tj
+T* (  "days_max": 5,) Tj
+T* (  "distance_km": 102,) Tj
+T* (  "lat": -25.98,) Tj
+T* (  "lng": 153.018,) Tj
+T* (  "location": "Cooloola Recreation Area, Great Sandy National Park",) Tj
+T* (  "region": "Sunshine Coast",) Tj
+T* (  "description": "A remote 5-day coastal and inland traverse between Noosa North Shore) Tj
+T* (  and Rainbow Beach.",) Tj
+T* (  "source": "https://parks.qld.gov.au/parks/cooloola/journeys/cooloola-great-walk") Tj
+T* (}) Tj
+T* () Tj
+T* (can you insert it in my code for me on one line.) Tj
+T* () Tj
+T* (----------------------------------------------------------------------------------------) Tj
+T* () Tj
+T* (Hike 10: Cooloola Wilderness Trail) Tj
+T* () Tj
+T* (Find the best route geometry you can for this Australian multi-day hike. Prioritise) Tj
+T* (official park or trail sources first. If an official GPX, KML, GeoJSON, map guide, camp) Tj
+T* (sequence, daily stage plan, route description, huts, beaches, passes, camps, or) Tj
+T* (trailheads exist, use them. If exact downloadable geometry does not exist, reconstruct) Tj
+T* (the route from the most authoritative sources you can find.) Tj
+T* () Tj
+T* (Use this process:) Tj
+T* (1. Identify the exact named start location and exact named finish location for the walk.) Tj
+T* (2. Find the exact start and finish coordinates from official or highly authoritative) Tj
+T* (sources whenever possible.) Tj
+T* (3. Find intermediate waypoint-style coordinates or named locations along the walk in) Tj
+T* (hiking order.) Tj
+T* (4. Build the route by connecting those real points along the actual walking corridor.) Tj
+T* (5. Prefer exact route anchors and official waypoint locations over broad visual) Tj
+T* (approximation.) Tj
+T* () Tj
+T* (Before returning the answer, do an internal quality check:) Tj
+T* (- confirm the route truly starts at the named start location) Tj
+T* (- confirm the route truly ends at the named finish location) Tj
+T* (- confirm the line follows the intended coast, ridge, valley, or track corridor rather) Tj
+T* (than a broad shortcut) Tj
+T* (- if the route still looks like a rough corridor, refine it before answering) Tj
+T* () Tj
+T* (Return JSON only in exactly this shape:) Tj
+T* () Tj
+T* ({) Tj
+T* (  "id": "same hike id",) Tj
+T* (  "verified_start": "name of exact start place used",) Tj
+T* (  "verified_finish": "name of exact finish place used",) Tj
+T* (  "route_quality": "short description like Official GPX-derived or Estimated from) Tj
+T* (  official itinerary",) Tj
+T* (  "route_source": "main source url",) Tj
+T* (  "supporting_sources": ["url1", "url2"],) Tj
+ET
+endstream
+endobj
+31 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 30 0 R >>
+endobj
+32 0 obj
+<< /Length 3153 >>
+stream
+BT
+/F1 10 Tf
+45 784 Td
+12 TL
+(  "route_notes": "1-2 sentence explanation of how the route was built",) Tj
+T* (  "route": [[lat, lng], [lat, lng], [lat, lng]]) Tj
+T* (}) Tj
+T* () Tj
+T* (Rules:) Tj
+T* (- The id must exactly match the hike id.) Tj
+T* (- The route must be in hiking order from start to finish.) Tj
+T* (- Aim for about one point every 500 m.) Tj
+T* (- Start by locking the exact start and finish points before shaping the middle of the) Tj
+T* (route.) Tj
+T* (- The first route coordinate must be the verified start point, you need to get this) Tj
+T* (point exactly on or you will have fucked up the entire route and i would be very) Tj
+T* (disappointed and have to go back in a prompt you.) Tj
+T* (- The last route coordinate must also be exactly on point or ill also kill you.) Tj
+T* (- The route must pass through real named intermediate locations in the correct order) Tj
+T* (whenever those are known.) Tj
+T* (- In route_notes, explicitly state the exact named start used and the exact named finish) Tj
+T* (used.) Tj
+T* (- In route_notes, explicitly state the key intermediate named locations used to shape) Tj
+T* (the route.) Tj
+T* (- Prefer many smaller shape-following segments over a few broad diagonal segments.) Tj
+T* (- Do not smooth over major bends, headlands, beaches, ridgelines, or obvious turns in) Tj
+T* (the route.) Tj
+T* (- Do not guess a broad corridor if the exact endpoints are known.) Tj
+T* (- Use official waypoint-style coordinates if they exist.) Tj
+T* (- Keep the route aligned to the actual walking corridor.) Tj
+T* (- If exact endpoints are known but the returned first or last coordinate does not match) Tj
+T* (them closely, revise the route before answering.) Tj
+T* (- Do not return markdown.) Tj
+T* (- Do not wrap the JSON in backticks.) Tj
+T* () Tj
+T* (Here is the hike:) Tj
+T* ({) Tj
+T* (  "id": "cooloola-wilderness-trail",) Tj
+T* (  "name": "Cooloola Wilderness Trail",) Tj
+T* (  "state": "QLD",) Tj
+T* (  "days_min": 3,) Tj
+T* (  "days_max": 5,) Tj
+T* (  "distance_km": 48,) Tj
+T* (  "lat": -25.933,) Tj
+T* (  "lng": 152.99,) Tj
+T* (  "location": "Cooloola Recreation Area, Great Sandy National Park",) Tj
+T* (  "region": "Sunshine Coast",) Tj
+T* (  "description": "An inland wilderness trail through the Upper Noosa River catchment) Tj
+T* (  with a flexible 3 to 5 day schedule.",) Tj
+T* (  "source": "https://parks.qld.gov.au/parks/cooloola/journeys/cooloola-wilderness-trail") Tj
+T* (}) Tj
+T* () Tj
+T* (can you insert it in my code for me on one line.) Tj
+T* () Tj
+T* (----------------------------------------------------------------------------------------) Tj
+T* () Tj
+T* (Hike 11: Mackay Highlands Great Walk) Tj
+T* () Tj
+T* (Find the best route geometry you can for this Australian multi-day hike. Prioritise) Tj
+T* (official park or trail sources first. If an official GPX, KML, GeoJSON, map guide, camp) Tj
+T* (sequence, daily stage plan, route description, huts, beaches, passes, camps, or) Tj
+T* (trailheads exist, use them. If exact downloadable geometry does not exist, reconstruct) Tj
+T* (the route from the most authoritative sources you can find.) Tj
+T* () Tj
+T* (Use this process:) Tj
+ET
+endstream
+endobj
+33 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 32 0 R >>
+endobj
+34 0 obj
+<< /Length 3346 >>
+stream
+BT
+/F1 10 Tf
+45 784 Td
+12 TL
+(1. Identify the exact named start location and exact named finish location for the walk.) Tj
+T* (2. Find the exact start and finish coordinates from official or highly authoritative) Tj
+T* (sources whenever possible.) Tj
+T* (3. Find intermediate waypoint-style coordinates or named locations along the walk in) Tj
+T* (hiking order.) Tj
+T* (4. Build the route by connecting those real points along the actual walking corridor.) Tj
+T* (5. Prefer exact route anchors and official waypoint locations over broad visual) Tj
+T* (approximation.) Tj
+T* () Tj
+T* (Before returning the answer, do an internal quality check:) Tj
+T* (- confirm the route truly starts at the named start location) Tj
+T* (- confirm the route truly ends at the named finish location) Tj
+T* (- confirm the line follows the intended coast, ridge, valley, or track corridor rather) Tj
+T* (than a broad shortcut) Tj
+T* (- if the route still looks like a rough corridor, refine it before answering) Tj
+T* () Tj
+T* (Return JSON only in exactly this shape:) Tj
+T* () Tj
+T* ({) Tj
+T* (  "id": "same hike id",) Tj
+T* (  "verified_start": "name of exact start place used",) Tj
+T* (  "verified_finish": "name of exact finish place used",) Tj
+T* (  "route_quality": "short description like Official GPX-derived or Estimated from) Tj
+T* (  official itinerary",) Tj
+T* (  "route_source": "main source url",) Tj
+T* (  "supporting_sources": ["url1", "url2"],) Tj
+T* (  "route_notes": "1-2 sentence explanation of how the route was built",) Tj
+T* (  "route": [[lat, lng], [lat, lng], [lat, lng]]) Tj
+T* (}) Tj
+T* () Tj
+T* (Rules:) Tj
+T* (- The id must exactly match the hike id.) Tj
+T* (- The route must be in hiking order from start to finish.) Tj
+T* (- Aim for about one point every 500 m.) Tj
+T* (- Start by locking the exact start and finish points before shaping the middle of the) Tj
+T* (route.) Tj
+T* (- The first route coordinate must be the verified start point, you need to get this) Tj
+T* (point exactly on or you will have fucked up the entire route and i would be very) Tj
+T* (disappointed and have to go back in a prompt you.) Tj
+T* (- The last route coordinate must also be exactly on point or ill also kill you.) Tj
+T* (- The route must pass through real named intermediate locations in the correct order) Tj
+T* (whenever those are known.) Tj
+T* (- In route_notes, explicitly state the exact named start used and the exact named finish) Tj
+T* (used.) Tj
+T* (- In route_notes, explicitly state the key intermediate named locations used to shape) Tj
+T* (the route.) Tj
+T* (- Prefer many smaller shape-following segments over a few broad diagonal segments.) Tj
+T* (- Do not smooth over major bends, headlands, beaches, ridgelines, or obvious turns in) Tj
+T* (the route.) Tj
+T* (- Do not guess a broad corridor if the exact endpoints are known.) Tj
+T* (- Use official waypoint-style coordinates if they exist.) Tj
+T* (- Keep the route aligned to the actual walking corridor.) Tj
+T* (- If exact endpoints are known but the returned first or last coordinate does not match) Tj
+T* (them closely, revise the route before answering.) Tj
+T* (- Do not return markdown.) Tj
+T* (- Do not wrap the JSON in backticks.) Tj
+T* () Tj
+T* (Here is the hike:) Tj
+T* ({) Tj
+T* (  "id": "mackay-highlands-great-walk",) Tj
+T* (  "name": "Mackay Highlands Great Walk",) Tj
+ET
+endstream
+endobj
+35 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 34 0 R >>
+endobj
+36 0 obj
+<< /Length 3061 >>
+stream
+BT
+/F1 10 Tf
+45 784 Td
+12 TL
+(  "state": "QLD",) Tj
+T* (  "days_min": 3,) Tj
+T* (  "days_max": 5,) Tj
+T* (  "distance_km": 56,) Tj
+T* (  "lat": -21.109,) Tj
+T* (  "lng": 148.585,) Tj
+T* (  "location": "Eungella and Homevale national parks",) Tj
+T* (  "region": "Mackay Highlands",) Tj
+T* (  "description": "A 56 km great walk through rainforest, farmland, peaks and escarpments) Tj
+T* (  in central Queensland.",) Tj
+T* (  "source": "https://parks.qld.gov.au/parks/great-walks-mackay-highlands/walking") Tj
+T* (}) Tj
+T* () Tj
+T* (can you insert it in my code for me on one line.) Tj
+T* () Tj
+T* (----------------------------------------------------------------------------------------) Tj
+T* () Tj
+T* (Hike 12: Thorsborne Trail) Tj
+T* () Tj
+T* (Find the best route geometry you can for this Australian multi-day hike. Prioritise) Tj
+T* (official park or trail sources first. If an official GPX, KML, GeoJSON, map guide, camp) Tj
+T* (sequence, daily stage plan, route description, huts, beaches, passes, camps, or) Tj
+T* (trailheads exist, use them. If exact downloadable geometry does not exist, reconstruct) Tj
+T* (the route from the most authoritative sources you can find.) Tj
+T* () Tj
+T* (Use this process:) Tj
+T* (1. Identify the exact named start location and exact named finish location for the walk.) Tj
+T* (2. Find the exact start and finish coordinates from official or highly authoritative) Tj
+T* (sources whenever possible.) Tj
+T* (3. Find intermediate waypoint-style coordinates or named locations along the walk in) Tj
+T* (hiking order.) Tj
+T* (4. Build the route by connecting those real points along the actual walking corridor.) Tj
+T* (5. Prefer exact route anchors and official waypoint locations over broad visual) Tj
+T* (approximation.) Tj
+T* () Tj
+T* (Before returning the answer, do an internal quality check:) Tj
+T* (- confirm the route truly starts at the named start location) Tj
+T* (- confirm the route truly ends at the named finish location) Tj
+T* (- confirm the line follows the intended coast, ridge, valley, or track corridor rather) Tj
+T* (than a broad shortcut) Tj
+T* (- if the route still looks like a rough corridor, refine it before answering) Tj
+T* () Tj
+T* (Return JSON only in exactly this shape:) Tj
+T* () Tj
+T* ({) Tj
+T* (  "id": "same hike id",) Tj
+T* (  "verified_start": "name of exact start place used",) Tj
+T* (  "verified_finish": "name of exact finish place used",) Tj
+T* (  "route_quality": "short description like Official GPX-derived or Estimated from) Tj
+T* (  official itinerary",) Tj
+T* (  "route_source": "main source url",) Tj
+T* (  "supporting_sources": ["url1", "url2"],) Tj
+T* (  "route_notes": "1-2 sentence explanation of how the route was built",) Tj
+T* (  "route": [[lat, lng], [lat, lng], [lat, lng]]) Tj
+T* (}) Tj
+T* () Tj
+T* (Rules:) Tj
+T* (- The id must exactly match the hike id.) Tj
+T* (- The route must be in hiking order from start to finish.) Tj
+T* (- Aim for about one point every 500 m.) Tj
+T* (- Start by locking the exact start and finish points before shaping the middle of the) Tj
+ET
+endstream
+endobj
+37 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 36 0 R >>
+endobj
+38 0 obj
+<< /Length 3253 >>
+stream
+BT
+/F1 10 Tf
+45 784 Td
+12 TL
+(route.) Tj
+T* (- The first route coordinate must be the verified start point, you need to get this) Tj
+T* (point exactly on or you will have fucked up the entire route and i would be very) Tj
+T* (disappointed and have to go back in a prompt you.) Tj
+T* (- The last route coordinate must also be exactly on point or ill also kill you.) Tj
+T* (- The route must pass through real named intermediate locations in the correct order) Tj
+T* (whenever those are known.) Tj
+T* (- In route_notes, explicitly state the exact named start used and the exact named finish) Tj
+T* (used.) Tj
+T* (- In route_notes, explicitly state the key intermediate named locations used to shape) Tj
+T* (the route.) Tj
+T* (- Prefer many smaller shape-following segments over a few broad diagonal segments.) Tj
+T* (- Do not smooth over major bends, headlands, beaches, ridgelines, or obvious turns in) Tj
+T* (the route.) Tj
+T* (- Do not guess a broad corridor if the exact endpoints are known.) Tj
+T* (- Use official waypoint-style coordinates if they exist.) Tj
+T* (- Keep the route aligned to the actual walking corridor.) Tj
+T* (- If exact endpoints are known but the returned first or last coordinate does not match) Tj
+T* (them closely, revise the route before answering.) Tj
+T* (- Do not return markdown.) Tj
+T* (- Do not wrap the JSON in backticks.) Tj
+T* () Tj
+T* (Here is the hike:) Tj
+T* ({) Tj
+T* (  "id": "thorsborne-trail",) Tj
+T* (  "name": "Thorsborne Trail",) Tj
+T* (  "state": "QLD",) Tj
+T* (  "days_min": 4,) Tj
+T* (  "days_max": 4,) Tj
+T* (  "distance_km": 32,) Tj
+T* (  "lat": -18.375,) Tj
+T* (  "lng": 146.216,) Tj
+T* (  "location": "Hinchinbrook Island National Park",) Tj
+T* (  "region": "Tropical North Queensland",) Tj
+T* (  "description": "A classic 4-day island wilderness walk with beaches, creeks,) Tj
+T* (  waterfalls and limited camping numbers.",) Tj
+T* (  "source": "https://parks.qld.gov.au/parks/hinchinbrook/journeys/thorsborne-trail") Tj
+T* (}) Tj
+T* () Tj
+T* (can you insert it in my code for me on one line.) Tj
+T* () Tj
+T* (----------------------------------------------------------------------------------------) Tj
+T* () Tj
+T* (Hike 13: Falls to Hotham Alpine Crossing) Tj
+T* () Tj
+T* (Find the best route geometry you can for this Australian multi-day hike. Prioritise) Tj
+T* (official park or trail sources first. If an official GPX, KML, GeoJSON, map guide, camp) Tj
+T* (sequence, daily stage plan, route description, huts, beaches, passes, camps, or) Tj
+T* (trailheads exist, use them. If exact downloadable geometry does not exist, reconstruct) Tj
+T* (the route from the most authoritative sources you can find.) Tj
+T* () Tj
+T* (Use this process:) Tj
+T* (1. Identify the exact named start location and exact named finish location for the walk.) Tj
+T* (2. Find the exact start and finish coordinates from official or highly authoritative) Tj
+T* (sources whenever possible.) Tj
+T* (3. Find intermediate waypoint-style coordinates or named locations along the walk in) Tj
+T* (hiking order.) Tj
+T* (4. Build the route by connecting those real points along the actual walking corridor.) Tj
+T* (5. Prefer exact route anchors and official waypoint locations over broad visual) Tj
+T* (approximation.) Tj
+T* () Tj
+ET
+endstream
+endobj
+39 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 38 0 R >>
+endobj
+40 0 obj
+<< /Length 3136 >>
+stream
+BT
+/F1 10 Tf
+45 784 Td
+12 TL
+(Before returning the answer, do an internal quality check:) Tj
+T* (- confirm the route truly starts at the named start location) Tj
+T* (- confirm the route truly ends at the named finish location) Tj
+T* (- confirm the line follows the intended coast, ridge, valley, or track corridor rather) Tj
+T* (than a broad shortcut) Tj
+T* (- if the route still looks like a rough corridor, refine it before answering) Tj
+T* () Tj
+T* (Return JSON only in exactly this shape:) Tj
+T* () Tj
+T* ({) Tj
+T* (  "id": "same hike id",) Tj
+T* (  "verified_start": "name of exact start place used",) Tj
+T* (  "verified_finish": "name of exact finish place used",) Tj
+T* (  "route_quality": "short description like Official GPX-derived or Estimated from) Tj
+T* (  official itinerary",) Tj
+T* (  "route_source": "main source url",) Tj
+T* (  "supporting_sources": ["url1", "url2"],) Tj
+T* (  "route_notes": "1-2 sentence explanation of how the route was built",) Tj
+T* (  "route": [[lat, lng], [lat, lng], [lat, lng]]) Tj
+T* (}) Tj
+T* () Tj
+T* (Rules:) Tj
+T* (- The id must exactly match the hike id.) Tj
+T* (- The route must be in hiking order from start to finish.) Tj
+T* (- Aim for about one point every 500 m.) Tj
+T* (- Start by locking the exact start and finish points before shaping the middle of the) Tj
+T* (route.) Tj
+T* (- The first route coordinate must be the verified start point, you need to get this) Tj
+T* (point exactly on or you will have fucked up the entire route and i would be very) Tj
+T* (disappointed and have to go back in a prompt you.) Tj
+T* (- The last route coordinate must also be exactly on point or ill also kill you.) Tj
+T* (- The route must pass through real named intermediate locations in the correct order) Tj
+T* (whenever those are known.) Tj
+T* (- In route_notes, explicitly state the exact named start used and the exact named finish) Tj
+T* (used.) Tj
+T* (- In route_notes, explicitly state the key intermediate named locations used to shape) Tj
+T* (the route.) Tj
+T* (- Prefer many smaller shape-following segments over a few broad diagonal segments.) Tj
+T* (- Do not smooth over major bends, headlands, beaches, ridgelines, or obvious turns in) Tj
+T* (the route.) Tj
+T* (- Do not guess a broad corridor if the exact endpoints are known.) Tj
+T* (- Use official waypoint-style coordinates if they exist.) Tj
+T* (- Keep the route aligned to the actual walking corridor.) Tj
+T* (- If exact endpoints are known but the returned first or last coordinate does not match) Tj
+T* (them closely, revise the route before answering.) Tj
+T* (- Do not return markdown.) Tj
+T* (- Do not wrap the JSON in backticks.) Tj
+T* () Tj
+T* (Here is the hike:) Tj
+T* ({) Tj
+T* (  "id": "falls-to-hotham-alpine-crossing",) Tj
+T* (  "name": "Falls to Hotham Alpine Crossing",) Tj
+T* (  "state": "VIC",) Tj
+T* (  "days_min": 3,) Tj
+T* (  "days_max": 3,) Tj
+T* (  "distance_km": 37,) Tj
+T* (  "lat": -36.879,) Tj
+T* (  "lng": 147.275,) Tj
+T* (  "location": "Alpine National Park",) Tj
+T* (  "region": "Victorian High Country",) Tj
+T* (  "description": "A 3-day alpine crossing between Falls Creek and Mt Hotham.",) Tj
+ET
+endstream
+endobj
+41 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 40 0 R >>
+endobj
+42 0 obj
+<< /Length 3338 >>
+stream
+BT
+/F1 10 Tf
+45 784 Td
+12 TL
+(  "source":) Tj
+T* (  "https://www.parks.vic.gov.au/places-to-see/parks/alpine-national-park/things-to-do/falls-to-hotham-alpine-crossing") Tj
+T* (}) Tj
+T* () Tj
+T* (can you insert it in my code for me on one line.) Tj
+T* () Tj
+T* (----------------------------------------------------------------------------------------) Tj
+T* () Tj
+T* (Hike 14: Great Ocean Walk: Shelly Beach to Johanna Beach) Tj
+T* () Tj
+T* (Find the best route geometry you can for this Australian multi-day hike. Prioritise) Tj
+T* (official park or trail sources first. If an official GPX, KML, GeoJSON, map guide, camp) Tj
+T* (sequence, daily stage plan, route description, huts, beaches, passes, camps, or) Tj
+T* (trailheads exist, use them. If exact downloadable geometry does not exist, reconstruct) Tj
+T* (the route from the most authoritative sources you can find.) Tj
+T* () Tj
+T* (Use this process:) Tj
+T* (1. Identify the exact named start location and exact named finish location for the walk.) Tj
+T* (2. Find the exact start and finish coordinates from official or highly authoritative) Tj
+T* (sources whenever possible.) Tj
+T* (3. Find intermediate waypoint-style coordinates or named locations along the walk in) Tj
+T* (hiking order.) Tj
+T* (4. Build the route by connecting those real points along the actual walking corridor.) Tj
+T* (5. Prefer exact route anchors and official waypoint locations over broad visual) Tj
+T* (approximation.) Tj
+T* () Tj
+T* (Before returning the answer, do an internal quality check:) Tj
+T* (- confirm the route truly starts at the named start location) Tj
+T* (- confirm the route truly ends at the named finish location) Tj
+T* (- confirm the line follows the intended coast, ridge, valley, or track corridor rather) Tj
+T* (than a broad shortcut) Tj
+T* (- if the route still looks like a rough corridor, refine it before answering) Tj
+T* () Tj
+T* (Return JSON only in exactly this shape:) Tj
+T* () Tj
+T* ({) Tj
+T* (  "id": "same hike id",) Tj
+T* (  "verified_start": "name of exact start place used",) Tj
+T* (  "verified_finish": "name of exact finish place used",) Tj
+T* (  "route_quality": "short description like Official GPX-derived or Estimated from) Tj
+T* (  official itinerary",) Tj
+T* (  "route_source": "main source url",) Tj
+T* (  "supporting_sources": ["url1", "url2"],) Tj
+T* (  "route_notes": "1-2 sentence explanation of how the route was built",) Tj
+T* (  "route": [[lat, lng], [lat, lng], [lat, lng]]) Tj
+T* (}) Tj
+T* () Tj
+T* (Rules:) Tj
+T* (- The id must exactly match the hike id.) Tj
+T* (- The route must be in hiking order from start to finish.) Tj
+T* (- Aim for about one point every 500 m.) Tj
+T* (- Start by locking the exact start and finish points before shaping the middle of the) Tj
+T* (route.) Tj
+T* (- The first route coordinate must be the verified start point, you need to get this) Tj
+T* (point exactly on or you will have fucked up the entire route and i would be very) Tj
+T* (disappointed and have to go back in a prompt you.) Tj
+T* (- The last route coordinate must also be exactly on point or ill also kill you.) Tj
+T* (- The route must pass through real named intermediate locations in the correct order) Tj
+T* (whenever those are known.) Tj
+T* (- In route_notes, explicitly state the exact named start used and the exact named finish) Tj
+T* (used.) Tj
+ET
+endstream
+endobj
+43 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 42 0 R >>
+endobj
+44 0 obj
+<< /Length 3214 >>
+stream
+BT
+/F1 10 Tf
+45 784 Td
+12 TL
+(- In route_notes, explicitly state the key intermediate named locations used to shape) Tj
+T* (the route.) Tj
+T* (- Prefer many smaller shape-following segments over a few broad diagonal segments.) Tj
+T* (- Do not smooth over major bends, headlands, beaches, ridgelines, or obvious turns in) Tj
+T* (the route.) Tj
+T* (- Do not guess a broad corridor if the exact endpoints are known.) Tj
+T* (- Use official waypoint-style coordinates if they exist.) Tj
+T* (- Keep the route aligned to the actual walking corridor.) Tj
+T* (- If exact endpoints are known but the returned first or last coordinate does not match) Tj
+T* (them closely, revise the route before answering.) Tj
+T* (- Do not return markdown.) Tj
+T* (- Do not wrap the JSON in backticks.) Tj
+T* () Tj
+T* (Here is the hike:) Tj
+T* ({) Tj
+T* (  "id": "great-ocean-walk-4-day",) Tj
+T* (  "name": "Great Ocean Walk: Shelly Beach to Johanna Beach",) Tj
+T* (  "state": "VIC",) Tj
+T* (  "days_min": 4,) Tj
+T* (  "days_max": 4,) Tj
+T* (  "distance_km": 47,) Tj
+T* (  "lat": -38.711,) Tj
+T* (  "lng": 143.707,) Tj
+T* (  "location": "Great Otway National Park",) Tj
+T* (  "region": "Great Ocean Road",) Tj
+T* (  "description": "A 4-day Great Ocean Walk itinerary across tall forest, coast and) Tj
+T* (  heathland.",) Tj
+T* (  "source":) Tj
+T* (  "https://www.parks.vic.gov.au/places-to-see/parks/great-otway-national-park/things-to-do/great-ocean-walk/1-3-night-hikes") Tj
+T* (}) Tj
+T* () Tj
+T* (can you insert it in my code for me on one line.) Tj
+T* () Tj
+T* (----------------------------------------------------------------------------------------) Tj
+T* () Tj
+T* (Hike 15: Great Ocean Walk: Apollo Bay to Johanna Beach) Tj
+T* () Tj
+T* (Find the best route geometry you can for this Australian multi-day hike. Prioritise) Tj
+T* (official park or trail sources first. If an official GPX, KML, GeoJSON, map guide, camp) Tj
+T* (sequence, daily stage plan, route description, huts, beaches, passes, camps, or) Tj
+T* (trailheads exist, use them. If exact downloadable geometry does not exist, reconstruct) Tj
+T* (the route from the most authoritative sources you can find.) Tj
+T* () Tj
+T* (Use this process:) Tj
+T* (1. Identify the exact named start location and exact named finish location for the walk.) Tj
+T* (2. Find the exact start and finish coordinates from official or highly authoritative) Tj
+T* (sources whenever possible.) Tj
+T* (3. Find intermediate waypoint-style coordinates or named locations along the walk in) Tj
+T* (hiking order.) Tj
+T* (4. Build the route by connecting those real points along the actual walking corridor.) Tj
+T* (5. Prefer exact route anchors and official waypoint locations over broad visual) Tj
+T* (approximation.) Tj
+T* () Tj
+T* (Before returning the answer, do an internal quality check:) Tj
+T* (- confirm the route truly starts at the named start location) Tj
+T* (- confirm the route truly ends at the named finish location) Tj
+T* (- confirm the line follows the intended coast, ridge, valley, or track corridor rather) Tj
+T* (than a broad shortcut) Tj
+T* (- if the route still looks like a rough corridor, refine it before answering) Tj
+T* () Tj
+T* (Return JSON only in exactly this shape:) Tj
+ET
+endstream
+endobj
+45 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 44 0 R >>
+endobj
+46 0 obj
+<< /Length 3039 >>
+stream
+BT
+/F1 10 Tf
+45 784 Td
+12 TL
+() Tj
+T* ({) Tj
+T* (  "id": "same hike id",) Tj
+T* (  "verified_start": "name of exact start place used",) Tj
+T* (  "verified_finish": "name of exact finish place used",) Tj
+T* (  "route_quality": "short description like Official GPX-derived or Estimated from) Tj
+T* (  official itinerary",) Tj
+T* (  "route_source": "main source url",) Tj
+T* (  "supporting_sources": ["url1", "url2"],) Tj
+T* (  "route_notes": "1-2 sentence explanation of how the route was built",) Tj
+T* (  "route": [[lat, lng], [lat, lng], [lat, lng]]) Tj
+T* (}) Tj
+T* () Tj
+T* (Rules:) Tj
+T* (- The id must exactly match the hike id.) Tj
+T* (- The route must be in hiking order from start to finish.) Tj
+T* (- Aim for about one point every 500 m.) Tj
+T* (- Start by locking the exact start and finish points before shaping the middle of the) Tj
+T* (route.) Tj
+T* (- The first route coordinate must be the verified start point, you need to get this) Tj
+T* (point exactly on or you will have fucked up the entire route and i would be very) Tj
+T* (disappointed and have to go back in a prompt you.) Tj
+T* (- The last route coordinate must also be exactly on point or ill also kill you.) Tj
+T* (- The route must pass through real named intermediate locations in the correct order) Tj
+T* (whenever those are known.) Tj
+T* (- In route_notes, explicitly state the exact named start used and the exact named finish) Tj
+T* (used.) Tj
+T* (- In route_notes, explicitly state the key intermediate named locations used to shape) Tj
+T* (the route.) Tj
+T* (- Prefer many smaller shape-following segments over a few broad diagonal segments.) Tj
+T* (- Do not smooth over major bends, headlands, beaches, ridgelines, or obvious turns in) Tj
+T* (the route.) Tj
+T* (- Do not guess a broad corridor if the exact endpoints are known.) Tj
+T* (- Use official waypoint-style coordinates if they exist.) Tj
+T* (- Keep the route aligned to the actual walking corridor.) Tj
+T* (- If exact endpoints are known but the returned first or last coordinate does not match) Tj
+T* (them closely, revise the route before answering.) Tj
+T* (- Do not return markdown.) Tj
+T* (- Do not wrap the JSON in backticks.) Tj
+T* () Tj
+T* (Here is the hike:) Tj
+T* ({) Tj
+T* (  "id": "great-ocean-walk-5-day",) Tj
+T* (  "name": "Great Ocean Walk: Apollo Bay to Johanna Beach",) Tj
+T* (  "state": "VIC",) Tj
+T* (  "days_min": 5,) Tj
+T* (  "days_max": 5,) Tj
+T* (  "distance_km": 60,) Tj
+T* (  "lat": -38.756,) Tj
+T* (  "lng": 143.668,) Tj
+T* (  "location": "Great Otway National Park",) Tj
+T* (  "region": "Great Ocean Road",) Tj
+T* (  "description": "A 5-day sectioned version of the Great Ocean Walk along beaches,) Tj
+T* (  cliffs and forest.",) Tj
+T* (  "source":) Tj
+T* (  "https://www.parks.vic.gov.au/places-to-see/parks/great-otway-national-park/things-to-do/great-ocean-walk/4-7-night-hikes") Tj
+T* (}) Tj
+T* () Tj
+T* (can you insert it in my code for me on one line.) Tj
+T* () Tj
+T* (----------------------------------------------------------------------------------------) Tj
+ET
+endstream
+endobj
+47 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 46 0 R >>
+endobj
+48 0 obj
+<< /Length 3467 >>
+stream
+BT
+/F1 10 Tf
+45 784 Td
+12 TL
+() Tj
+T* (Hike 16: Great Ocean Walk: Shelly Beach to Twelve Apostles) Tj
+T* () Tj
+T* (Find the best route geometry you can for this Australian multi-day hike. Prioritise) Tj
+T* (official park or trail sources first. If an official GPX, KML, GeoJSON, map guide, camp) Tj
+T* (sequence, daily stage plan, route description, huts, beaches, passes, camps, or) Tj
+T* (trailheads exist, use them. If exact downloadable geometry does not exist, reconstruct) Tj
+T* (the route from the most authoritative sources you can find.) Tj
+T* () Tj
+T* (Use this process:) Tj
+T* (1. Identify the exact named start location and exact named finish location for the walk.) Tj
+T* (2. Find the exact start and finish coordinates from official or highly authoritative) Tj
+T* (sources whenever possible.) Tj
+T* (3. Find intermediate waypoint-style coordinates or named locations along the walk in) Tj
+T* (hiking order.) Tj
+T* (4. Build the route by connecting those real points along the actual walking corridor.) Tj
+T* (5. Prefer exact route anchors and official waypoint locations over broad visual) Tj
+T* (approximation.) Tj
+T* () Tj
+T* (Before returning the answer, do an internal quality check:) Tj
+T* (- confirm the route truly starts at the named start location) Tj
+T* (- confirm the route truly ends at the named finish location) Tj
+T* (- confirm the line follows the intended coast, ridge, valley, or track corridor rather) Tj
+T* (than a broad shortcut) Tj
+T* (- if the route still looks like a rough corridor, refine it before answering) Tj
+T* () Tj
+T* (Return JSON only in exactly this shape:) Tj
+T* () Tj
+T* ({) Tj
+T* (  "id": "same hike id",) Tj
+T* (  "verified_start": "name of exact start place used",) Tj
+T* (  "verified_finish": "name of exact finish place used",) Tj
+T* (  "route_quality": "short description like Official GPX-derived or Estimated from) Tj
+T* (  official itinerary",) Tj
+T* (  "route_source": "main source url",) Tj
+T* (  "supporting_sources": ["url1", "url2"],) Tj
+T* (  "route_notes": "1-2 sentence explanation of how the route was built",) Tj
+T* (  "route": [[lat, lng], [lat, lng], [lat, lng]]) Tj
+T* (}) Tj
+T* () Tj
+T* (Rules:) Tj
+T* (- The id must exactly match the hike id.) Tj
+T* (- The route must be in hiking order from start to finish.) Tj
+T* (- Aim for about one point every 500 m.) Tj
+T* (- Start by locking the exact start and finish points before shaping the middle of the) Tj
+T* (route.) Tj
+T* (- The first route coordinate must be the verified start point, you need to get this) Tj
+T* (point exactly on or you will have fucked up the entire route and i would be very) Tj
+T* (disappointed and have to go back in a prompt you.) Tj
+T* (- The last route coordinate must also be exactly on point or ill also kill you.) Tj
+T* (- The route must pass through real named intermediate locations in the correct order) Tj
+T* (whenever those are known.) Tj
+T* (- In route_notes, explicitly state the exact named start used and the exact named finish) Tj
+T* (used.) Tj
+T* (- In route_notes, explicitly state the key intermediate named locations used to shape) Tj
+T* (the route.) Tj
+T* (- Prefer many smaller shape-following segments over a few broad diagonal segments.) Tj
+T* (- Do not smooth over major bends, headlands, beaches, ridgelines, or obvious turns in) Tj
+T* (the route.) Tj
+T* (- Do not guess a broad corridor if the exact endpoints are known.) Tj
+T* (- Use official waypoint-style coordinates if they exist.) Tj
+ET
+endstream
+endobj
+49 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 48 0 R >>
+endobj
+50 0 obj
+<< /Length 3044 >>
+stream
+BT
+/F1 10 Tf
+45 784 Td
+12 TL
+(- Keep the route aligned to the actual walking corridor.) Tj
+T* (- If exact endpoints are known but the returned first or last coordinate does not match) Tj
+T* (them closely, revise the route before answering.) Tj
+T* (- Do not return markdown.) Tj
+T* (- Do not wrap the JSON in backticks.) Tj
+T* () Tj
+T* (Here is the hike:) Tj
+T* ({) Tj
+T* (  "id": "great-ocean-walk-7-day",) Tj
+T* (  "name": "Great Ocean Walk: Shelly Beach to Twelve Apostles",) Tj
+T* (  "state": "VIC",) Tj
+T* (  "days_min": 7,) Tj
+T* (  "days_max": 7,) Tj
+T* (  "distance_km": 104,) Tj
+T* (  "lat": -38.747,) Tj
+T* (  "lng": 143.786,) Tj
+T* (  "location": "Great Otway National Park",) Tj
+T* (  "region": "Great Ocean Road",) Tj
+T* (  "description": "A near-full 7-day version of the Great Ocean Walk ending at the Twelve) Tj
+T* (  Apostles.",) Tj
+T* (  "source":) Tj
+T* (  "https://www.parks.vic.gov.au/places-to-see/parks/great-otway-national-park/things-to-do/great-ocean-walk/4-7-night-hikes") Tj
+T* (}) Tj
+T* () Tj
+T* (can you insert it in my code for me on one line.) Tj
+T* () Tj
+T* (----------------------------------------------------------------------------------------) Tj
+T* () Tj
+T* (Hike 17: Gar and Werdug 3-day Hike) Tj
+T* () Tj
+T* (Find the best route geometry you can for this Australian multi-day hike. Prioritise) Tj
+T* (official park or trail sources first. If an official GPX, KML, GeoJSON, map guide, camp) Tj
+T* (sequence, daily stage plan, route description, huts, beaches, passes, camps, or) Tj
+T* (trailheads exist, use them. If exact downloadable geometry does not exist, reconstruct) Tj
+T* (the route from the most authoritative sources you can find.) Tj
+T* () Tj
+T* (Use this process:) Tj
+T* (1. Identify the exact named start location and exact named finish location for the walk.) Tj
+T* (2. Find the exact start and finish coordinates from official or highly authoritative) Tj
+T* (sources whenever possible.) Tj
+T* (3. Find intermediate waypoint-style coordinates or named locations along the walk in) Tj
+T* (hiking order.) Tj
+T* (4. Build the route by connecting those real points along the actual walking corridor.) Tj
+T* (5. Prefer exact route anchors and official waypoint locations over broad visual) Tj
+T* (approximation.) Tj
+T* () Tj
+T* (Before returning the answer, do an internal quality check:) Tj
+T* (- confirm the route truly starts at the named start location) Tj
+T* (- confirm the route truly ends at the named finish location) Tj
+T* (- confirm the line follows the intended coast, ridge, valley, or track corridor rather) Tj
+T* (than a broad shortcut) Tj
+T* (- if the route still looks like a rough corridor, refine it before answering) Tj
+T* () Tj
+T* (Return JSON only in exactly this shape:) Tj
+T* () Tj
+T* ({) Tj
+T* (  "id": "same hike id",) Tj
+T* (  "verified_start": "name of exact start place used",) Tj
+T* (  "verified_finish": "name of exact finish place used",) Tj
+T* (  "route_quality": "short description like Official GPX-derived or Estimated from) Tj
+T* (  official itinerary",) Tj
+ET
+endstream
+endobj
+51 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 50 0 R >>
+endobj
+52 0 obj
+<< /Length 3171 >>
+stream
+BT
+/F1 10 Tf
+45 784 Td
+12 TL
+(  "route_source": "main source url",) Tj
+T* (  "supporting_sources": ["url1", "url2"],) Tj
+T* (  "route_notes": "1-2 sentence explanation of how the route was built",) Tj
+T* (  "route": [[lat, lng], [lat, lng], [lat, lng]]) Tj
+T* (}) Tj
+T* () Tj
+T* (Rules:) Tj
+T* (- The id must exactly match the hike id.) Tj
+T* (- The route must be in hiking order from start to finish.) Tj
+T* (- Aim for about one point every 500 m.) Tj
+T* (- Start by locking the exact start and finish points before shaping the middle of the) Tj
+T* (route.) Tj
+T* (- The first route coordinate must be the verified start point, you need to get this) Tj
+T* (point exactly on or you will have fucked up the entire route and i would be very) Tj
+T* (disappointed and have to go back in a prompt you.) Tj
+T* (- The last route coordinate must also be exactly on point or ill also kill you.) Tj
+T* (- The route must pass through real named intermediate locations in the correct order) Tj
+T* (whenever those are known.) Tj
+T* (- In route_notes, explicitly state the exact named start used and the exact named finish) Tj
+T* (used.) Tj
+T* (- In route_notes, explicitly state the key intermediate named locations used to shape) Tj
+T* (the route.) Tj
+T* (- Prefer many smaller shape-following segments over a few broad diagonal segments.) Tj
+T* (- Do not smooth over major bends, headlands, beaches, ridgelines, or obvious turns in) Tj
+T* (the route.) Tj
+T* (- Do not guess a broad corridor if the exact endpoints are known.) Tj
+T* (- Use official waypoint-style coordinates if they exist.) Tj
+T* (- Keep the route aligned to the actual walking corridor.) Tj
+T* (- If exact endpoints are known but the returned first or last coordinate does not match) Tj
+T* (them closely, revise the route before answering.) Tj
+T* (- Do not return markdown.) Tj
+T* (- Do not wrap the JSON in backticks.) Tj
+T* () Tj
+T* (Here is the hike:) Tj
+T* ({) Tj
+T* (  "id": "gar-and-werdug-3-day-hike",) Tj
+T* (  "name": "Gar and Werdug 3-day Hike",) Tj
+T* (  "state": "VIC",) Tj
+T* (  "days_min": 3,) Tj
+T* (  "days_max": 3,) Tj
+T* (  "distance_km": 36,) Tj
+T* (  "lat": -36.96,) Tj
+T* (  "lng": 142.39,) Tj
+T* (  "location": "Northern Grampians \(Gariwerd\)",) Tj
+T* (  "region": "Grampians",) Tj
+T* (  "description": "A rugged 3-day northern Grampians Peaks Trail itinerary with steep) Tj
+T* (  climbs and panoramic views.",) Tj
+T* (  "source":) Tj
+T* (  "https://www.parks.vic.gov.au/places-to-see/parks/grampians-national-park/things-to-do/grampians-peaks-trail/3-day-hikes") Tj
+T* (}) Tj
+T* () Tj
+T* (can you insert it in my code for me on one line.) Tj
+T* () Tj
+T* (----------------------------------------------------------------------------------------) Tj
+T* () Tj
+T* (Hike 18: Bugiga and Barri Yalug 3-day Hike) Tj
+T* () Tj
+T* (Find the best route geometry you can for this Australian multi-day hike. Prioritise) Tj
+T* (official park or trail sources first. If an official GPX, KML, GeoJSON, map guide, camp) Tj
+T* (sequence, daily stage plan, route description, huts, beaches, passes, camps, or) Tj
+T* (trailheads exist, use them. If exact downloadable geometry does not exist, reconstruct) Tj
+ET
+endstream
+endobj
+53 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 52 0 R >>
+endobj
+54 0 obj
+<< /Length 3343 >>
+stream
+BT
+/F1 10 Tf
+45 784 Td
+12 TL
+(the route from the most authoritative sources you can find.) Tj
+T* () Tj
+T* (Use this process:) Tj
+T* (1. Identify the exact named start location and exact named finish location for the walk.) Tj
+T* (2. Find the exact start and finish coordinates from official or highly authoritative) Tj
+T* (sources whenever possible.) Tj
+T* (3. Find intermediate waypoint-style coordinates or named locations along the walk in) Tj
+T* (hiking order.) Tj
+T* (4. Build the route by connecting those real points along the actual walking corridor.) Tj
+T* (5. Prefer exact route anchors and official waypoint locations over broad visual) Tj
+T* (approximation.) Tj
+T* () Tj
+T* (Before returning the answer, do an internal quality check:) Tj
+T* (- confirm the route truly starts at the named start location) Tj
+T* (- confirm the route truly ends at the named finish location) Tj
+T* (- confirm the line follows the intended coast, ridge, valley, or track corridor rather) Tj
+T* (than a broad shortcut) Tj
+T* (- if the route still looks like a rough corridor, refine it before answering) Tj
+T* () Tj
+T* (Return JSON only in exactly this shape:) Tj
+T* () Tj
+T* ({) Tj
+T* (  "id": "same hike id",) Tj
+T* (  "verified_start": "name of exact start place used",) Tj
+T* (  "verified_finish": "name of exact finish place used",) Tj
+T* (  "route_quality": "short description like Official GPX-derived or Estimated from) Tj
+T* (  official itinerary",) Tj
+T* (  "route_source": "main source url",) Tj
+T* (  "supporting_sources": ["url1", "url2"],) Tj
+T* (  "route_notes": "1-2 sentence explanation of how the route was built",) Tj
+T* (  "route": [[lat, lng], [lat, lng], [lat, lng]]) Tj
+T* (}) Tj
+T* () Tj
+T* (Rules:) Tj
+T* (- The id must exactly match the hike id.) Tj
+T* (- The route must be in hiking order from start to finish.) Tj
+T* (- Aim for about one point every 500 m.) Tj
+T* (- Start by locking the exact start and finish points before shaping the middle of the) Tj
+T* (route.) Tj
+T* (- The first route coordinate must be the verified start point, you need to get this) Tj
+T* (point exactly on or you will have fucked up the entire route and i would be very) Tj
+T* (disappointed and have to go back in a prompt you.) Tj
+T* (- The last route coordinate must also be exactly on point or ill also kill you.) Tj
+T* (- The route must pass through real named intermediate locations in the correct order) Tj
+T* (whenever those are known.) Tj
+T* (- In route_notes, explicitly state the exact named start used and the exact named finish) Tj
+T* (used.) Tj
+T* (- In route_notes, explicitly state the key intermediate named locations used to shape) Tj
+T* (the route.) Tj
+T* (- Prefer many smaller shape-following segments over a few broad diagonal segments.) Tj
+T* (- Do not smooth over major bends, headlands, beaches, ridgelines, or obvious turns in) Tj
+T* (the route.) Tj
+T* (- Do not guess a broad corridor if the exact endpoints are known.) Tj
+T* (- Use official waypoint-style coordinates if they exist.) Tj
+T* (- Keep the route aligned to the actual walking corridor.) Tj
+T* (- If exact endpoints are known but the returned first or last coordinate does not match) Tj
+T* (them closely, revise the route before answering.) Tj
+T* (- Do not return markdown.) Tj
+T* (- Do not wrap the JSON in backticks.) Tj
+T* () Tj
+T* (Here is the hike:) Tj
+ET
+endstream
+endobj
+55 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 54 0 R >>
+endobj
+56 0 obj
+<< /Length 3003 >>
+stream
+BT
+/F1 10 Tf
+45 784 Td
+12 TL
+({) Tj
+T* (  "id": "bugiga-and-barri-yalug-3-day-hike",) Tj
+T* (  "name": "Bugiga and Barri Yalug 3-day Hike",) Tj
+T* (  "state": "VIC",) Tj
+T* (  "days_min": 3,) Tj
+T* (  "days_max": 3,) Tj
+T* (  "distance_km": 34,) Tj
+T* (  "lat": -37.139,) Tj
+T* (  "lng": 142.52,) Tj
+T* (  "location": "Central Grampians \(Gariwerd\)",) Tj
+T* (  "region": "Grampians",) Tj
+T* (  "description": "A 3-day central Grampians itinerary starting near Halls Gap and) Tj
+T* (  passing through Wonderland and the Serra Range.",) Tj
+T* (  "source":) Tj
+T* (  "https://www.parks.vic.gov.au/places-to-see/parks/grampians-national-park/things-to-do/grampians-peaks-trail/3-day-hikes") Tj
+T* (}) Tj
+T* () Tj
+T* (can you insert it in my code for me on one line.) Tj
+T* () Tj
+T* (----------------------------------------------------------------------------------------) Tj
+T* () Tj
+T* (Hike 19: Duwul and Durd Durd 3-day Hike) Tj
+T* () Tj
+T* (Find the best route geometry you can for this Australian multi-day hike. Prioritise) Tj
+T* (official park or trail sources first. If an official GPX, KML, GeoJSON, map guide, camp) Tj
+T* (sequence, daily stage plan, route description, huts, beaches, passes, camps, or) Tj
+T* (trailheads exist, use them. If exact downloadable geometry does not exist, reconstruct) Tj
+T* (the route from the most authoritative sources you can find.) Tj
+T* () Tj
+T* (Use this process:) Tj
+T* (1. Identify the exact named start location and exact named finish location for the walk.) Tj
+T* (2. Find the exact start and finish coordinates from official or highly authoritative) Tj
+T* (sources whenever possible.) Tj
+T* (3. Find intermediate waypoint-style coordinates or named locations along the walk in) Tj
+T* (hiking order.) Tj
+T* (4. Build the route by connecting those real points along the actual walking corridor.) Tj
+T* (5. Prefer exact route anchors and official waypoint locations over broad visual) Tj
+T* (approximation.) Tj
+T* () Tj
+T* (Before returning the answer, do an internal quality check:) Tj
+T* (- confirm the route truly starts at the named start location) Tj
+T* (- confirm the route truly ends at the named finish location) Tj
+T* (- confirm the line follows the intended coast, ridge, valley, or track corridor rather) Tj
+T* (than a broad shortcut) Tj
+T* (- if the route still looks like a rough corridor, refine it before answering) Tj
+T* () Tj
+T* (Return JSON only in exactly this shape:) Tj
+T* () Tj
+T* ({) Tj
+T* (  "id": "same hike id",) Tj
+T* (  "verified_start": "name of exact start place used",) Tj
+T* (  "verified_finish": "name of exact finish place used",) Tj
+T* (  "route_quality": "short description like Official GPX-derived or Estimated from) Tj
+T* (  official itinerary",) Tj
+T* (  "route_source": "main source url",) Tj
+T* (  "supporting_sources": ["url1", "url2"],) Tj
+T* (  "route_notes": "1-2 sentence explanation of how the route was built",) Tj
+T* (  "route": [[lat, lng], [lat, lng], [lat, lng]]) Tj
+T* (}) Tj
+T* () Tj
+T* (Rules:) Tj
+ET
+endstream
+endobj
+57 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 56 0 R >>
+endobj
+58 0 obj
+<< /Length 3336 >>
+stream
+BT
+/F1 10 Tf
+45 784 Td
+12 TL
+(- The id must exactly match the hike id.) Tj
+T* (- The route must be in hiking order from start to finish.) Tj
+T* (- Aim for about one point every 500 m.) Tj
+T* (- Start by locking the exact start and finish points before shaping the middle of the) Tj
+T* (route.) Tj
+T* (- The first route coordinate must be the verified start point, you need to get this) Tj
+T* (point exactly on or you will have fucked up the entire route and i would be very) Tj
+T* (disappointed and have to go back in a prompt you.) Tj
+T* (- The last route coordinate must also be exactly on point or ill also kill you.) Tj
+T* (- The route must pass through real named intermediate locations in the correct order) Tj
+T* (whenever those are known.) Tj
+T* (- In route_notes, explicitly state the exact named start used and the exact named finish) Tj
+T* (used.) Tj
+T* (- In route_notes, explicitly state the key intermediate named locations used to shape) Tj
+T* (the route.) Tj
+T* (- Prefer many smaller shape-following segments over a few broad diagonal segments.) Tj
+T* (- Do not smooth over major bends, headlands, beaches, ridgelines, or obvious turns in) Tj
+T* (the route.) Tj
+T* (- Do not guess a broad corridor if the exact endpoints are known.) Tj
+T* (- Use official waypoint-style coordinates if they exist.) Tj
+T* (- Keep the route aligned to the actual walking corridor.) Tj
+T* (- If exact endpoints are known but the returned first or last coordinate does not match) Tj
+T* (them closely, revise the route before answering.) Tj
+T* (- Do not return markdown.) Tj
+T* (- Do not wrap the JSON in backticks.) Tj
+T* () Tj
+T* (Here is the hike:) Tj
+T* ({) Tj
+T* (  "id": "duwul-and-durd-durd-3-day-hike",) Tj
+T* (  "name": "Duwul and Durd Durd 3-day Hike",) Tj
+T* (  "state": "VIC",) Tj
+T* (  "days_min": 3,) Tj
+T* (  "days_max": 3,) Tj
+T* (  "distance_km": 33,) Tj
+T* (  "lat": -37.213,) Tj
+T* (  "lng": 142.504,) Tj
+T* (  "location": "Central to Southern Grampians \(Gariwerd\)",) Tj
+T* (  "region": "Grampians",) Tj
+T* (  "description": "A tough 3-day mountain walk across exposed high country in the) Tj
+T* (  Grampians Peaks Trail.",) Tj
+T* (  "source":) Tj
+T* (  "https://www.parks.vic.gov.au/places-to-see/parks/grampians-national-park/things-to-do/grampians-peaks-trail/3-day-hikes") Tj
+T* (}) Tj
+T* () Tj
+T* (can you insert it in my code for me on one line.) Tj
+T* () Tj
+T* (----------------------------------------------------------------------------------------) Tj
+T* () Tj
+T* (Hike 20: Yarram and Wannon 3-day Hike) Tj
+T* () Tj
+T* (Find the best route geometry you can for this Australian multi-day hike. Prioritise) Tj
+T* (official park or trail sources first. If an official GPX, KML, GeoJSON, map guide, camp) Tj
+T* (sequence, daily stage plan, route description, huts, beaches, passes, camps, or) Tj
+T* (trailheads exist, use them. If exact downloadable geometry does not exist, reconstruct) Tj
+T* (the route from the most authoritative sources you can find.) Tj
+T* () Tj
+T* (Use this process:) Tj
+T* (1. Identify the exact named start location and exact named finish location for the walk.) Tj
+T* (2. Find the exact start and finish coordinates from official or highly authoritative) Tj
+T* (sources whenever possible.) Tj
+T* (3. Find intermediate waypoint-style coordinates or named locations along the walk in) Tj
+ET
+endstream
+endobj
+59 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 58 0 R >>
+endobj
+60 0 obj
+<< /Length 3135 >>
+stream
+BT
+/F1 10 Tf
+45 784 Td
+12 TL
+(hiking order.) Tj
+T* (4. Build the route by connecting those real points along the actual walking corridor.) Tj
+T* (5. Prefer exact route anchors and official waypoint locations over broad visual) Tj
+T* (approximation.) Tj
+T* () Tj
+T* (Before returning the answer, do an internal quality check:) Tj
+T* (- confirm the route truly starts at the named start location) Tj
+T* (- confirm the route truly ends at the named finish location) Tj
+T* (- confirm the line follows the intended coast, ridge, valley, or track corridor rather) Tj
+T* (than a broad shortcut) Tj
+T* (- if the route still looks like a rough corridor, refine it before answering) Tj
+T* () Tj
+T* (Return JSON only in exactly this shape:) Tj
+T* () Tj
+T* ({) Tj
+T* (  "id": "same hike id",) Tj
+T* (  "verified_start": "name of exact start place used",) Tj
+T* (  "verified_finish": "name of exact finish place used",) Tj
+T* (  "route_quality": "short description like Official GPX-derived or Estimated from) Tj
+T* (  official itinerary",) Tj
+T* (  "route_source": "main source url",) Tj
+T* (  "supporting_sources": ["url1", "url2"],) Tj
+T* (  "route_notes": "1-2 sentence explanation of how the route was built",) Tj
+T* (  "route": [[lat, lng], [lat, lng], [lat, lng]]) Tj
+T* (}) Tj
+T* () Tj
+T* (Rules:) Tj
+T* (- The id must exactly match the hike id.) Tj
+T* (- The route must be in hiking order from start to finish.) Tj
+T* (- Aim for about one point every 500 m.) Tj
+T* (- Start by locking the exact start and finish points before shaping the middle of the) Tj
+T* (route.) Tj
+T* (- The first route coordinate must be the verified start point, you need to get this) Tj
+T* (point exactly on or you will have fucked up the entire route and i would be very) Tj
+T* (disappointed and have to go back in a prompt you.) Tj
+T* (- The last route coordinate must also be exactly on point or ill also kill you.) Tj
+T* (- The route must pass through real named intermediate locations in the correct order) Tj
+T* (whenever those are known.) Tj
+T* (- In route_notes, explicitly state the exact named start used and the exact named finish) Tj
+T* (used.) Tj
+T* (- In route_notes, explicitly state the key intermediate named locations used to shape) Tj
+T* (the route.) Tj
+T* (- Prefer many smaller shape-following segments over a few broad diagonal segments.) Tj
+T* (- Do not smooth over major bends, headlands, beaches, ridgelines, or obvious turns in) Tj
+T* (the route.) Tj
+T* (- Do not guess a broad corridor if the exact endpoints are known.) Tj
+T* (- Use official waypoint-style coordinates if they exist.) Tj
+T* (- Keep the route aligned to the actual walking corridor.) Tj
+T* (- If exact endpoints are known but the returned first or last coordinate does not match) Tj
+T* (them closely, revise the route before answering.) Tj
+T* (- Do not return markdown.) Tj
+T* (- Do not wrap the JSON in backticks.) Tj
+T* () Tj
+T* (Here is the hike:) Tj
+T* ({) Tj
+T* (  "id": "yarram-and-wannon-3-day-hike",) Tj
+T* (  "name": "Yarram and Wannon 3-day Hike",) Tj
+T* (  "state": "VIC",) Tj
+T* (  "days_min": 3,) Tj
+T* (  "days_max": 3,) Tj
+T* (  "distance_km": 35,) Tj
+ET
+endstream
+endobj
+61 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 60 0 R >>
+endobj
+62 0 obj
+<< /Length 3219 >>
+stream
+BT
+/F1 10 Tf
+45 784 Td
+12 TL
+(  "lat": -37.432,) Tj
+T* (  "lng": 142.478,) Tj
+T* (  "location": "Southern Grampians \(Gariwerd\)",) Tj
+T* (  "region": "Grampians",) Tj
+T* (  "description": "A quieter 3-day southern section of the Grampians Peaks Trail through) Tj
+T* (  remote terrain.",) Tj
+T* (  "source":) Tj
+T* (  "https://www.parks.vic.gov.au/places-to-see/parks/grampians-national-park/things-to-do/grampians-peaks-trail/3-day-hikes") Tj
+T* (}) Tj
+T* () Tj
+T* (can you insert it in my code for me on one line.) Tj
+T* () Tj
+T* (----------------------------------------------------------------------------------------) Tj
+T* () Tj
+T* (Hike 21: Djardji-djawara and Mud-dadjug 3-day Hike) Tj
+T* () Tj
+T* (Find the best route geometry you can for this Australian multi-day hike. Prioritise) Tj
+T* (official park or trail sources first. If an official GPX, KML, GeoJSON, map guide, camp) Tj
+T* (sequence, daily stage plan, route description, huts, beaches, passes, camps, or) Tj
+T* (trailheads exist, use them. If exact downloadable geometry does not exist, reconstruct) Tj
+T* (the route from the most authoritative sources you can find.) Tj
+T* () Tj
+T* (Use this process:) Tj
+T* (1. Identify the exact named start location and exact named finish location for the walk.) Tj
+T* (2. Find the exact start and finish coordinates from official or highly authoritative) Tj
+T* (sources whenever possible.) Tj
+T* (3. Find intermediate waypoint-style coordinates or named locations along the walk in) Tj
+T* (hiking order.) Tj
+T* (4. Build the route by connecting those real points along the actual walking corridor.) Tj
+T* (5. Prefer exact route anchors and official waypoint locations over broad visual) Tj
+T* (approximation.) Tj
+T* () Tj
+T* (Before returning the answer, do an internal quality check:) Tj
+T* (- confirm the route truly starts at the named start location) Tj
+T* (- confirm the route truly ends at the named finish location) Tj
+T* (- confirm the line follows the intended coast, ridge, valley, or track corridor rather) Tj
+T* (than a broad shortcut) Tj
+T* (- if the route still looks like a rough corridor, refine it before answering) Tj
+T* () Tj
+T* (Return JSON only in exactly this shape:) Tj
+T* () Tj
+T* ({) Tj
+T* (  "id": "same hike id",) Tj
+T* (  "verified_start": "name of exact start place used",) Tj
+T* (  "verified_finish": "name of exact finish place used",) Tj
+T* (  "route_quality": "short description like Official GPX-derived or Estimated from) Tj
+T* (  official itinerary",) Tj
+T* (  "route_source": "main source url",) Tj
+T* (  "supporting_sources": ["url1", "url2"],) Tj
+T* (  "route_notes": "1-2 sentence explanation of how the route was built",) Tj
+T* (  "route": [[lat, lng], [lat, lng], [lat, lng]]) Tj
+T* (}) Tj
+T* () Tj
+T* (Rules:) Tj
+T* (- The id must exactly match the hike id.) Tj
+T* (- The route must be in hiking order from start to finish.) Tj
+T* (- Aim for about one point every 500 m.) Tj
+T* (- Start by locking the exact start and finish points before shaping the middle of the) Tj
+T* (route.) Tj
+T* (- The first route coordinate must be the verified start point, you need to get this) Tj
+T* (point exactly on or you will have fucked up the entire route and i would be very) Tj
+ET
+endstream
+endobj
+63 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 62 0 R >>
+endobj
+64 0 obj
+<< /Length 3270 >>
+stream
+BT
+/F1 10 Tf
+45 784 Td
+12 TL
+(disappointed and have to go back in a prompt you.) Tj
+T* (- The last route coordinate must also be exactly on point or ill also kill you.) Tj
+T* (- The route must pass through real named intermediate locations in the correct order) Tj
+T* (whenever those are known.) Tj
+T* (- In route_notes, explicitly state the exact named start used and the exact named finish) Tj
+T* (used.) Tj
+T* (- In route_notes, explicitly state the key intermediate named locations used to shape) Tj
+T* (the route.) Tj
+T* (- Prefer many smaller shape-following segments over a few broad diagonal segments.) Tj
+T* (- Do not smooth over major bends, headlands, beaches, ridgelines, or obvious turns in) Tj
+T* (the route.) Tj
+T* (- Do not guess a broad corridor if the exact endpoints are known.) Tj
+T* (- Use official waypoint-style coordinates if they exist.) Tj
+T* (- Keep the route aligned to the actual walking corridor.) Tj
+T* (- If exact endpoints are known but the returned first or last coordinate does not match) Tj
+T* (them closely, revise the route before answering.) Tj
+T* (- Do not return markdown.) Tj
+T* (- Do not wrap the JSON in backticks.) Tj
+T* () Tj
+T* (Here is the hike:) Tj
+T* ({) Tj
+T* (  "id": "djardji-djawara-and-mud-dadjug-3-day-hike",) Tj
+T* (  "name": "Djardji-djawara and Mud-dadjug 3-day Hike",) Tj
+T* (  "state": "VIC",) Tj
+T* (  "days_min": 3,) Tj
+T* (  "days_max": 3,) Tj
+T* (  "distance_km": 36,) Tj
+T* (  "lat": -37.621,) Tj
+T* (  "lng": 142.35,) Tj
+T* (  "location": "Southern Grampians \(Gariwerd\) to Dunkeld",) Tj
+T* (  "region": "Grampians",) Tj
+T* (  "description": "A 3-day ridgeline journey finishing near Dunkeld on the southern) Tj
+T* (  skyline of Gariwerd.",) Tj
+T* (  "source":) Tj
+T* (  "https://www.parks.vic.gov.au/places-to-see/parks/grampians-national-park/things-to-do/grampians-peaks-trail/3-day-hikes") Tj
+T* (}) Tj
+T* () Tj
+T* (can you insert it in my code for me on one line.) Tj
+T* () Tj
+T* (----------------------------------------------------------------------------------------) Tj
+T* () Tj
+T* (Hike 22: Hume and Hovell Track) Tj
+T* () Tj
+T* (Find the best route geometry you can for this Australian multi-day hike. Prioritise) Tj
+T* (official park or trail sources first. If an official GPX, KML, GeoJSON, map guide, camp) Tj
+T* (sequence, daily stage plan, route description, huts, beaches, passes, camps, or) Tj
+T* (trailheads exist, use them. If exact downloadable geometry does not exist, reconstruct) Tj
+T* (the route from the most authoritative sources you can find.) Tj
+T* () Tj
+T* (Use this process:) Tj
+T* (1. Identify the exact named start location and exact named finish location for the walk.) Tj
+T* (2. Find the exact start and finish coordinates from official or highly authoritative) Tj
+T* (sources whenever possible.) Tj
+T* (3. Find intermediate waypoint-style coordinates or named locations along the walk in) Tj
+T* (hiking order.) Tj
+T* (4. Build the route by connecting those real points along the actual walking corridor.) Tj
+T* (5. Prefer exact route anchors and official waypoint locations over broad visual) Tj
+T* (approximation.) Tj
+T* () Tj
+T* (Before returning the answer, do an internal quality check:) Tj
+T* (- confirm the route truly starts at the named start location) Tj
+ET
+endstream
+endobj
+65 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 64 0 R >>
+endobj
+66 0 obj
+<< /Length 3141 >>
+stream
+BT
+/F1 10 Tf
+45 784 Td
+12 TL
+(- confirm the route truly ends at the named finish location) Tj
+T* (- confirm the line follows the intended coast, ridge, valley, or track corridor rather) Tj
+T* (than a broad shortcut) Tj
+T* (- if the route still looks like a rough corridor, refine it before answering) Tj
+T* () Tj
+T* (Return JSON only in exactly this shape:) Tj
+T* () Tj
+T* ({) Tj
+T* (  "id": "same hike id",) Tj
+T* (  "verified_start": "name of exact start place used",) Tj
+T* (  "verified_finish": "name of exact finish place used",) Tj
+T* (  "route_quality": "short description like Official GPX-derived or Estimated from) Tj
+T* (  official itinerary",) Tj
+T* (  "route_source": "main source url",) Tj
+T* (  "supporting_sources": ["url1", "url2"],) Tj
+T* (  "route_notes": "1-2 sentence explanation of how the route was built",) Tj
+T* (  "route": [[lat, lng], [lat, lng], [lat, lng]]) Tj
+T* (}) Tj
+T* () Tj
+T* (Rules:) Tj
+T* (- The id must exactly match the hike id.) Tj
+T* (- The route must be in hiking order from start to finish.) Tj
+T* (- Aim for about one point every 500 m.) Tj
+T* (- Start by locking the exact start and finish points before shaping the middle of the) Tj
+T* (route.) Tj
+T* (- The first route coordinate must be the verified start point, you need to get this) Tj
+T* (point exactly on or you will have fucked up the entire route and i would be very) Tj
+T* (disappointed and have to go back in a prompt you.) Tj
+T* (- The last route coordinate must also be exactly on point or ill also kill you.) Tj
+T* (- The route must pass through real named intermediate locations in the correct order) Tj
+T* (whenever those are known.) Tj
+T* (- In route_notes, explicitly state the exact named start used and the exact named finish) Tj
+T* (used.) Tj
+T* (- In route_notes, explicitly state the key intermediate named locations used to shape) Tj
+T* (the route.) Tj
+T* (- Prefer many smaller shape-following segments over a few broad diagonal segments.) Tj
+T* (- Do not smooth over major bends, headlands, beaches, ridgelines, or obvious turns in) Tj
+T* (the route.) Tj
+T* (- Do not guess a broad corridor if the exact endpoints are known.) Tj
+T* (- Use official waypoint-style coordinates if they exist.) Tj
+T* (- Keep the route aligned to the actual walking corridor.) Tj
+T* (- If exact endpoints are known but the returned first or last coordinate does not match) Tj
+T* (them closely, revise the route before answering.) Tj
+T* (- Do not return markdown.) Tj
+T* (- Do not wrap the JSON in backticks.) Tj
+T* () Tj
+T* (Here is the hike:) Tj
+T* ({) Tj
+T* (  "id": "hume-and-hovell-track",) Tj
+T* (  "name": "Hume and Hovell Track",) Tj
+T* (  "state": "NSW",) Tj
+T* (  "days_min": 18,) Tj
+T* (  "days_max": 26,) Tj
+T* (  "distance_km": 426,) Tj
+T* (  "lat": -35.948,) Tj
+T* (  "lng": 147.812,) Tj
+T* (  "location": "Yass to Albury, South-Eastern NSW",) Tj
+T* (  "region": "Snowy Valleys and Riverina",) Tj
+T* (  "description": "A fully signposted long-distance walking track across south-eastern) Tj
+T* (  NSW following the historic Hume and Hovell expedition route.",) Tj
+T* (  "source": "https://www.humeandhovelltrack.com.au/") Tj
+ET
+endstream
+endobj
+67 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 66 0 R >>
+endobj
+68 0 obj
+<< /Length 3306 >>
+stream
+BT
+/F1 10 Tf
+45 784 Td
+12 TL
+(}) Tj
+T* () Tj
+T* (can you insert it in my code for me on one line.) Tj
+T* () Tj
+T* (----------------------------------------------------------------------------------------) Tj
+T* () Tj
+T* (Hike 23: 8-day NSW North Coast and Tablelands Walking Tour) Tj
+T* () Tj
+T* (Find the best route geometry you can for this Australian multi-day hike. Prioritise) Tj
+T* (official park or trail sources first. If an official GPX, KML, GeoJSON, map guide, camp) Tj
+T* (sequence, daily stage plan, route description, huts, beaches, passes, camps, or) Tj
+T* (trailheads exist, use them. If exact downloadable geometry does not exist, reconstruct) Tj
+T* (the route from the most authoritative sources you can find.) Tj
+T* () Tj
+T* (Use this process:) Tj
+T* (1. Identify the exact named start location and exact named finish location for the walk.) Tj
+T* (2. Find the exact start and finish coordinates from official or highly authoritative) Tj
+T* (sources whenever possible.) Tj
+T* (3. Find intermediate waypoint-style coordinates or named locations along the walk in) Tj
+T* (hiking order.) Tj
+T* (4. Build the route by connecting those real points along the actual walking corridor.) Tj
+T* (5. Prefer exact route anchors and official waypoint locations over broad visual) Tj
+T* (approximation.) Tj
+T* () Tj
+T* (Before returning the answer, do an internal quality check:) Tj
+T* (- confirm the route truly starts at the named start location) Tj
+T* (- confirm the route truly ends at the named finish location) Tj
+T* (- confirm the line follows the intended coast, ridge, valley, or track corridor rather) Tj
+T* (than a broad shortcut) Tj
+T* (- if the route still looks like a rough corridor, refine it before answering) Tj
+T* () Tj
+T* (Return JSON only in exactly this shape:) Tj
+T* () Tj
+T* ({) Tj
+T* (  "id": "same hike id",) Tj
+T* (  "verified_start": "name of exact start place used",) Tj
+T* (  "verified_finish": "name of exact finish place used",) Tj
+T* (  "route_quality": "short description like Official GPX-derived or Estimated from) Tj
+T* (  official itinerary",) Tj
+T* (  "route_source": "main source url",) Tj
+T* (  "supporting_sources": ["url1", "url2"],) Tj
+T* (  "route_notes": "1-2 sentence explanation of how the route was built",) Tj
+T* (  "route": [[lat, lng], [lat, lng], [lat, lng]]) Tj
+T* (}) Tj
+T* () Tj
+T* (Rules:) Tj
+T* (- The id must exactly match the hike id.) Tj
+T* (- The route must be in hiking order from start to finish.) Tj
+T* (- Aim for about one point every 500 m.) Tj
+T* (- Start by locking the exact start and finish points before shaping the middle of the) Tj
+T* (route.) Tj
+T* (- The first route coordinate must be the verified start point, you need to get this) Tj
+T* (point exactly on or you will have fucked up the entire route and i would be very) Tj
+T* (disappointed and have to go back in a prompt you.) Tj
+T* (- The last route coordinate must also be exactly on point or ill also kill you.) Tj
+T* (- The route must pass through real named intermediate locations in the correct order) Tj
+T* (whenever those are known.) Tj
+T* (- In route_notes, explicitly state the exact named start used and the exact named finish) Tj
+T* (used.) Tj
+T* (- In route_notes, explicitly state the key intermediate named locations used to shape) Tj
+T* (the route.) Tj
+ET
+endstream
+endobj
+69 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 68 0 R >>
+endobj
+70 0 obj
+<< /Length 3176 >>
+stream
+BT
+/F1 10 Tf
+45 784 Td
+12 TL
+(- Prefer many smaller shape-following segments over a few broad diagonal segments.) Tj
+T* (- Do not smooth over major bends, headlands, beaches, ridgelines, or obvious turns in) Tj
+T* (the route.) Tj
+T* (- Do not guess a broad corridor if the exact endpoints are known.) Tj
+T* (- Use official waypoint-style coordinates if they exist.) Tj
+T* (- Keep the route aligned to the actual walking corridor.) Tj
+T* (- If exact endpoints are known but the returned first or last coordinate does not match) Tj
+T* (them closely, revise the route before answering.) Tj
+T* (- Do not return markdown.) Tj
+T* (- Do not wrap the JSON in backticks.) Tj
+T* () Tj
+T* (Here is the hike:) Tj
+T* ({) Tj
+T* (  "id": "nsw-north-coast-and-tablelands-walking-tour",) Tj
+T* (  "name": "8-day NSW North Coast and Tablelands Walking Tour",) Tj
+T* (  "state": "NSW",) Tj
+T* (  "days_min": 8,) Tj
+T* (  "days_max": 8,) Tj
+T* (  "distance_km": null,) Tj
+T* (  "lat": -30.341,) Tj
+T* (  "lng": 152.739,) Tj
+T* (  "location": "Dorrigo National Park and surrounds",) Tj
+T* (  "region": "North Coast and Northern Tablelands",) Tj
+T* (  "description": "An official NSW National Parks guided walking tour linking coastal,) Tj
+T* (  rainforest and tablelands landscapes over 8 days.",) Tj
+T* (  "source":) Tj
+T* (  "https://www.nationalparks.nsw.gov.au/things-to-do/guided-tours/8-day-nsw-north-coast-tablelands-walking-tour") Tj
+T* (}) Tj
+T* () Tj
+T* (can you insert it in my code for me on one line.) Tj
+T* () Tj
+T* (----------------------------------------------------------------------------------------) Tj
+T* () Tj
+T* (Hike 24: K'gari Great Walk) Tj
+T* () Tj
+T* (Find the best route geometry you can for this Australian multi-day hike. Prioritise) Tj
+T* (official park or trail sources first. If an official GPX, KML, GeoJSON, map guide, camp) Tj
+T* (sequence, daily stage plan, route description, huts, beaches, passes, camps, or) Tj
+T* (trailheads exist, use them. If exact downloadable geometry does not exist, reconstruct) Tj
+T* (the route from the most authoritative sources you can find.) Tj
+T* () Tj
+T* (Use this process:) Tj
+T* (1. Identify the exact named start location and exact named finish location for the walk.) Tj
+T* (2. Find the exact start and finish coordinates from official or highly authoritative) Tj
+T* (sources whenever possible.) Tj
+T* (3. Find intermediate waypoint-style coordinates or named locations along the walk in) Tj
+T* (hiking order.) Tj
+T* (4. Build the route by connecting those real points along the actual walking corridor.) Tj
+T* (5. Prefer exact route anchors and official waypoint locations over broad visual) Tj
+T* (approximation.) Tj
+T* () Tj
+T* (Before returning the answer, do an internal quality check:) Tj
+T* (- confirm the route truly starts at the named start location) Tj
+T* (- confirm the route truly ends at the named finish location) Tj
+T* (- confirm the line follows the intended coast, ridge, valley, or track corridor rather) Tj
+T* (than a broad shortcut) Tj
+T* (- if the route still looks like a rough corridor, refine it before answering) Tj
+T* () Tj
+T* (Return JSON only in exactly this shape:) Tj
+T* () Tj
+T* ({) Tj
+ET
+endstream
+endobj
+71 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 70 0 R >>
+endobj
+72 0 obj
+<< /Length 3022 >>
+stream
+BT
+/F1 10 Tf
+45 784 Td
+12 TL
+(  "id": "same hike id",) Tj
+T* (  "verified_start": "name of exact start place used",) Tj
+T* (  "verified_finish": "name of exact finish place used",) Tj
+T* (  "route_quality": "short description like Official GPX-derived or Estimated from) Tj
+T* (  official itinerary",) Tj
+T* (  "route_source": "main source url",) Tj
+T* (  "supporting_sources": ["url1", "url2"],) Tj
+T* (  "route_notes": "1-2 sentence explanation of how the route was built",) Tj
+T* (  "route": [[lat, lng], [lat, lng], [lat, lng]]) Tj
+T* (}) Tj
+T* () Tj
+T* (Rules:) Tj
+T* (- The id must exactly match the hike id.) Tj
+T* (- The route must be in hiking order from start to finish.) Tj
+T* (- Aim for about one point every 500 m.) Tj
+T* (- Start by locking the exact start and finish points before shaping the middle of the) Tj
+T* (route.) Tj
+T* (- The first route coordinate must be the verified start point, you need to get this) Tj
+T* (point exactly on or you will have fucked up the entire route and i would be very) Tj
+T* (disappointed and have to go back in a prompt you.) Tj
+T* (- The last route coordinate must also be exactly on point or ill also kill you.) Tj
+T* (- The route must pass through real named intermediate locations in the correct order) Tj
+T* (whenever those are known.) Tj
+T* (- In route_notes, explicitly state the exact named start used and the exact named finish) Tj
+T* (used.) Tj
+T* (- In route_notes, explicitly state the key intermediate named locations used to shape) Tj
+T* (the route.) Tj
+T* (- Prefer many smaller shape-following segments over a few broad diagonal segments.) Tj
+T* (- Do not smooth over major bends, headlands, beaches, ridgelines, or obvious turns in) Tj
+T* (the route.) Tj
+T* (- Do not guess a broad corridor if the exact endpoints are known.) Tj
+T* (- Use official waypoint-style coordinates if they exist.) Tj
+T* (- Keep the route aligned to the actual walking corridor.) Tj
+T* (- If exact endpoints are known but the returned first or last coordinate does not match) Tj
+T* (them closely, revise the route before answering.) Tj
+T* (- Do not return markdown.) Tj
+T* (- Do not wrap the JSON in backticks.) Tj
+T* () Tj
+T* (Here is the hike:) Tj
+T* ({) Tj
+T* (  "id": "kgari-great-walk",) Tj
+T* (  "name": "K'gari Great Walk",) Tj
+T* (  "state": "QLD",) Tj
+T* (  "days_min": 8,) Tj
+T* (  "days_max": 8,) Tj
+T* (  "distance_km": 90,) Tj
+T* (  "lat": -25.425,) Tj
+T* (  "lng": 153.037,) Tj
+T* (  "location": "K'gari, Great Sandy National Park",) Tj
+T* (  "region": "Fraser Coast",) Tj
+T* (  "description": "An 8-day island crossing through rainforest, dunes, lakes and cultural) Tj
+T* (  sites on K'gari.",) Tj
+T* (  "source":) Tj
+T* (  "https://parks.qld.gov.au/parks/kgari-fraser/journeys/kgari-fraser-island-great-walk") Tj
+T* (}) Tj
+T* () Tj
+T* (can you insert it in my code for me on one line.) Tj
+T* () Tj
+T* (----------------------------------------------------------------------------------------) Tj
+T* () Tj
+T* (Hike 25: Great Ocean Walk: The Whole Eight Days) Tj
+ET
+endstream
+endobj
+73 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 72 0 R >>
+endobj
+74 0 obj
+<< /Length 3552 >>
+stream
+BT
+/F1 10 Tf
+45 784 Td
+12 TL
+() Tj
+T* (Find the best route geometry you can for this Australian multi-day hike. Prioritise) Tj
+T* (official park or trail sources first. If an official GPX, KML, GeoJSON, map guide, camp) Tj
+T* (sequence, daily stage plan, route description, huts, beaches, passes, camps, or) Tj
+T* (trailheads exist, use them. If exact downloadable geometry does not exist, reconstruct) Tj
+T* (the route from the most authoritative sources you can find.) Tj
+T* () Tj
+T* (Use this process:) Tj
+T* (1. Identify the exact named start location and exact named finish location for the walk.) Tj
+T* (2. Find the exact start and finish coordinates from official or highly authoritative) Tj
+T* (sources whenever possible.) Tj
+T* (3. Find intermediate waypoint-style coordinates or named locations along the walk in) Tj
+T* (hiking order.) Tj
+T* (4. Build the route by connecting those real points along the actual walking corridor.) Tj
+T* (5. Prefer exact route anchors and official waypoint locations over broad visual) Tj
+T* (approximation.) Tj
+T* () Tj
+T* (Before returning the answer, do an internal quality check:) Tj
+T* (- confirm the route truly starts at the named start location) Tj
+T* (- confirm the route truly ends at the named finish location) Tj
+T* (- confirm the line follows the intended coast, ridge, valley, or track corridor rather) Tj
+T* (than a broad shortcut) Tj
+T* (- if the route still looks like a rough corridor, refine it before answering) Tj
+T* () Tj
+T* (Return JSON only in exactly this shape:) Tj
+T* () Tj
+T* ({) Tj
+T* (  "id": "same hike id",) Tj
+T* (  "verified_start": "name of exact start place used",) Tj
+T* (  "verified_finish": "name of exact finish place used",) Tj
+T* (  "route_quality": "short description like Official GPX-derived or Estimated from) Tj
+T* (  official itinerary",) Tj
+T* (  "route_source": "main source url",) Tj
+T* (  "supporting_sources": ["url1", "url2"],) Tj
+T* (  "route_notes": "1-2 sentence explanation of how the route was built",) Tj
+T* (  "route": [[lat, lng], [lat, lng], [lat, lng]]) Tj
+T* (}) Tj
+T* () Tj
+T* (Rules:) Tj
+T* (- The id must exactly match the hike id.) Tj
+T* (- The route must be in hiking order from start to finish.) Tj
+T* (- Aim for about one point every 500 m.) Tj
+T* (- Start by locking the exact start and finish points before shaping the middle of the) Tj
+T* (route.) Tj
+T* (- The first route coordinate must be the verified start point, you need to get this) Tj
+T* (point exactly on or you will have fucked up the entire route and i would be very) Tj
+T* (disappointed and have to go back in a prompt you.) Tj
+T* (- The last route coordinate must also be exactly on point or ill also kill you.) Tj
+T* (- The route must pass through real named intermediate locations in the correct order) Tj
+T* (whenever those are known.) Tj
+T* (- In route_notes, explicitly state the exact named start used and the exact named finish) Tj
+T* (used.) Tj
+T* (- In route_notes, explicitly state the key intermediate named locations used to shape) Tj
+T* (the route.) Tj
+T* (- Prefer many smaller shape-following segments over a few broad diagonal segments.) Tj
+T* (- Do not smooth over major bends, headlands, beaches, ridgelines, or obvious turns in) Tj
+T* (the route.) Tj
+T* (- Do not guess a broad corridor if the exact endpoints are known.) Tj
+T* (- Use official waypoint-style coordinates if they exist.) Tj
+T* (- Keep the route aligned to the actual walking corridor.) Tj
+T* (- If exact endpoints are known but the returned first or last coordinate does not match) Tj
+ET
+endstream
+endobj
+75 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 74 0 R >>
+endobj
+76 0 obj
+<< /Length 2983 >>
+stream
+BT
+/F1 10 Tf
+45 784 Td
+12 TL
+(them closely, revise the route before answering.) Tj
+T* (- Do not return markdown.) Tj
+T* (- Do not wrap the JSON in backticks.) Tj
+T* () Tj
+T* (Here is the hike:) Tj
+T* ({) Tj
+T* (  "id": "great-ocean-walk-8-day",) Tj
+T* (  "name": "Great Ocean Walk: The Whole Eight Days",) Tj
+T* (  "state": "VIC",) Tj
+T* (  "days_min": 8,) Tj
+T* (  "days_max": 8,) Tj
+T* (  "distance_km": 110,) Tj
+T* (  "lat": -38.759,) Tj
+T* (  "lng": 143.67,) Tj
+T* (  "location": "Apollo Bay to Twelve Apostles",) Tj
+T* (  "region": "Great Ocean Road",) Tj
+T* (  "description": "The full 8-day end-to-end Great Ocean Walk along beaches, cliffs,) Tj
+T* (  heathland and tall forest.",) Tj
+T* (  "source":) Tj
+T* (  "https://www.parks.vic.gov.au/places-to-see/parks/great-otway-national-park/things-to-do/great-ocean-walk/the-whole-eight-days") Tj
+T* (}) Tj
+T* () Tj
+T* (can you insert it in my code for me on one line.) Tj
+T* () Tj
+T* (----------------------------------------------------------------------------------------) Tj
+T* () Tj
+T* (Hike 26: Great South West Walk) Tj
+T* () Tj
+T* (Find the best route geometry you can for this Australian multi-day hike. Prioritise) Tj
+T* (official park or trail sources first. If an official GPX, KML, GeoJSON, map guide, camp) Tj
+T* (sequence, daily stage plan, route description, huts, beaches, passes, camps, or) Tj
+T* (trailheads exist, use them. If exact downloadable geometry does not exist, reconstruct) Tj
+T* (the route from the most authoritative sources you can find.) Tj
+T* () Tj
+T* (Use this process:) Tj
+T* (1. Identify the exact named start location and exact named finish location for the walk.) Tj
+T* (2. Find the exact start and finish coordinates from official or highly authoritative) Tj
+T* (sources whenever possible.) Tj
+T* (3. Find intermediate waypoint-style coordinates or named locations along the walk in) Tj
+T* (hiking order.) Tj
+T* (4. Build the route by connecting those real points along the actual walking corridor.) Tj
+T* (5. Prefer exact route anchors and official waypoint locations over broad visual) Tj
+T* (approximation.) Tj
+T* () Tj
+T* (Before returning the answer, do an internal quality check:) Tj
+T* (- confirm the route truly starts at the named start location) Tj
+T* (- confirm the route truly ends at the named finish location) Tj
+T* (- confirm the line follows the intended coast, ridge, valley, or track corridor rather) Tj
+T* (than a broad shortcut) Tj
+T* (- if the route still looks like a rough corridor, refine it before answering) Tj
+T* () Tj
+T* (Return JSON only in exactly this shape:) Tj
+T* () Tj
+T* ({) Tj
+T* (  "id": "same hike id",) Tj
+T* (  "verified_start": "name of exact start place used",) Tj
+T* (  "verified_finish": "name of exact finish place used",) Tj
+T* (  "route_quality": "short description like Official GPX-derived or Estimated from) Tj
+T* (  official itinerary",) Tj
+T* (  "route_source": "main source url",) Tj
+T* (  "supporting_sources": ["url1", "url2"],) Tj
+ET
+endstream
+endobj
+77 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 76 0 R >>
+endobj
+78 0 obj
+<< /Length 3155 >>
+stream
+BT
+/F1 10 Tf
+45 784 Td
+12 TL
+(  "route_notes": "1-2 sentence explanation of how the route was built",) Tj
+T* (  "route": [[lat, lng], [lat, lng], [lat, lng]]) Tj
+T* (}) Tj
+T* () Tj
+T* (Rules:) Tj
+T* (- The id must exactly match the hike id.) Tj
+T* (- The route must be in hiking order from start to finish.) Tj
+T* (- Aim for about one point every 500 m.) Tj
+T* (- Start by locking the exact start and finish points before shaping the middle of the) Tj
+T* (route.) Tj
+T* (- The first route coordinate must be the verified start point, you need to get this) Tj
+T* (point exactly on or you will have fucked up the entire route and i would be very) Tj
+T* (disappointed and have to go back in a prompt you.) Tj
+T* (- The last route coordinate must also be exactly on point or ill also kill you.) Tj
+T* (- The route must pass through real named intermediate locations in the correct order) Tj
+T* (whenever those are known.) Tj
+T* (- In route_notes, explicitly state the exact named start used and the exact named finish) Tj
+T* (used.) Tj
+T* (- In route_notes, explicitly state the key intermediate named locations used to shape) Tj
+T* (the route.) Tj
+T* (- Prefer many smaller shape-following segments over a few broad diagonal segments.) Tj
+T* (- Do not smooth over major bends, headlands, beaches, ridgelines, or obvious turns in) Tj
+T* (the route.) Tj
+T* (- Do not guess a broad corridor if the exact endpoints are known.) Tj
+T* (- Use official waypoint-style coordinates if they exist.) Tj
+T* (- Keep the route aligned to the actual walking corridor.) Tj
+T* (- If exact endpoints are known but the returned first or last coordinate does not match) Tj
+T* (them closely, revise the route before answering.) Tj
+T* (- Do not return markdown.) Tj
+T* (- Do not wrap the JSON in backticks.) Tj
+T* () Tj
+T* (Here is the hike:) Tj
+T* ({) Tj
+T* (  "id": "great-south-west-walk",) Tj
+T* (  "name": "Great South West Walk",) Tj
+T* (  "state": "VIC",) Tj
+T* (  "days_min": 12,) Tj
+T* (  "days_max": 12,) Tj
+T* (  "distance_km": 250,) Tj
+T* (  "lat": -38.346,) Tj
+T* (  "lng": 141.605,) Tj
+T* (  "location": "Portland and south-west Victoria",) Tj
+T* (  "region": "Great South West",) Tj
+T* (  "description": "A 12-day circular walk through coastline, forest, river gorge and) Tj
+T* (  volcanic landscapes in far western Victoria.",) Tj
+T* (  "source":) Tj
+T* (  "https://www.parks.vic.gov.au/places-to-see/parks/lower-glenelg-national-park/where-to-stay/great-south-west-walk") Tj
+T* (}) Tj
+T* () Tj
+T* (can you insert it in my code for me on one line.) Tj
+T* () Tj
+T* (----------------------------------------------------------------------------------------) Tj
+T* () Tj
+T* (Hike 27: Wilderness Coast Walk) Tj
+T* () Tj
+T* (Find the best route geometry you can for this Australian multi-day hike. Prioritise) Tj
+T* (official park or trail sources first. If an official GPX, KML, GeoJSON, map guide, camp) Tj
+T* (sequence, daily stage plan, route description, huts, beaches, passes, camps, or) Tj
+T* (trailheads exist, use them. If exact downloadable geometry does not exist, reconstruct) Tj
+T* (the route from the most authoritative sources you can find.) Tj
+T* () Tj
+ET
+endstream
+endobj
+79 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 78 0 R >>
+endobj
+80 0 obj
+<< /Length 3317 >>
+stream
+BT
+/F1 10 Tf
+45 784 Td
+12 TL
+(Use this process:) Tj
+T* (1. Identify the exact named start location and exact named finish location for the walk.) Tj
+T* (2. Find the exact start and finish coordinates from official or highly authoritative) Tj
+T* (sources whenever possible.) Tj
+T* (3. Find intermediate waypoint-style coordinates or named locations along the walk in) Tj
+T* (hiking order.) Tj
+T* (4. Build the route by connecting those real points along the actual walking corridor.) Tj
+T* (5. Prefer exact route anchors and official waypoint locations over broad visual) Tj
+T* (approximation.) Tj
+T* () Tj
+T* (Before returning the answer, do an internal quality check:) Tj
+T* (- confirm the route truly starts at the named start location) Tj
+T* (- confirm the route truly ends at the named finish location) Tj
+T* (- confirm the line follows the intended coast, ridge, valley, or track corridor rather) Tj
+T* (than a broad shortcut) Tj
+T* (- if the route still looks like a rough corridor, refine it before answering) Tj
+T* () Tj
+T* (Return JSON only in exactly this shape:) Tj
+T* () Tj
+T* ({) Tj
+T* (  "id": "same hike id",) Tj
+T* (  "verified_start": "name of exact start place used",) Tj
+T* (  "verified_finish": "name of exact finish place used",) Tj
+T* (  "route_quality": "short description like Official GPX-derived or Estimated from) Tj
+T* (  official itinerary",) Tj
+T* (  "route_source": "main source url",) Tj
+T* (  "supporting_sources": ["url1", "url2"],) Tj
+T* (  "route_notes": "1-2 sentence explanation of how the route was built",) Tj
+T* (  "route": [[lat, lng], [lat, lng], [lat, lng]]) Tj
+T* (}) Tj
+T* () Tj
+T* (Rules:) Tj
+T* (- The id must exactly match the hike id.) Tj
+T* (- The route must be in hiking order from start to finish.) Tj
+T* (- Aim for about one point every 500 m.) Tj
+T* (- Start by locking the exact start and finish points before shaping the middle of the) Tj
+T* (route.) Tj
+T* (- The first route coordinate must be the verified start point, you need to get this) Tj
+T* (point exactly on or you will have fucked up the entire route and i would be very) Tj
+T* (disappointed and have to go back in a prompt you.) Tj
+T* (- The last route coordinate must also be exactly on point or ill also kill you.) Tj
+T* (- The route must pass through real named intermediate locations in the correct order) Tj
+T* (whenever those are known.) Tj
+T* (- In route_notes, explicitly state the exact named start used and the exact named finish) Tj
+T* (used.) Tj
+T* (- In route_notes, explicitly state the key intermediate named locations used to shape) Tj
+T* (the route.) Tj
+T* (- Prefer many smaller shape-following segments over a few broad diagonal segments.) Tj
+T* (- Do not smooth over major bends, headlands, beaches, ridgelines, or obvious turns in) Tj
+T* (the route.) Tj
+T* (- Do not guess a broad corridor if the exact endpoints are known.) Tj
+T* (- Use official waypoint-style coordinates if they exist.) Tj
+T* (- Keep the route aligned to the actual walking corridor.) Tj
+T* (- If exact endpoints are known but the returned first or last coordinate does not match) Tj
+T* (them closely, revise the route before answering.) Tj
+T* (- Do not return markdown.) Tj
+T* (- Do not wrap the JSON in backticks.) Tj
+T* () Tj
+T* (Here is the hike:) Tj
+T* ({) Tj
+T* (  "id": "wilderness-coast-walk",) Tj
+ET
+endstream
+endobj
+81 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 80 0 R >>
+endobj
+82 0 obj
+<< /Length 3043 >>
+stream
+BT
+/F1 10 Tf
+45 784 Td
+12 TL
+(  "name": "Wilderness Coast Walk",) Tj
+T* (  "state": "VIC",) Tj
+T* (  "days_min": 8,) Tj
+T* (  "days_max": 10,) Tj
+T* (  "distance_km": 100,) Tj
+T* (  "lat": -37.756,) Tj
+T* (  "lng": 149.419,) Tj
+T* (  "location": "Croajingolong National Park to Nadgee border",) Tj
+T* (  "region": "Far East Gippsland",) Tj
+T* (  "description": "A remote 8 to 10 day wilderness coast trek across beaches, headlands) Tj
+T* (  and river crossings in far-east Victoria.",) Tj
+T* (  "source":) Tj
+T* (  "https://www.parks.vic.gov.au/projects/eastern-victoria/croajingolong-coastal-wilderness-experience") Tj
+T* (}) Tj
+T* () Tj
+T* (can you insert it in my code for me on one line.) Tj
+T* () Tj
+T* (----------------------------------------------------------------------------------------) Tj
+T* () Tj
+T* (Hike 28: Full Grampians Peaks Trail) Tj
+T* () Tj
+T* (Find the best route geometry you can for this Australian multi-day hike. Prioritise) Tj
+T* (official park or trail sources first. If an official GPX, KML, GeoJSON, map guide, camp) Tj
+T* (sequence, daily stage plan, route description, huts, beaches, passes, camps, or) Tj
+T* (trailheads exist, use them. If exact downloadable geometry does not exist, reconstruct) Tj
+T* (the route from the most authoritative sources you can find.) Tj
+T* () Tj
+T* (Use this process:) Tj
+T* (1. Identify the exact named start location and exact named finish location for the walk.) Tj
+T* (2. Find the exact start and finish coordinates from official or highly authoritative) Tj
+T* (sources whenever possible.) Tj
+T* (3. Find intermediate waypoint-style coordinates or named locations along the walk in) Tj
+T* (hiking order.) Tj
+T* (4. Build the route by connecting those real points along the actual walking corridor.) Tj
+T* (5. Prefer exact route anchors and official waypoint locations over broad visual) Tj
+T* (approximation.) Tj
+T* () Tj
+T* (Before returning the answer, do an internal quality check:) Tj
+T* (- confirm the route truly starts at the named start location) Tj
+T* (- confirm the route truly ends at the named finish location) Tj
+T* (- confirm the line follows the intended coast, ridge, valley, or track corridor rather) Tj
+T* (than a broad shortcut) Tj
+T* (- if the route still looks like a rough corridor, refine it before answering) Tj
+T* () Tj
+T* (Return JSON only in exactly this shape:) Tj
+T* () Tj
+T* ({) Tj
+T* (  "id": "same hike id",) Tj
+T* (  "verified_start": "name of exact start place used",) Tj
+T* (  "verified_finish": "name of exact finish place used",) Tj
+T* (  "route_quality": "short description like Official GPX-derived or Estimated from) Tj
+T* (  official itinerary",) Tj
+T* (  "route_source": "main source url",) Tj
+T* (  "supporting_sources": ["url1", "url2"],) Tj
+T* (  "route_notes": "1-2 sentence explanation of how the route was built",) Tj
+T* (  "route": [[lat, lng], [lat, lng], [lat, lng]]) Tj
+T* (}) Tj
+T* () Tj
+T* (Rules:) Tj
+T* (- The id must exactly match the hike id.) Tj
+T* (- The route must be in hiking order from start to finish.) Tj
+ET
+endstream
+endobj
+83 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 82 0 R >>
+endobj
+84 0 obj
+<< /Length 3354 >>
+stream
+BT
+/F1 10 Tf
+45 784 Td
+12 TL
+(- Aim for about one point every 500 m.) Tj
+T* (- Start by locking the exact start and finish points before shaping the middle of the) Tj
+T* (route.) Tj
+T* (- The first route coordinate must be the verified start point, you need to get this) Tj
+T* (point exactly on or you will have fucked up the entire route and i would be very) Tj
+T* (disappointed and have to go back in a prompt you.) Tj
+T* (- The last route coordinate must also be exactly on point or ill also kill you.) Tj
+T* (- The route must pass through real named intermediate locations in the correct order) Tj
+T* (whenever those are known.) Tj
+T* (- In route_notes, explicitly state the exact named start used and the exact named finish) Tj
+T* (used.) Tj
+T* (- In route_notes, explicitly state the key intermediate named locations used to shape) Tj
+T* (the route.) Tj
+T* (- Prefer many smaller shape-following segments over a few broad diagonal segments.) Tj
+T* (- Do not smooth over major bends, headlands, beaches, ridgelines, or obvious turns in) Tj
+T* (the route.) Tj
+T* (- Do not guess a broad corridor if the exact endpoints are known.) Tj
+T* (- Use official waypoint-style coordinates if they exist.) Tj
+T* (- Keep the route aligned to the actual walking corridor.) Tj
+T* (- If exact endpoints are known but the returned first or last coordinate does not match) Tj
+T* (them closely, revise the route before answering.) Tj
+T* (- Do not return markdown.) Tj
+T* (- Do not wrap the JSON in backticks.) Tj
+T* () Tj
+T* (Here is the hike:) Tj
+T* ({) Tj
+T* (  "id": "full-grampians-peaks-trail",) Tj
+T* (  "name": "Full Grampians Peaks Trail",) Tj
+T* (  "state": "VIC",) Tj
+T* (  "days_min": 13,) Tj
+T* (  "days_max": 13,) Tj
+T* (  "distance_km": 160,) Tj
+T* (  "lat": -37.168,) Tj
+T* (  "lng": 142.526,) Tj
+T* (  "location": "Mt Zero to Dunkeld, Grampians \(Gariwerd\)",) Tj
+T* (  "region": "Grampians",) Tj
+T* (  "description": "The full 13-day Grampians Peaks Trail traversing the entire mountain) Tj
+T* (  spine of Gariwerd.",) Tj
+T* (  "source":) Tj
+T* (  "https://www.parks.vic.gov.au/places-to-see/parks/grampians-national-park/things-to-do/grampians-peaks-trail/the-full-grampians-peaks-trail") Tj
+T* (}) Tj
+T* () Tj
+T* (can you insert it in my code for me on one line.) Tj
+T* () Tj
+T* (----------------------------------------------------------------------------------------) Tj
+T* () Tj
+T* (Hike 29: Wilsons Prom Southern Circuit) Tj
+T* () Tj
+T* (Find the best route geometry you can for this Australian multi-day hike. Prioritise) Tj
+T* (official park or trail sources first. If an official GPX, KML, GeoJSON, map guide, camp) Tj
+T* (sequence, daily stage plan, route description, huts, beaches, passes, camps, or) Tj
+T* (trailheads exist, use them. If exact downloadable geometry does not exist, reconstruct) Tj
+T* (the route from the most authoritative sources you can find.) Tj
+T* () Tj
+T* (Use this process:) Tj
+T* (1. Identify the exact named start location and exact named finish location for the walk.) Tj
+T* (2. Find the exact start and finish coordinates from official or highly authoritative) Tj
+T* (sources whenever possible.) Tj
+T* (3. Find intermediate waypoint-style coordinates or named locations along the walk in) Tj
+T* (hiking order.) Tj
+T* (4. Build the route by connecting those real points along the actual walking corridor.) Tj
+ET
+endstream
+endobj
+85 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 84 0 R >>
+endobj
+86 0 obj
+<< /Length 3073 >>
+stream
+BT
+/F1 10 Tf
+45 784 Td
+12 TL
+(5. Prefer exact route anchors and official waypoint locations over broad visual) Tj
+T* (approximation.) Tj
+T* () Tj
+T* (Before returning the answer, do an internal quality check:) Tj
+T* (- confirm the route truly starts at the named start location) Tj
+T* (- confirm the route truly ends at the named finish location) Tj
+T* (- confirm the line follows the intended coast, ridge, valley, or track corridor rather) Tj
+T* (than a broad shortcut) Tj
+T* (- if the route still looks like a rough corridor, refine it before answering) Tj
+T* () Tj
+T* (Return JSON only in exactly this shape:) Tj
+T* () Tj
+T* ({) Tj
+T* (  "id": "same hike id",) Tj
+T* (  "verified_start": "name of exact start place used",) Tj
+T* (  "verified_finish": "name of exact finish place used",) Tj
+T* (  "route_quality": "short description like Official GPX-derived or Estimated from) Tj
+T* (  official itinerary",) Tj
+T* (  "route_source": "main source url",) Tj
+T* (  "supporting_sources": ["url1", "url2"],) Tj
+T* (  "route_notes": "1-2 sentence explanation of how the route was built",) Tj
+T* (  "route": [[lat, lng], [lat, lng], [lat, lng]]) Tj
+T* (}) Tj
+T* () Tj
+T* (Rules:) Tj
+T* (- The id must exactly match the hike id.) Tj
+T* (- The route must be in hiking order from start to finish.) Tj
+T* (- Aim for about one point every 500 m.) Tj
+T* (- Start by locking the exact start and finish points before shaping the middle of the) Tj
+T* (route.) Tj
+T* (- The first route coordinate must be the verified start point, you need to get this) Tj
+T* (point exactly on or you will have fucked up the entire route and i would be very) Tj
+T* (disappointed and have to go back in a prompt you.) Tj
+T* (- The last route coordinate must also be exactly on point or ill also kill you.) Tj
+T* (- The route must pass through real named intermediate locations in the correct order) Tj
+T* (whenever those are known.) Tj
+T* (- In route_notes, explicitly state the exact named start used and the exact named finish) Tj
+T* (used.) Tj
+T* (- In route_notes, explicitly state the key intermediate named locations used to shape) Tj
+T* (the route.) Tj
+T* (- Prefer many smaller shape-following segments over a few broad diagonal segments.) Tj
+T* (- Do not smooth over major bends, headlands, beaches, ridgelines, or obvious turns in) Tj
+T* (the route.) Tj
+T* (- Do not guess a broad corridor if the exact endpoints are known.) Tj
+T* (- Use official waypoint-style coordinates if they exist.) Tj
+T* (- Keep the route aligned to the actual walking corridor.) Tj
+T* (- If exact endpoints are known but the returned first or last coordinate does not match) Tj
+T* (them closely, revise the route before answering.) Tj
+T* (- Do not return markdown.) Tj
+T* (- Do not wrap the JSON in backticks.) Tj
+T* () Tj
+T* (Here is the hike:) Tj
+T* ({) Tj
+T* (  "id": "wilsons-prom-southern-circuit",) Tj
+T* (  "name": "Wilsons Prom Southern Circuit",) Tj
+T* (  "state": "VIC",) Tj
+T* (  "days_min": 3,) Tj
+T* (  "days_max": 5,) Tj
+T* (  "distance_km": 60,) Tj
+T* (  "lat": -39.031,) Tj
+T* (  "lng": 146.322,) Tj
+ET
+endstream
+endobj
+87 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 86 0 R >>
+endobj
+88 0 obj
+<< /Length 454 >>
+stream
+BT
+/F1 10 Tf
+45 784 Td
+12 TL
+(  "location": "Wilsons Promontory National Park",) Tj
+T* (  "region": "Gippsland",) Tj
+T* (  "description": "A classic Southern Prom overnight circuit through rainforest, beaches) Tj
+T* (  and remote campsites.",) Tj
+T* (  "source":) Tj
+T* (  "https://www.parks.vic.gov.au/places-to-see/parks/wilsons-promontory-national-park/where-to-stay/") Tj
+T* (}) Tj
+T* () Tj
+T* (can you insert it in my code for me on one line.) Tj
+ET
+endstream
+endobj
+89 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 88 0 R >>
+endobj
+xref
+0 90
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000408 00000 n 
+0000000478 00000 n 
+0000004022 00000 n 
+0000004148 00000 n 
+0000007315 00000 n 
+0000007441 00000 n 
+0000010635 00000 n 
+0000010761 00000 n 
+0000014104 00000 n 
+0000014232 00000 n 
+0000017463 00000 n 
+0000017591 00000 n 
+0000020835 00000 n 
+0000020963 00000 n 
+0000024047 00000 n 
+0000024175 00000 n 
+0000027459 00000 n 
+0000027587 00000 n 
+0000030775 00000 n 
+0000030903 00000 n 
+0000034274 00000 n 
+0000034402 00000 n 
+0000037599 00000 n 
+0000037727 00000 n 
+0000040766 00000 n 
+0000040894 00000 n 
+0000044439 00000 n 
+0000044567 00000 n 
+0000047629 00000 n 
+0000047757 00000 n 
+0000050963 00000 n 
+0000051091 00000 n 
+0000054490 00000 n 
+0000054618 00000 n 
+0000057732 00000 n 
+0000057860 00000 n 
+0000061166 00000 n 
+0000061294 00000 n 
+0000064483 00000 n 
+0000064611 00000 n 
+0000068002 00000 n 
+0000068130 00000 n 
+0000071397 00000 n 
+0000071525 00000 n 
+0000074617 00000 n 
+0000074745 00000 n 
+0000078265 00000 n 
+0000078393 00000 n 
+0000081490 00000 n 
+0000081618 00000 n 
+0000084842 00000 n 
+0000084970 00000 n 
+0000088366 00000 n 
+0000088494 00000 n 
+0000091550 00000 n 
+0000091678 00000 n 
+0000095067 00000 n 
+0000095195 00000 n 
+0000098383 00000 n 
+0000098511 00000 n 
+0000101783 00000 n 
+0000101911 00000 n 
+0000105234 00000 n 
+0000105362 00000 n 
+0000108556 00000 n 
+0000108684 00000 n 
+0000112043 00000 n 
+0000112171 00000 n 
+0000115400 00000 n 
+0000115528 00000 n 
+0000118603 00000 n 
+0000118731 00000 n 
+0000122336 00000 n 
+0000122464 00000 n 
+0000125500 00000 n 
+0000125628 00000 n 
+0000128836 00000 n 
+0000128964 00000 n 
+0000132334 00000 n 
+0000132462 00000 n 
+0000135558 00000 n 
+0000135686 00000 n 
+0000139093 00000 n 
+0000139221 00000 n 
+0000142347 00000 n 
+0000142475 00000 n 
+0000142981 00000 n 
+trailer
+<< /Size 90 /Root 1 0 R >>
+startxref
+143109
+%%EOF

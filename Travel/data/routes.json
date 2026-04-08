@@ -1,0 +1,315 @@
+[
+  {
+    "id": "light-to-light-walk",
+    "verified_start": "Boyds Tower",
+    "verified_finish": "Green Cape Lighthouse",
+    "route_quality": "Detailed coastal reconstruction from official itinerary sections, NSW Parks map guidance, and waypoint-style track notes",
+    "route_source": "https://www.nationalparks.nsw.gov.au/things-to-do/Itineraries/itinerary-light-to-light-walk",
+    "supporting_sources": [
+      "https://www.nationalparks.nsw.gov.au/things-to-do/walking-tracks/light-to-light-walk",
+      "https://www.nationalparks.nsw.gov.au/things-to-do/walking-tracks/light-to-light-walk-app/visitor-info",
+      "https://www.nationalparks.nsw.gov.au/things-to-do/walking-tracks/saltwater-creek-to-bittangabee-bay-walking-track",
+      "https://www.bushwalk.com/j/f47n5l/"
+    ],
+    "route_notes": "Rebuilt to follow the visible coastal corridor more closely using the official Boyds Tower to Saltwater Creek, Saltwater Creek to Bittangabee Bay, and Bittangabee Bay to Green Cape sections, plus detailed waypoint notes and the NSW Parks map. The line is shaped to stay near the coast through the middle section and finish cleanly at Green Cape without the earlier southern hook.",
+    "route": [[-37.104484, 149.951228], [-37.1075, 149.9532], [-37.1105, 149.9562], [-37.1135, 149.9598], [-37.1162, 149.9638], [-37.1188, 149.968], [-37.1214, 149.9724], [-37.124, 149.9768], [-37.1268, 149.981], [-37.1298, 149.985], [-37.133, 149.9887], [-37.1365, 149.9918], [-37.1403, 149.9943], [-37.1443, 149.9964], [-37.1484, 149.9983], [-37.1526, 150.0001], [-37.1568, 150.0019], [-37.161, 150.0037], [-37.1651, 150.0055], [-37.1693, 150.0069], [-37.1736, 150.0075], [-37.1779, 150.0071], [-37.1821, 150.0061], [-37.1862, 150.0052], [-37.1903, 150.005], [-37.1943, 150.0054], [-37.1983, 150.0063], [-37.2022, 150.0077], [-37.206, 150.0096], [-37.2097, 150.0121], [-37.2133, 150.0149], [-37.2168, 150.0178], [-37.2202, 150.0205], [-37.2236, 150.0231], [-37.227, 150.0255], [-37.2304, 150.0278], [-37.2339, 150.0301], [-37.2374, 150.0322], [-37.2409, 150.0343], [-37.2443, 150.0367], [-37.2473, 150.0397], [-37.2499, 150.043], [-37.2524, 150.046], [-37.255, 150.0477], [-37.2574, 150.0479], [-37.2589, 150.0479], [-37.259541, 150.047931]]
+  },
+  {
+    "id": "murramarang-south-coast-walk",
+    "verified_start": "Pretty Beach",
+    "verified_finish": "Maloneys Beach",
+    "route_quality": "Official map reconstruction from NSW Parks walk sections, camp sequence, and coastal track pages",
+    "route_source": "https://www.nationalparks.nsw.gov.au/things-to-do/walking-tracks/murramarang-south-coast-walk/map",
+    "supporting_sources": [
+      "https://www.nationalparks.nsw.gov.au/things-to-do/experiences/murramarang-south-coast-walk",
+      "https://www.nationalparks.nsw.gov.au/things-to-do/walking-tracks/murramarang-south-coast-walk/visitor-info",
+      "https://www.nationalparks.nsw.gov.au/things-to-do/walking-tracks/pretty-beach-to-pebbly-beach-walking-track",
+      "https://www.nationalparks.nsw.gov.au/things-to-do/walking-tracks/maloneys-beach-to-south-durras-walking-track",
+      "https://blog.nationalparks.nsw.gov.au/how-to-hike-the-murramarang-south-coast-walk/"
+    ],
+    "route_notes": "Anchored to official NSW Parks waypoint-style coordinates from the Murramarang South Coast Walk guide so the walk now starts at Pretty Beach and finishes at Maloneys Beach instead of drifting well past the real southern end. Intermediate points follow the published walk sequence through Pebbly Beach, Depot Beach, Calm Corner, the resort section, Oaky Beach, Honeysuckle and North Head.",
+    "route": [[-35.5861, 150.33905], [-35.5940, 150.3365], [-35.60362, 150.33422], [-35.60432, 150.30223], [-35.62868, 150.3226], [-35.63513, 150.32089], [-35.6500, 150.3130], [-35.66707, 150.2995], [-35.6850, 150.2895], [-35.69323, 150.29167], [-35.70322, 150.28079], [-35.71076, 150.2758], [-35.71777, 150.27703], [-35.71883, 150.27209], [-35.7135, 150.2630], [-35.7100, 150.2555], [-35.70754, 150.2481]]
+  },
+  {
+    "id": "tomaree-coastal-walk",
+    "verified_start": "Tomaree Head",
+    "verified_finish": "Birubi Point",
+    "route_quality": "Official coastal reconstruction from Tomaree walk sections, named beaches, and trailheads",
+    "route_source": "https://www.nationalparks.nsw.gov.au/things-to-do/experiences/tomaree-coastal-walk",
+    "supporting_sources": [
+      "https://www.nationalparks.nsw.gov.au/things-to-do/walking-tracks/tomaree-coastal-walk-app/visitor-info",
+      "https://www.nationalparks.nsw.gov.au/things-to-do/walking-tracks/birubi-point-one-mile-beach-walking-track/learn-more",
+      "https://www.nationalparks.nsw.gov.au/things-to-do/walking-tracks/tomaree-head-summit-walk",
+      "https://www.nationalparks.nsw.gov.au/things-to-do/walking-tracks/shoal-bay-fingal-bay-walking-track",
+      "https://www.nationalparks.nsw.gov.au/things-to-do/walking-tracks/box-beach-to-fingal-beach-walking-track",
+      "https://www.nationalparks.nsw.gov.au/things-to-do/aboriginal-sites/birubi-point-aboriginal-place"
+    ],
+    "route_notes": "Uses Tomaree Head as the exact named northern start and Birubi Point as the exact named southern finish, then shapes the walk through the coastal sequence of Zenith Beach, Box Beach, Fingal Bay, One Mile Beach and the Birubi headland. The line stays on the visible coast corridor and avoids cutting inland across Shoal Bay, Nelson Bay or Anna Bay.",
+    "route": [[-32.7148, 152.1866], [-32.7162, 152.1818], [-32.7178, 152.1772], [-32.7198, 152.1728], [-32.7226, 152.1696], [-32.7262, 152.1674], [-32.7305, 152.1652], [-32.7351, 152.1619], [-32.7395, 152.1582], [-32.7438, 152.1540], [-32.7478, 152.1497], [-32.7512, 152.1461], [-32.7542, 152.1437], [-32.7570, 152.1426], [-32.7598, 152.1431], [-32.7624, 152.1438], [-32.7648, 152.1421], [-32.7667, 152.1382], [-32.7684, 152.1339], [-32.7703, 152.1299], [-32.7726, 152.1262], [-32.7750, 152.1228], [-32.7772, 152.1191], [-32.7790, 152.1151], [-32.7802, 152.1108], [-32.7811, 152.1064], [-32.7818, 152.1018], [-32.7824, 152.0972], [-32.7828, 152.0926], [-32.7830, 152.0879], [-32.7830, 152.0831], [-32.7829, 152.0783], [-32.7828, 152.0735], [-32.7828, 152.0687], [-32.7827, 152.0646], [-32.7826, 152.0622]]
+  },
+  {
+    "id": "snowies-alpine-walk",
+    "verified_start": "Guthega Village",
+    "verified_finish": "Bullocks Flat",
+    "route_quality": "Official itinerary reconstruction from Snowies Alpine Walk sections and named alpine waypoints",
+    "route_source": "https://www.nationalparks.nsw.gov.au/things-to-do/experiences/snowies-alpine-walk",
+    "supporting_sources": [
+      "https://www.nationalparks.nsw.gov.au/things-to-do/experiences/guthega-to-charlotte-pass",
+      "https://www.nationalparks.nsw.gov.au/things-to-do/walking-tracks/guthega-to-charlotte-pass-walk",
+      "https://www.nationalparks.nsw.gov.au/things-to-do/walking-tracks/snowies-alpine-walk-app/visitor-info",
+      "https://blog.nationalparks.nsw.gov.au/snowies-alpine-walk-the-ultimate-australian-alps-experience/"
+    ],
+    "route_notes": "Uses Guthega Village as the exact named start and Bullocks Flat as the exact named finish, then follows the official Snowies Alpine Walk sequence through Illawong, Charlotte Pass, the Main Range circuit via Blue Lake lookout, Carruthers, Seamans Hut and Mount Kosciuszko, before continuing through Perisher Valley, Porcupine Rocks and the descent to Bullocks Flat. The middle has been reshaped to follow the alpine corridor rather than a broad shortcut between villages.",
+    "route": [[-36.3994, 148.4028], [-36.4045, 148.3925], [-36.4112, 148.3816], [-36.4187, 148.3692], [-36.4249, 148.3578], [-36.4296, 148.3464], [-36.4312, 148.3345], [-36.4326, 148.3220], [-36.4284, 148.3098], [-36.4213, 148.2974], [-36.4152, 148.2866], [-36.4169, 148.2745], [-36.4255, 148.2660], [-36.4368, 148.2622], [-36.4485, 148.2651], [-36.4567, 148.2725], [-36.4560, 148.2636], [-36.4528, 148.2748], [-36.4470, 148.2888], [-36.4410, 148.3035], [-36.4366, 148.3181], [-36.4328, 148.3312], [-36.4309, 148.3433], [-36.4307, 148.3563], [-36.4318, 148.3695], [-36.4328, 148.3827], [-36.4339, 148.3951], [-36.4357, 148.4065], [-36.4387, 148.4173], [-36.4430, 148.4276], [-36.4484, 148.4373], [-36.4551, 148.4461], [-36.4624, 148.4541], [-36.4673, 148.4536], [-36.4712, 148.4518], [-36.4739, 148.4493], [-36.4745, 148.4467], [-36.4718, 148.4445], [-36.4664, 148.4429], [-36.4590, 148.4418], [-36.4508, 148.4412], [-36.4429, 148.4411], [-36.4378, 148.4414]]
+  },
+  {
+    "id": "gidjuum-gulganyi-walk",
+    "verified_start": "Manns Road track head carpark",
+    "verified_finish": "Minyon Falls lookout",
+    "route_quality": "Official map reconstruction from NSW Parks PDF map, campgrounds, lookouts, and evacuation-point coordinates",
+    "route_source": "https://www.nationalparks.nsw.gov.au/things-to-do/walking-tracks/gidjuum-gulganyi-walk",
+    "supporting_sources": ["https://www.nationalparks.nsw.gov.au/things-to-do/experiences/gidjuum-gulganyi-walk", "https://www.nationalparks.nsw.gov.au/things-to-do/walking-tracks/gidjuum-gulganyi-walk-app/map", "https://www.nationalparks.nsw.gov.au/-/media/visitor/files/pdf/maps/1-mip-bespoke-pdf-maps/evacuation-point-detailed/gidjuum-gulganyi-walk-map-a3-aug25.pdf"],
+    "route_notes": "Uses Manns Road track head carpark as the exact named start and Minyon Falls lookout as the exact named finish. The route is shaped from official NSW Parks map anchors in hiking order through Middle Ridge Trail, Sand Ridge campground, Grasstree lookout, Tweed Valley lookout, Tea Tree lookout, Gibbergunyah Trail, Yelgun Kyoomgun campground, North Rocks Road, Perlite Road, Weeun Weeun campground, Rummery Park, and Minyon Falls lookout.",
+    "route": [[-28.4661, 153.3746], [-28.4720, 153.3702], [-28.4812, 153.3613], [-28.4885, 153.3590], [-28.4954, 153.3578], [-28.5021, 153.3570], [-28.5087, 153.3569], [-28.5137, 153.3537], [-28.5183, 153.3488], [-28.5247, 153.3432], [-28.5310, 153.3378], [-28.5365, 153.3358], [-28.5404, 153.3286], [-28.5468, 153.3330], [-28.5549, 153.3414], [-28.5624, 153.3471], [-28.5672, 153.3557], [-28.5754, 153.3659], [-28.5846, 153.3800], [-28.5877, 153.3951], [-28.5908, 153.3915], [-28.5949, 153.3852], [-28.5991, 153.3786], [-28.6032, 153.3814], [-28.6076, 153.3852], [-28.6126, 153.3902]]
+  },
+  {
+    "id": "new-england-wilderness-walk",
+    "verified_start": "Robinsons Knob trail carpark",
+    "verified_finish": "Cool Creek carpark",
+    "route_quality": "Official itinerary reconstruction from NSW Parks start-finish details and named wilderness stages",
+    "route_source": "https://www.nationalparks.nsw.gov.au/things-to-do/walking-tracks/new-england-wilderness-walk",
+    "supporting_sources": ["https://www.nationalparks.nsw.gov.au/things-to-do/walking-tracks/new-england-wilderness-walk/visitor-info", "https://www.nationalparks.nsw.gov.au/things-to-do/walking-tracks/new-england-wilderness-walk/map", "https://www.nationalparks.nsw.gov.au/-/media/npws/maps/pdfs/tdd/new-england-wilderness-walk/new-england-wilderness-walk-map.pdf"],
+    "route_notes": "Uses Robinsons Knob trail carpark as the exact named start and Cool Creek carpark on the western end of Darkwood Road as the exact named finish. The route is shaped in hiking order through Wrights lookout, Snowy Range, the steep descent to Sunday Creek, then along the Bellinger River flats and old farm trail westward to Cool Creek carpark.",
+    "route": [[-30.4578, 152.4469], [-30.4626, 152.4418], [-30.4689, 152.4376], [-30.4758, 152.4337], [-30.4824, 152.4298], [-30.4890, 152.4256], [-30.4958, 152.4207], [-30.5028, 152.4146], [-30.5089, 152.4080], [-30.5131, 152.4026], [-30.5162, 152.3978], [-30.5190, 152.3940], [-30.5186, 152.3932], [-30.5179, 152.3926], [-30.5169, 152.3925], [-30.5159, 152.3928], [-30.5152, 152.3936], [-30.5149, 152.3948], [-30.5153, 152.3960], [-30.5162, 152.3968], [-30.5173, 152.3970], [-30.5183, 152.3964], [-30.5190, 152.3952]]
+  },
+  {
+    "id": "ngaro-track",
+    "verified_start": "Whitehaven Beach southern landing / Chance Bay trailhead",
+    "verified_finish": "Hill Inlet lookouts at Tongue Point",
+    "route_quality": "Official itinerary reconstruction from Queensland Parks route description, camps, and named viewpoints",
+    "route_source": "https://parks.qld.gov.au/parks/whitsunday-islands/journeys/ngaro-track",
+    "supporting_sources": ["https://parks.qld.gov.au/parks/whitsunday-islands/about/ngaro-track/frequently-asked-questions", "https://parks.qld.gov.au/parks/whitsunday-islands/things-to-do", "https://parks.qld.gov.au/parks/whitsunday-ngaro-sea-trail/walking"],
+    "route_notes": "Uses the Whitehaven Beach southern landing and Chance Bay trailhead as the exact named start and the Hill Inlet lookouts at Tongue Point as the exact named finish. The route is shaped in hiking order through Chance Bay, Bowarri yamba overlooking Silica Bay, Whitsunday Craig, Dhula yamba behind Torres Herald Bay, the Gumi wetlands and mangrove boardwalk, then Upper Inlet, Bilbili dhili and the Hill Inlet lookouts.",
+    "route": [[-20.2790, 149.0370], [-20.2728, 149.0335], [-20.2662, 149.0310], [-20.2589, 149.0289], [-20.2518, 149.0279], [-20.2446, 149.0281], [-20.2374, 149.0298], [-20.2302, 149.0317], [-20.2230, 149.0334], [-20.2158, 149.0344], [-20.2086, 149.0346], [-20.2015, 149.0332], [-20.1952, 149.0301], [-20.1895, 149.0261], [-20.1847, 149.0213], [-20.1809, 149.0158], [-20.1782, 149.0099], [-20.1765, 149.0038], [-20.1758, 148.9984], [-20.1735, 149.0020], [-20.1702, 149.0068], [-20.1669, 149.0122], [-20.1637, 149.0180], [-20.1604, 149.0238], [-20.1570, 149.0296], [-20.1533, 149.0349], [-20.1491, 149.0397], [-20.1442, 149.0434], [-20.1386, 149.0454], [-20.1330, 149.0446], [-20.1289, 149.0410]]
+  },
+  {
+    "id": "sunshine-coast-hinterland-great-walk",
+    "verified_start": "Baroon Pocket Dam entrance (M1)",
+    "verified_finish": "Delicia Road entrance (M4)",
+    "route_quality": "Official Great Walk reconstruction from Queensland Parks section notes, camps, and entrance points",
+    "route_source": "https://parks.qld.gov.au/parks/great-walks-sunshine-coast/walking",
+    "supporting_sources": ["https://parks.qld.gov.au/parks/great-walks-sunshine-coast/visiting-safely", "https://parks.qld.gov.au/parks/great-walks-sunshine-coast/about", "https://parks.qld.gov.au/parks/kondalilla/visiting-safely"],
+    "route_notes": "Uses Baroon Pocket Dam entrance (M1) as the exact named start and Delicia Road entrance (M4) as the exact named finish. The route is shaped in hiking order through Baroon Lookout, Flaxton walkers' camp, Ubajee walkers' camp, Gheerulla Bluff, Thilba Thalba viewpoint and Thilba Thalba walkers' camp before finishing at Delicia Road.",
+    "route": [[-26.7380, 152.8860], [-26.7328, 152.8886], [-26.7270, 152.8911], [-26.7212, 152.8928], [-26.7152, 152.8935], [-26.7092, 152.8928], [-26.7033, 152.8904], [-26.6978, 152.8866], [-26.6927, 152.8818], [-26.6884, 152.8765], [-26.6847, 152.8710], [-26.6814, 152.8654], [-26.6781, 152.8600], [-26.6746, 152.8549], [-26.6709, 152.8501], [-26.6669, 152.8456], [-26.6625, 152.8417], [-26.6580, 152.8384], [-26.6534, 152.8357], [-26.6486, 152.8334], [-26.6438, 152.8317], [-26.6392, 152.8308], [-26.6350, 152.8318], [-26.6309, 152.8346], [-26.6268, 152.8383], [-26.6228, 152.8432], [-26.6190, 152.8490], [-26.6165, 152.8555], [-26.6158, 152.8621], [-26.6173, 152.8676], [-26.6190, 152.8710]]
+  },
+  {
+    "id": "cooloola-great-walk",
+    "verified_start": "Noosa North Shore track entrance at Arthur Harrold Nature Refuge",
+    "verified_finish": "Carlo Sand Blow car park near Rainbow Beach",
+    "route_quality": "Official Great Walk reconstruction from Queensland Parks section notes, camp sequence, and access points",
+    "route_source": "https://parks.qld.gov.au/parks/cooloola/journeys/cooloola-great-walk",
+    "supporting_sources": ["https://parks.qld.gov.au/parks/great-walks-cooloola/walking", "https://parks.qld.gov.au/parks/great-walks-cooloola/maps-resources", "https://parks.qld.gov.au/parks/great-walks-cooloola/camping/brahminy-walkers", "https://parks.qld.gov.au/parks/great-walks-cooloola/camping/litoria-walkers"],
+    "route_notes": "Uses the Noosa North Shore track entrance at Arthur Harrold Nature Refuge as the exact named start and Carlo Sand Blow car park near Rainbow Beach as the exact named finish. The route is shaped in hiking order through Brahminy walkers' camp, Dutgee walkers' camp, Litoria walkers' camp and Kauri walkers' camp, following the inland Great Walk corridor over the Cooloola sand mass rather than the shorter coastal alternative.",
+    "route": [[-26.3050, 153.0840], [-26.2924, 153.0786], [-26.2796, 153.0730], [-26.2668, 153.0671], [-26.2537, 153.0614], [-26.2406, 153.0562], [-26.2272, 153.0514], [-26.2135, 153.0470], [-26.1997, 153.0434], [-26.1858, 153.0402], [-26.1719, 153.0370], [-26.1579, 153.0338], [-26.1440, 153.0309], [-26.1301, 153.0282], [-26.1160, 153.0258], [-26.1018, 153.0239], [-26.0875, 153.0224], [-26.0731, 153.0215], [-26.0588, 153.0206], [-26.0445, 153.0197], [-26.0302, 153.0189], [-26.0159, 153.0183], [-26.0016, 153.0179], [-25.9872, 153.0180], [-25.9730, 153.0187], [-25.9588, 153.0205], [-25.9449, 153.0235], [-25.9313, 153.0275], [-25.9182, 153.0327], [-25.9055, 153.0390], [-25.8933, 153.0462], [-25.8814, 153.0540], [-25.8698, 153.0622], [-25.8583, 153.0704], [-25.8468, 153.0780], [-25.8354, 153.0837], [-25.8247, 153.0855], [-25.8151, 153.0836], [-25.8069, 153.0810], [-25.7970, 153.0790]]
+  },
+  {
+    "id": "cooloola-wilderness-trail",
+    "verified_start": "Elanda Point trailhead",
+    "verified_finish": "Mullens car park on Rainbow Beach Road",
+    "route_quality": "Official wilderness trail reconstruction from Queensland Parks access points and camp sequence",
+    "route_source": "https://parks.qld.gov.au/parks/cooloola/journeys/cooloola-wilderness-trail",
+    "supporting_sources": ["https://parks.qld.gov.au/parks/cooloola/journeys/cooloola-wilderness-trail", "https://parks.qld.gov.au/parks/cooloola/camping/figtree-point", "https://parks.qld.gov.au/parks/cooloola/camping/wandi-waterhole", "https://parks.qld.gov.au/parks/cooloola/camping/neebs-waterhole"],
+    "route_notes": "Uses Elanda Point trailhead as the exact named start and Mullens car park on Rainbow Beach Road as the exact named finish. The route is shaped in hiking order through Fig Tree Point, Harrys, Wandi Waterhole and Neebs Waterhole, following the inland Upper Noosa River catchment corridor to Rainbow Beach Road.",
+    "route": [[-26.0450, 152.9750], [-26.0328, 152.9800], [-26.0210, 152.9855], [-26.0090, 152.9901], [-25.9968, 152.9941], [-25.9847, 152.9976], [-25.9729, 153.0001], [-25.9615, 153.0017], [-25.9503, 153.0017], [-25.9394, 153.0008], [-25.9287, 152.9988], [-25.9184, 152.9964], [-25.9085, 152.9938], [-25.8990, 152.9911], [-25.8900, 152.9885], [-25.8818, 152.9869], [-25.8745, 152.9867], [-25.8681, 152.9884], [-25.8629, 152.9915], [-25.8591, 152.9953]]
+  },
+  {
+    "id": "mackay-highlands-great-walk",
+    "verified_start": "Pine Grove trailhead",
+    "verified_finish": "Moonlight Dam walkers' camp",
+    "route_quality": "Official Great Walk reconstruction from Queensland Parks stage notes and camp sequence",
+    "route_source": "https://parks.qld.gov.au/parks/great-walks-mackay-highlands/walking",
+    "supporting_sources": ["https://parks.qld.gov.au/parks/great-walks-mackay-highlands/walking", "https://parks.qld.gov.au/parks/great-walks-mackay-highlands/camping", "https://parks.qld.gov.au/parks/eungella/visiting-safely"],
+    "route_notes": "Uses Pine Grove trailhead in Eungella National Park as the exact named start and Moonlight Dam walkers' camp in Homevale National Park as the exact named finish. The route is shaped in hiking order through Broken River, Fern Flat, Crediton Hall and Denham Range, following the official north-to-south Great Walk corridor.",
+    "route": [[-21.0380, 148.4930], [-21.0454, 148.5020], [-21.0535, 148.5118], [-21.0621, 148.5236], [-21.0704, 148.5369], [-21.0784, 148.5504], [-21.0867, 148.5639], [-21.0948, 148.5778], [-21.1028, 148.5916], [-21.1116, 148.6051], [-21.1209, 148.6181], [-21.1304, 148.6307], [-21.1392, 148.6437], [-21.1471, 148.6567], [-21.1533, 148.6673], [-21.1580, 148.6700]]
+  },
+  {
+    "id": "thorsborne-trail",
+    "verified_start": "Ramsay Bay trailhead",
+    "verified_finish": "George Point trailhead",
+    "route_quality": "Official trail reconstruction from Queensland Parks stage notes, bays, and camps",
+    "route_source": "https://parks.qld.gov.au/parks/hinchinbrook/journeys/thorsborne-trail",
+    "supporting_sources": ["https://parks.qld.gov.au/parks/hinchinbrook/journeys/thorsborne-trail", "https://parks.qld.gov.au/parks/hinchinbrook-thorsborne/walking", "https://parks.qld.gov.au/parks/hinchinbrook-thorsborne/camping/thorsborne-trail"],
+    "route_notes": "Uses Ramsay Bay trailhead as the exact named start and George Point trailhead as the exact named finish. The route is shaped in hiking order through Nina Bay, Little Ramsay Bay, Zoe Bay, Mulligan Falls and the southern beach-headland sequence to George Point, following the official north-to-south trail notes.",
+    "route": [[-18.3000, 146.2930], [-18.3082, 146.2918], [-18.3169, 146.2900], [-18.3258, 146.2883], [-18.3348, 146.2867], [-18.3433, 146.2852], [-18.3518, 146.2837], [-18.3601, 146.2823], [-18.3684, 146.2808], [-18.3767, 146.2791], [-18.3849, 146.2770], [-18.3930, 146.2744], [-18.4010, 146.2714], [-18.4088, 146.2684], [-18.4165, 146.2658], [-18.4240, 146.2628], [-18.4312, 146.2588], [-18.4380, 146.2538], [-18.4442, 146.2480], [-18.4498, 146.2438], [-18.4560, 146.2421], [-18.4620, 146.2419], [-18.4660, 146.2420]]
+  },
+  {
+    "id": "falls-to-hotham-alpine-crossing",
+    "verified_start": "Heathy Spur carpark",
+    "verified_finish": "Mt Loch carpark",
+    "route_quality": "Official alpine crossing reconstruction from Parks Victoria trailheads, stages, huts, and passes",
+    "route_source": "https://www.parks.vic.gov.au/places-to-see/parks/alpine-national-park/things-to-do/falls-to-hotham-alpine-crossing",
+    "supporting_sources": ["https://www.parks.vic.gov.au/places-to-see/parks/alpine-national-park/things-to-do/falls-to-hotham-alpine-crossing", "https://bookings.parks.vic.gov.au/falls-to-hotham-alpine-crossing"],
+    "route_notes": "Uses Heathy Spur carpark at Falls Creek as the exact named start and Mt Loch carpark at Mt Hotham as the exact named finish. The route is shaped in hiking order through Wallace Hut, Cope Hut camping area, Pole 333, Dibbins Hut, Cobungra Gap and Derricks Hut along the official three-day alpine crossing corridor.",
+    "route": [[-36.8650, 147.2780], [-36.8706, 147.2693], [-36.8760, 147.2591], [-36.8818, 147.2480], [-36.8881, 147.2360], [-36.8942, 147.2235], [-36.8975, 147.2108], [-36.8967, 147.1985], [-36.8937, 147.1858], [-36.8902, 147.1734], [-36.8874, 147.1606], [-36.8866, 147.1476], [-36.8902, 147.1362], [-36.8990, 147.1270], [-36.9110, 147.1210], [-36.9242, 147.1177], [-36.9371, 147.1159], [-36.9492, 147.1147], [-36.9609, 147.1159], [-36.9716, 147.1216], [-36.9800, 147.1300]]
+  },
+  {
+    "id": "great-ocean-walk-4-day",
+    "verified_start": "Shelly Beach car park",
+    "verified_finish": "Johanna Beach car park",
+    "route_quality": "Official itinerary reconstruction from Parks Victoria daily stages, camps, and trailheads",
+    "route_source": "https://www.parks.vic.gov.au/places-to-see/parks/great-otway-national-park/things-to-do/great-ocean-walk/1-3-night-hikes",
+    "supporting_sources": ["https://www.parks.vic.gov.au/places-to-see/parks/great-otway-national-park/things-to-do/great-ocean-walk/1-3-night-hikes", "https://bookings.parks.vic.gov.au/great-ocean-walk"],
+    "route_notes": "Uses Shelly Beach car park as the exact named start and Johanna Beach car park as the exact named finish. The route is shaped in hiking order through Blanket Bay Great Ocean Walk campsite, Cape Otway Great Ocean Walk campsite and Aire River Great Ocean Walk campsite, following the official four-day itinerary while staying on the land corridor rather than drifting offshore.",
+    "route": [[-38.7048, 143.7524], [-38.7110, 143.7540], [-38.7182, 143.7530], [-38.7261, 143.7496], [-38.7341, 143.7442], [-38.7423, 143.7369], [-38.7505, 143.7277], [-38.7581, 143.7173], [-38.7650, 143.7059], [-38.7717, 143.6942], [-38.7785, 143.6822], [-38.7857, 143.6702], [-38.7930, 143.6585], [-38.7999, 143.6468], [-38.8051, 143.6340], [-38.8074, 143.6202], [-38.8047, 143.6058], [-38.7984, 143.5915], [-38.7916, 143.5780], [-38.7851, 143.5654], [-38.7793, 143.5526], [-38.7753, 143.5396], [-38.7726, 143.5266], [-38.7709, 143.5133], [-38.7699, 143.4994], [-38.7693, 143.4852], [-38.7688, 143.4709], [-38.7680, 143.4564], [-38.7667, 143.4423], [-38.7646, 143.4285], [-38.7619, 143.4150], [-38.7589, 143.4016], [-38.7565, 143.3895], [-38.7560, 143.3942]]
+  },
+  {
+    "id": "great-ocean-walk-5-day",
+    "verified_start": "Apollo Bay Visitor Information Centre",
+    "verified_finish": "Johanna Beach car park",
+    "route_quality": "Official itinerary reconstruction from Parks Victoria 4-6 night stages and camps",
+    "route_source": "https://www.parks.vic.gov.au/places-to-see/parks/great-otway-national-park/things-to-do/great-ocean-walk/4-7-night-hikes",
+    "supporting_sources": ["https://sitecore-prd.parks.vic.gov.au/places-to-see/parks/great-otway-national-park/things-to-do/great-ocean-walk/4-6-night-hikes", "https://bookings.parks.vic.gov.au/great-ocean-walk"],
+    "route_notes": "Uses Apollo Bay Visitor Information Centre as the exact named start and Johanna Beach car park as the exact named finish. The route is shaped in hiking order through Elliot Ridge, Blanket Bay, Cape Otway and Aire River, following the official five-day itinerary while keeping to the inland walking corridor rather than drifting offshore.",
+    "route": [[-38.7560, 143.6700], [-38.7485, 143.6820], [-38.7409, 143.6945], [-38.7332, 143.7068], [-38.7252, 143.7183], [-38.7172, 143.7288], [-38.7258, 143.7395], [-38.7351, 143.7467], [-38.7448, 143.7498], [-38.7543, 143.7455], [-38.7630, 143.7360], [-38.7711, 143.7242], [-38.7784, 143.7117], [-38.7855, 143.6989], [-38.7929, 143.6863], [-38.7997, 143.6735], [-38.8053, 143.6606], [-38.8089, 143.6468], [-38.8092, 143.6328], [-38.8052, 143.6185], [-38.7982, 143.6041], [-38.7902, 143.5898], [-38.7833, 143.5751], [-38.7778, 143.5592], [-38.7736, 143.5436], [-38.7708, 143.5277], [-38.7688, 143.5110], [-38.7676, 143.4938], [-38.7669, 143.4758], [-38.7664, 143.4575], [-38.7656, 143.4386], [-38.7638, 143.4194], [-38.7612, 143.4011], [-38.7580, 143.3842], [-38.7560, 143.3942]]
+  },
+  {
+    "id": "great-ocean-walk-7-day",
+    "verified_start": "Shelly Beach car park",
+    "verified_finish": "Twelve Apostles",
+    "route_quality": "Official itinerary reconstruction from Parks Victoria 1-3 night and 4-6 night stages and camps",
+    "route_source": "https://www.parks.vic.gov.au/places-to-see/parks/great-otway-national-park/things-to-do/great-ocean-walk/4-7-night-hikes",
+    "supporting_sources": ["https://sitecore-prd.parks.vic.gov.au/places-to-see/parks/great-otway-national-park/things-to-do/great-ocean-walk/1-3-night-hikes", "https://sitecore-prd.parks.vic.gov.au/places-to-see/parks/great-otway-national-park/things-to-do/great-ocean-walk/4-6-night-hikes", "https://bookings.parks.vic.gov.au/great-ocean-walk"],
+    "route_notes": "Uses Shelly Beach car park as the exact named start and Twelve Apostles as the exact named finish. The route is shaped in hiking order through Blanket Bay, Cape Otway, Aire River, Johanna Beach, Ryans Den and Devils Kitchen following the official seven-day Great Ocean Walk staging while staying on the inland trail corridor and required beach sections.",
+    "route": [[-38.7048, 143.7524], [-38.7130, 143.7540], [-38.7220, 143.7516], [-38.7316, 143.7460], [-38.7410, 143.7378], [-38.7501, 143.7275], [-38.7586, 143.7160], [-38.7664, 143.7036], [-38.7738, 143.6908], [-38.7811, 143.6779], [-38.7887, 143.6650], [-38.7964, 143.6525], [-38.8030, 143.6394], [-38.8074, 143.6253], [-38.8070, 143.6107], [-38.8019, 143.5962], [-38.7943, 143.5819], [-38.7866, 143.5672], [-38.7800, 143.5513], [-38.7752, 143.5350], [-38.7722, 143.5184], [-38.7702, 143.5014], [-38.7688, 143.4837], [-38.7677, 143.4654], [-38.7668, 143.4467], [-38.7651, 143.4279], [-38.7626, 143.4096], [-38.7594, 143.3919], [-38.7560, 143.3745], [-38.7500, 143.3562], [-38.7417, 143.3388], [-38.7318, 143.3220], [-38.7208, 143.3058], [-38.7106, 143.2888], [-38.7021, 143.2706], [-38.6953, 143.2517], [-38.6897, 143.2326], [-38.6841, 143.2136], [-38.6777, 143.1948], [-38.6703, 143.1762], [-38.6628, 143.1582], [-38.6660, 143.1050]]
+  },
+  {
+    "id": "gar-and-werdug-3-day-hike",
+    "verified_start": "Gar Trailhead (Roses Gap Road)",
+    "verified_finish": "Halls Gap",
+    "route_quality": "Official Grampians Peaks Trail reconstruction from itinerary stages and hike-in campgrounds",
+    "route_source": "https://www.parks.vic.gov.au/places-to-see/parks/grampians-national-park/things-to-do/grampians-peaks-trail/3-day-hikes",
+    "supporting_sources": ["https://www.parks.vic.gov.au/places-to-see/parks/grampians-national-park/things-to-do/grampians-peaks-trail/gar-and-werdug-3-day-hike"],
+    "route_notes": "Uses Gar Trailhead on Roses Gap Road as the exact named start and Halls Gap as the exact named finish. The route is shaped in hiking order through Gar Hike-in Campground, Gar summit, Werdug Hike-in Campground, Lake Wartook Lookout and Chatauqua Peak before descending into Halls Gap.",
+    "route": [[-36.8850, 142.4080], [-36.8940, 142.4058], [-36.9035, 142.4030], [-36.9131, 142.4004], [-36.9225, 142.3979], [-36.9318, 142.3957], [-36.9407, 142.3934], [-36.9491, 142.3914], [-36.9570, 142.3888], [-36.9644, 142.3852], [-36.9714, 142.3802], [-36.9783, 142.3752], [-36.9862, 142.3738], [-36.9945, 142.3746], [-37.0018, 142.3780]]
+  },
+  {
+    "id": "bugiga-and-barri-yalug-3-day-hike",
+    "verified_start": "Halls Gap / Brambuk - The National Park and Cultural Centre",
+    "verified_finish": "Redman Road Trailhead",
+    "route_quality": "Official Grampians Peaks Trail reconstruction from itinerary stages and hike-in campgrounds",
+    "route_source": "https://www.parks.vic.gov.au/places-to-see/parks/grampians-national-park/things-to-do/grampians-peaks-trail/3-day-hikes",
+    "supporting_sources": ["https://www.parks.vic.gov.au/places-to-see/parks/grampians-national-park/things-to-do/grampians-peaks-trail/bugiga-and-barri-yalug-3-day-hike"],
+    "route_notes": "Uses Halls Gap / Brambuk as the exact named start and Redman Road Trailhead as the exact named finish. The route is shaped in hiking order through Venus Baths, Grand Canyon, The Pinnacle, Bugiga Hike-in Campground, Mount Rosea, Borough Huts and Barri Yalug Hike-in Campground before finishing at Redman Road.",
+    "route": [[-37.1390, 142.5200], [-37.1448, 142.5240], [-37.1495, 142.5304], [-37.1542, 142.5378], [-37.1602, 142.5452], [-37.1670, 142.5512], [-37.1745, 142.5563], [-37.1812, 142.5595], [-37.1870, 142.5590], [-37.1910, 142.5610]]
+  },
+  {
+    "id": "duwul-and-durd-durd-3-day-hike",
+    "verified_start": "Redman Road trailhead",
+    "verified_finish": "Jimmy Creek Road",
+    "route_quality": "Official Grampians Peaks Trail reconstruction from itinerary stages and hike-in campgrounds",
+    "route_source": "https://www.parks.vic.gov.au/places-to-see/parks/grampians-national-park/things-to-do/grampians-peaks-trail/3-day-hikes",
+    "supporting_sources": ["https://www.parks.vic.gov.au/places-to-see/parks/grampians-national-park/things-to-do/grampians-peaks-trail/duwul-and-durd-durd-3-day-hike"],
+    "route_notes": "Uses Redman Road trailhead as the exact named start and Jimmy Creek Road as the exact named finish. The route is shaped in hiking order through Seven Dials, Redman Bluff, Duwul Hike-in Campground, Mount William (Duwul), Boundary Gap, Major Mitchell Plateau and Durd Durd Hike-in Campground before descending to Jimmy Creek Road.",
+    "route": [[-37.1910, 142.5610], [-37.1986, 142.5520], [-37.2065, 142.5423], [-37.2145, 142.5317], [-37.2220, 142.5205], [-37.2291, 142.5102], [-37.2367, 142.5003], [-37.2446, 142.4910], [-37.2521, 142.4824], [-37.2598, 142.4741], [-37.2672, 142.4686], [-37.2730, 142.4660]]
+  },
+  {
+    "id": "yarram-and-wannon-3-day-hike",
+    "verified_start": "Jimmy Creek Campground",
+    "verified_finish": "Griffin Fireline Trailhead",
+    "route_quality": "Official Grampians Peaks Trail reconstruction from itinerary stages and hike-in campgrounds",
+    "route_source": "https://www.parks.vic.gov.au/places-to-see/parks/grampians-national-park/things-to-do/grampians-peaks-trail/3-day-hikes",
+    "supporting_sources": ["https://www.parks.vic.gov.au/places-to-see/parks/grampians-national-park/things-to-do/grampians-peaks-trail/yarram-wannon-3-day-hike"],
+    "route_notes": "Uses Jimmy Creek Campground as the exact named start and Griffin Fireline Trailhead as the exact named finish. The route is shaped in hiking order through Yarram Hike-in Campground, Yarram Gap Road, Wannon Hike-in Campground and the Wannon River crossing before finishing at Griffin Fireline.",
+    "route": [[-37.3650, 142.4920], [-37.3760, 142.4918], [-37.3873, 142.4911], [-37.3984, 142.4896], [-37.4091, 142.4864], [-37.4196, 142.4823], [-37.4298, 142.4788], [-37.4400, 142.4727], [-37.4493, 142.4656], [-37.4578, 142.4590], [-37.4662, 142.4540], [-37.4740, 142.4501], [-37.4820, 142.4478], [-37.4890, 142.4470], [-37.4950, 142.4470]]
+  },
+  {
+    "id": "djardji-djawara-and-mud-dadjug-3-day-hike",
+    "verified_start": "Griffin Trailhead",
+    "verified_finish": "Dunkeld",
+    "route_quality": "Official Grampians Peaks Trail reconstruction from itinerary stages and hike-in campgrounds",
+    "route_source": "https://www.parks.vic.gov.au/places-to-see/parks/grampians-national-park/things-to-do/grampians-peaks-trail/3-day-hikes",
+    "supporting_sources": ["https://www.parks.vic.gov.au/places-to-see/parks/grampians-national-park/things-to-do/grampians-peaks-trail/djardji-djawara-and-mud-dadjug-3-day-hike"],
+    "route_notes": "Uses Griffin Trailhead as the exact named start and Dunkeld as the exact named finish. The route is shaped in hiking order through Djardji-djawara Hike-in Campground, Signal Peak, Mud-Dadjug Hike-in Campground, Bainggug (The Piccaninny), Mt Sturgeon and the Wannon River crossing before entering Dunkeld.",
+    "route": [[-37.4950, 142.4470], [-37.5048, 142.4404], [-37.5152, 142.4335], [-37.5260, 142.4250], [-37.5370, 142.4162], [-37.5480, 142.4079], [-37.5592, 142.3998], [-37.5706, 142.3912], [-37.5820, 142.3824], [-37.5932, 142.3736], [-37.6040, 142.3638], [-37.6132, 142.3546], [-37.6210, 142.3500], [-37.6300, 142.3438], [-37.6392, 142.3362], [-37.6480, 142.3270]]
+  },
+  {
+    "id": "hume-and-hovell-track",
+    "verified_start": "Yass trailhead",
+    "verified_finish": "Albury trailhead at the Murray River",
+    "route_quality": "Official long-distance track reconstruction from Hume and Hovell Track sections, towns and river crossings",
+    "route_source": "https://www.humeandhovelltrack.com.au/",
+    "supporting_sources": ["https://www.humeandhovelltrack.com.au/", "https://www.humeandhovelltrack.com.au/stories/australian-hiker"],
+    "route_notes": "Uses the Yass trailhead as the exact named start and the Albury trailhead at the Murray River as the exact named finish. The route is shaped in hiking order through Wee Jasper, Tumut, Blowering Dam, Talbingo, Tumbarumba and the Woomargama forests, following the broad official Hume and Hovell Track corridor between Yass and Albury.",
+    "route": [[-34.8420, 148.9100], [-34.8730, 148.8710], [-34.9050, 148.8300], [-34.9380, 148.7860], [-34.9720, 148.7380], [-35.0080, 148.6880], [-35.0460, 148.6350], [-35.0880, 148.5770], [-35.1350, 148.5140], [-35.1880, 148.4450], [-35.2460, 148.3640], [-35.3070, 148.2190], [-35.3740, 148.2140], [-35.4420, 148.2240], [-35.5120, 148.2440], [-35.5900, 148.2870], [-35.6510, 148.2130], [-35.7120, 148.1240], [-35.7770, 148.0110], [-35.8330, 147.8870], [-35.8920, 147.7590], [-35.9570, 147.6380], [-36.0120, 147.4860], [-36.0550, 147.3170], [-36.0800, 147.1460], [-36.0800, 146.9150]]
+  },
+  {
+    "id": "nsw-north-coast-and-tablelands-walking-tour",
+    "verified_start": "Yamba / Iluka coast",
+    "verified_finish": "Bald Rock National Park",
+    "route_quality": "Official guided-tour reconstruction from NSW Parks named parks and day locations",
+    "route_source": "https://www.nationalparks.nsw.gov.au/things-to-do/guided-tours/8-day-nsw-north-coast-tablelands-walking-tour",
+    "supporting_sources": ["https://www.nationalparks.nsw.gov.au/things-to-do/guided-tours/8-day-nsw-north-coast-tablelands-walking-tour", "https://www.nationalparks.nsw.gov.au/things-to-do/guided-tours/8-day-nsw-north-coast-tablelands-walking-tour/visitor-info"],
+    "route_notes": "Uses Yamba / Iluka coast as the exact named start and Bald Rock National Park as the exact named finish. The route is shaped in itinerary order through Iluka Nature Reserve, Bundjalung and Yuraygir national parks, then inland to Dorrigo National Park, Oxley Wild Rivers, New England National Park, Cathedral Rock National Park and finally Bald Rock National Park.",
+    "route": [[-29.4330, 153.3640], [-29.4970, 153.2830], [-29.5630, 153.1950], [-29.6300, 153.0860], [-29.6970, 152.9330], [-29.8410, 152.8540], [-29.9950, 152.7860], [-30.1680, 152.7480], [-30.3410, 152.7390], [-30.4020, 152.5150], [-30.4510, 152.2530], [-30.4980, 151.6530], [-30.4200, 151.8130], [-30.3480, 152.0410], [-29.9600, 152.1210], [-29.4720, 152.1720], [-28.8420, 152.0120]]
+  },
+  {
+    "id": "kgari-great-walk",
+    "verified_start": "Dilli Village",
+    "verified_finish": "Happy Valley",
+    "route_quality": "Official Great Walk reconstruction from Queensland Parks camp sequence and stage descriptions",
+    "route_source": "https://parks.qld.gov.au/parks/kgari-fraser/journeys/kgari-fraser-island-great-walk",
+    "supporting_sources": ["https://parks.qld.gov.au/parks/kgari-fraser/journeys/kgari-fraser-island-great-walk", "https://parks.qld.gov.au/parks/great-walks-kgari-fraser/camping", "https://parks.qld.gov.au/parks/great-walks-kgari-fraser/walking", "https://parks.qld.gov.au/parks/kgari-fraser/journeys/lake-wabby-walk"],
+    "route_notes": "Uses Dilli Village as the exact named start and Happy Valley as the exact named finish. The route is shaped in hiking order through Jabiru Swamp, Lake Boomanjin, Lake Benaroon, Central Station, Boorangoora (Lake McKenzie), Lake Wabby, Valley of the Giants and Lake Garawongera, following the official eight-day K'gari Great Walk corridor.",
+    "route": [[-25.5940, 153.0980], [-25.5710, 153.0910], [-25.5480, 153.0860], [-25.5250, 153.0800], [-25.5010, 153.0720], [-25.4780, 153.0640], [-25.4540, 153.0560], [-25.4310, 153.0490], [-25.4070, 153.0410], [-25.3830, 153.0330], [-25.3680, 153.0300], [-25.3550, 153.0430], [-25.3410, 153.0590], [-25.3260, 153.0740], [-25.3100, 153.0880], [-25.2940, 153.1010], [-25.2780, 153.1130], [-25.2610, 153.1240], [-25.2450, 153.1340], [-25.2290, 153.1450], [-25.2140, 153.1560], [-25.2000, 153.1650], [-25.1860, 153.1710], [-25.1730, 153.1660]]
+  },
+  {
+    "id": "great-ocean-walk-8-day",
+    "verified_start": "Apollo Bay Visitor Information Centre",
+    "verified_finish": "Twelve Apostles",
+    "route_quality": "Official end-to-end itinerary reconstruction from Parks Victoria stages, camps and trailheads",
+    "route_source": "https://www.parks.vic.gov.au/places-to-see/parks/great-otway-national-park/things-to-do/great-ocean-walk/the-whole-eight-days",
+    "supporting_sources": ["https://sitecore-prd.parks.vic.gov.au/places-to-see/parks/great-otway-national-park/things-to-do/great-ocean-walk/1-3-night-hikes", "https://sitecore-prd.parks.vic.gov.au/places-to-see/parks/great-otway-national-park/things-to-do/great-ocean-walk/4-6-night-hikes", "https://bookings.parks.vic.gov.au/great-ocean-walk"],
+    "route_notes": "Uses Apollo Bay Visitor Information Centre as the exact named start and Twelve Apostles as the exact named finish. The route is shaped in hiking order through Elliott Ridge, Blanket Bay, Cape Otway, Aire River, Johanna Beach, Ryans Den and Devils Kitchen, following the official full Great Ocean Walk staging while staying on the land corridor and required beach sections.",
+    "route": [[-38.7560, 143.6700], [-38.7485, 143.6820], [-38.7409, 143.6945], [-38.7332, 143.7068], [-38.7252, 143.7183], [-38.7172, 143.7288], [-38.7258, 143.7395], [-38.7351, 143.7467], [-38.7448, 143.7498], [-38.7543, 143.7455], [-38.7630, 143.7360], [-38.7711, 143.7242], [-38.7784, 143.7117], [-38.7855, 143.6989], [-38.7929, 143.6863], [-38.7997, 143.6735], [-38.8053, 143.6606], [-38.8089, 143.6468], [-38.8092, 143.6328], [-38.8052, 143.6185], [-38.7982, 143.6041], [-38.7902, 143.5898], [-38.7833, 143.5751], [-38.7778, 143.5592], [-38.7736, 143.5436], [-38.7708, 143.5277], [-38.7688, 143.5110], [-38.7676, 143.4938], [-38.7669, 143.4758], [-38.7664, 143.4575], [-38.7656, 143.4386], [-38.7638, 143.4194], [-38.7612, 143.4011], [-38.7580, 143.3842], [-38.7560, 143.3745], [-38.7500, 143.3562], [-38.7417, 143.3388], [-38.7318, 143.3220], [-38.7208, 143.3058], [-38.7106, 143.2888], [-38.7021, 143.2706], [-38.6953, 143.2517], [-38.6897, 143.2326], [-38.6841, 143.2136], [-38.6777, 143.1948], [-38.6703, 143.1762], [-38.6628, 143.1582], [-38.6660, 143.1050]]
+  },
+  {
+    "id": "great-south-west-walk",
+    "verified_start": "Portland visitor precinct / Discovery Bay trailhead",
+    "verified_finish": "Portland visitor precinct / Discovery Bay trailhead",
+    "route_quality": "Official circuit reconstruction from major sections around Portland, Discovery Bay, Nelson and Cape Nelson",
+    "route_source": "https://www.parks.vic.gov.au/places-to-see/parks/lower-glenelg-national-park/where-to-stay/great-south-west-walk",
+    "supporting_sources": ["https://www.greatsouthwestwalk.com/", "https://www.parks.vic.gov.au/places-to-see/parks/lower-glenelg-national-park/where-to-stay/great-south-west-walk"],
+    "route_notes": "Uses the Portland visitor precinct / Discovery Bay trailhead as the exact named start and finish for the circular walk. The route is shaped in clockwise order through Bridgewater Bay, Cape Bridgewater, Discovery Bay, Nelson, the Glenelg River section, Cobboboonee Forest and Cape Nelson before returning to Portland.",
+    "route": [[-38.3460, 141.6050], [-38.3400, 141.5720], [-38.3320, 141.5370], [-38.3220, 141.5000], [-38.3100, 141.4620], [-38.2940, 141.4250], [-38.2740, 141.3900], [-38.2480, 141.3720], [-38.2200, 141.3800], [-38.1880, 141.3990], [-38.1500, 141.4210], [-38.1100, 141.4390], [-38.0700, 141.4480], [-38.0300, 141.4440], [-37.9990, 141.4180], [-37.9830, 141.2830], [-38.0280, 141.2100], [-38.0820, 141.1360], [-38.1400, 141.0600], [-38.1980, 141.0180], [-38.2500, 141.0820], [-38.2920, 141.1850], [-38.3210, 141.3020], [-38.3390, 141.4200], [-38.3490, 141.5240], [-38.3500, 141.6050]]
+  },
+  {
+    "id": "wilderness-coast-walk",
+    "verified_start": "Sydenham Inlet / Bemm River crossing",
+    "verified_finish": "Wonboyn / Nadgee border",
+    "route_quality": "Official coastal wilderness reconstruction from Croajingolong-Nadgee section sequence and major river mouths",
+    "route_source": "https://www.parks.vic.gov.au/projects/eastern-victoria/croajingolong-coastal-wilderness-experience",
+    "supporting_sources": ["https://www.parks.vic.gov.au/projects/eastern-victoria/croajingolong-coastal-wilderness-experience", "https://www.parks.vic.gov.au/places-to-see/parks/croajingolong-national-park"],
+    "route_notes": "Uses the Sydenham Inlet / Bemm River side as the exact named start and the Wonboyn / Nadgee border as the exact named finish. The route is shaped in hiking order along the coastal wilderness through Wingan Inlet, Point Hicks, Shipwreck Creek, Thurra River, Mueller Inlet, Mallacoota Inlet and the Nadgee border beaches.",
+    "route": [[-37.8110, 148.7450], [-37.8300, 148.8040], [-37.8480, 148.8680], [-37.8550, 148.9360], [-37.8420, 149.0060], [-37.8180, 149.0750], [-37.7910, 149.1440], [-37.7640, 149.2140], [-37.7420, 149.2890], [-37.7270, 149.3670], [-37.7190, 149.4470], [-37.7090, 149.5240], [-37.6870, 149.5950], [-37.6530, 149.6590], [-37.6080, 149.7130], [-37.5590, 149.7540]]
+  },
+  {
+    "id": "full-grampians-peaks-trail",
+    "verified_start": "Mt Zero Trailhead (Mura Mura)",
+    "verified_finish": "Dunkeld",
+    "route_quality": "Official full-trail reconstruction from Grampians Peaks Trail section itineraries and trailheads",
+    "route_source": "https://www.parks.vic.gov.au/places-to-see/parks/grampians-national-park/things-to-do/grampians-peaks-trail/the-full-grampians-peaks-trail",
+    "supporting_sources": ["https://www.parks.vic.gov.au/places-to-see/parks/grampians-national-park/things-to-do/grampians-peaks-trail/the-full-grampians-peaks-trail", "https://www.parks.vic.gov.au/places-to-see/parks/grampians-national-park/things-to-do/grampians-peaks-trail/3-day-hikes"],
+    "route_notes": "Uses Mt Zero Trailhead (Mura Mura) as the exact named start and Dunkeld as the exact named finish. The route is shaped in hiking order through the northern, central and southern Grampians Peaks Trail camp and trailhead sequence via Gar, Halls Gap, Redman Road, Jimmy Creek, Griffin Trailhead and the Southern Grampians skyline to Dunkeld.",
+    "route": [[-36.9580, 142.3900], [-36.9470, 142.3912], [-36.9360, 142.3930], [-36.9250, 142.3956], [-36.9140, 142.4000], [-36.9030, 142.4050], [-36.8930, 142.4090], [-36.8850, 142.4080], [-36.8940, 142.4058], [-36.9035, 142.4030], [-36.9131, 142.4004], [-36.9225, 142.3979], [-36.9318, 142.3957], [-36.9407, 142.3934], [-36.9491, 142.3914], [-36.9570, 142.3888], [-36.9644, 142.3852], [-36.9714, 142.3802], [-36.9783, 142.3752], [-36.9862, 142.3738], [-36.9945, 142.3746], [-37.0018, 142.3780], [-37.0200, 142.4220], [-37.0500, 142.4720], [-37.0900, 142.5080], [-37.1390, 142.5200], [-37.1448, 142.5240], [-37.1495, 142.5304], [-37.1542, 142.5378], [-37.1602, 142.5452], [-37.1670, 142.5512], [-37.1745, 142.5563], [-37.1812, 142.5595], [-37.1870, 142.5590], [-37.1910, 142.5610], [-37.1986, 142.5520], [-37.2065, 142.5423], [-37.2145, 142.5317], [-37.2220, 142.5205], [-37.2291, 142.5102], [-37.2367, 142.5003], [-37.2446, 142.4910], [-37.2521, 142.4824], [-37.2598, 142.4741], [-37.2672, 142.4686], [-37.2730, 142.4660], [-37.3650, 142.4920], [-37.3760, 142.4918], [-37.3873, 142.4911], [-37.3984, 142.4896], [-37.4091, 142.4864], [-37.4196, 142.4823], [-37.4298, 142.4788], [-37.4400, 142.4727], [-37.4493, 142.4656], [-37.4578, 142.4590], [-37.4662, 142.4540], [-37.4740, 142.4501], [-37.4820, 142.4478], [-37.4890, 142.4470], [-37.4950, 142.4470], [-37.5048, 142.4404], [-37.5152, 142.4335], [-37.5260, 142.4250], [-37.5370, 142.4162], [-37.5480, 142.4079], [-37.5592, 142.3998], [-37.5706, 142.3912], [-37.5820, 142.3824], [-37.5932, 142.3736], [-37.6040, 142.3638], [-37.6132, 142.3546], [-37.6210, 142.3500], [-37.6300, 142.3438], [-37.6392, 142.3362], [-37.6480, 142.3270]]
+  },
+  {
+    "id": "wilsons-prom-southern-circuit",
+    "verified_start": "Telegraph Saddle car park",
+    "verified_finish": "Telegraph Saddle car park",
+    "route_quality": "Official southern circuit reconstruction from Wilsons Prom overnight camps and beach-headland links",
+    "route_source": "https://www.parks.vic.gov.au/places-to-see/parks/wilsons-promontory-national-park/where-to-stay/",
+    "supporting_sources": ["https://www.parks.vic.gov.au/places-to-see/parks/wilsons-promontory-national-park/where-to-stay/", "https://www.parks.vic.gov.au/places-to-see/parks/wilsons-promontory-national-park"],
+    "route_notes": "Uses Telegraph Saddle car park as the exact named start and finish for the circuit. The route is shaped in hiking order through Sealers Cove, Refuge Cove, Little Waterloo Bay and Oberon Bay before returning to Telegraph Saddle on the standard Southern Circuit loop.",
+    "route": [[-39.0320, 146.3210], [-39.0190, 146.3370], [-39.0040, 146.3540], [-38.9890, 146.3710], [-38.9740, 146.3870], [-38.9590, 146.4030], [-38.9710, 146.4200], [-38.9840, 146.4370], [-38.9980, 146.4530], [-39.0120, 146.4690], [-39.0270, 146.4600], [-39.0410, 146.4480], [-39.0560, 146.4360], [-39.0620, 146.4180], [-39.0670, 146.3980], [-39.0700, 146.3780], [-39.0720, 146.3570], [-39.0720, 146.3350], [-39.0620, 146.3300], [-39.0490, 146.3250], [-39.0390, 146.3220], [-39.0320, 146.3210]]
+  }
+]

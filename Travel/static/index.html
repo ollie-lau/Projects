@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Hike Map</title>
+    <link rel="icon" type="image/svg+xml" href="globe-favicon.svg">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div class="layout">
+      <aside class="sidebar">
+        <div class="hero">
+          <p class="eyebrow">Australia Hiking Explorer</p>
+          <h1>Multi-day hikes in NSW, QLD and VIC</h1>
+          <p class="subcopy">Click a hike in the list or a marker on the map to see the duration, region and official source page. Longer-than-7-day hikes use purple markers.</p>
+        </div>
+
+        <div class="filters">
+          <label>
+            <span>Search</span>
+            <input id="searchInput" type="text" placeholder="Try Grampians, coast, alpine...">
+          </label>
+
+          <label>
+            <span>State</span>
+            <select id="stateFilter">
+              <option value="ALL">All states</option>
+              <option value="NSW">NSW</option>
+              <option value="QLD">QLD</option>
+              <option value="VIC">VIC</option>
+            </select>
+          </label>
+
+          <label>
+            <span>Trip length</span>
+            <select id="dayFilter">
+              <option value="ALL">All hikes</option>
+              <option value="3">Includes 3-day hikes</option>
+              <option value="4">Includes 4-day hikes</option>
+              <option value="5">Includes 5-day hikes</option>
+              <option value="6">Includes 6-day hikes</option>
+              <option value="7">Includes 7-day hikes</option>
+              <option value="LONG">Longer than 7 days</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="summary">
+          <span id="resultCount">Loading hikes...</span>
+        </div>
+
+        <div id="hikeList" class="hike-list"></div>
+      </aside>
+
+      <main class="map-panel">
+        <div id="map"></div>
+        <section class="details" id="detailsPanel">
+          <h2>Select a hike</h2>
+          <p>Choose a card or marker to inspect the duration and location.</p>
+        </section>
+      </main>
+    </div>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+    <script src="app.js"></script>
+  </body>
+</html>

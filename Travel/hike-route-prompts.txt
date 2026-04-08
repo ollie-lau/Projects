@@ -1,0 +1,2049 @@
+Hike 1: Light to Light Walk
+
+Find the best route geometry you can for this Australian multi-day hike. Prioritise official park or trail sources first. If an official GPX, KML, GeoJSON, map guide, camp sequence, daily stage plan, route description, huts, beaches, passes, camps, or trailheads exist, use them. If exact downloadable geometry does not exist, reconstruct the route from the most authoritative sources you can find.
+
+Use this process:
+1. Identify the exact named start location and exact named finish location for the walk.
+2. Find the exact start and finish coordinates from official or highly authoritative sources whenever possible.
+3. Find intermediate waypoint-style coordinates or named locations along the walk in hiking order.
+4. Build the route by connecting those real points along the actual walking corridor.
+5. Prefer exact route anchors and official waypoint locations over broad visual approximation.
+
+Before returning the answer, do an internal quality check:
+- confirm the route truly starts at the named start location
+- confirm the route truly ends at the named finish location
+- confirm the line follows the intended coast, ridge, valley, or track corridor rather than a broad shortcut
+- if the route still looks like a rough corridor, refine it before answering
+
+Return JSON only in exactly this shape:
+
+{
+  "id": "same hike id",
+  "verified_start": "name of exact start place used",
+  "verified_finish": "name of exact finish place used",
+  "route_quality": "short description like Official GPX-derived or Estimated from official itinerary",
+  "route_source": "main source url",
+  "supporting_sources": ["url1", "url2"],
+  "route_notes": "1-2 sentence explanation of how the route was built",
+  "route": [[lat, lng], [lat, lng], [lat, lng]]
+}
+
+Rules:
+- The id must exactly match the hike id.
+- The route must be in hiking order from start to finish.
+- Aim for about one point every 500 m.
+- Start by locking the exact start and finish points before shaping the middle of the route.
+- The first route coordinate must be the verified start point, you need to get this point exactly on or you will have fucked up the entire route and i would be very disappointed and have to go back in a prompt you.
+- The last route coordinate must also be exactly on point or ill also kill you.
+- The route must pass through real named intermediate locations in the correct order whenever those are known.
+- In route_notes, explicitly state the exact named start used and the exact named finish used.
+- In route_notes, explicitly state the key intermediate named locations used to shape the route.
+- Prefer many smaller shape-following segments over a few broad diagonal segments.
+- Do not smooth over major bends, headlands, beaches, ridgelines, or obvious turns in the route.
+- Do not guess a broad corridor if the exact endpoints are known.
+- Use official waypoint-style coordinates if they exist.
+- Keep the route aligned to the actual walking corridor.
+- If exact endpoints are known but the returned first or last coordinate does not match them closely, revise the route before answering.
+- Do not return markdown.
+- Do not wrap the JSON in backticks.
+
+Here is the hike:
+Extra accuracy notes for this hike:
+- The route should hug the visible coastline very closely rather than drifting inland.
+- Avoid broad smoothing through the middle of the walk; keep the line following the coastal corridor.
+- Do not create a loop or hook around the Green Cape end.
+- The southern end should finish cleanly at Green Cape without doubling back.
+- If you must estimate, prefer matching the visible coast shape over drawing a simplified arc.
+
+{
+  "id": "light-to-light-walk",
+  "name": "Light to Light Walk",
+  "state": "NSW",
+  "days_min": 3,
+  "days_max": 3,
+  "distance_km": 32,
+  "lat": -37.199,
+  "lng": 149.985,
+  "location": "Ben Boyd National Park, Sapphire Coast",
+  "region": "South Coast",
+  "description": "A coastal multi-day walk between Boyds Tower and Green Cape with beachside camping platforms.",
+  "source": "https://www.nationalparks.nsw.gov.au/things-to-do/walking-tracks/light-to-light-walk"
+}
+
+can you insert it in my code for me on one line.
+
+
+====================================================================================================
+
+Hike 2: Murramarang South Coast Walk
+
+Find the best route geometry you can for this Australian multi-day hike. Prioritise official park or trail sources first. If an official GPX, KML, GeoJSON, map guide, camp sequence, daily stage plan, route description, huts, beaches, passes, camps, or trailheads exist, use them. If exact downloadable geometry does not exist, reconstruct the route from the most authoritative sources you can find.
+
+Use this process:
+1. Identify the exact named start location and exact named finish location for the walk.
+2. Find the exact start and finish coordinates from official or highly authoritative sources whenever possible.
+3. Find intermediate waypoint-style coordinates or named locations along the walk in hiking order.
+4. Build the route by connecting those real points along the actual walking corridor.
+5. Prefer exact route anchors and official waypoint locations over broad visual approximation.
+
+Before returning the answer, do an internal quality check:
+- confirm the route truly starts at the named start location
+- confirm the route truly ends at the named finish location
+- confirm the line follows the intended coast, ridge, valley, or track corridor rather than a broad shortcut
+- if the route still looks like a rough corridor, refine it before answering
+
+Return JSON only in exactly this shape:
+
+{
+  "id": "same hike id",
+  "verified_start": "name of exact start place used",
+  "verified_finish": "name of exact finish place used",
+  "route_quality": "short description like Official GPX-derived or Estimated from official itinerary",
+  "route_source": "main source url",
+  "supporting_sources": ["url1", "url2"],
+  "route_notes": "1-2 sentence explanation of how the route was built",
+  "route": [[lat, lng], [lat, lng], [lat, lng]]
+}
+
+Rules:
+- The id must exactly match the hike id.
+- The route must be in hiking order from start to finish.
+- Aim for about one point every 500 m.
+- Start by locking the exact start and finish points before shaping the middle of the route.
+- The first route coordinate must be the verified start point, you need to get this point exactly on or you will have fucked up the entire route and i would be very disappointed and have to go back in a prompt you.
+- The last route coordinate must also be exactly on point or ill also kill you.
+- The route must pass through real named intermediate locations in the correct order whenever those are known.
+- In route_notes, explicitly state the exact named start used and the exact named finish used.
+- In route_notes, explicitly state the key intermediate named locations used to shape the route.
+- Prefer many smaller shape-following segments over a few broad diagonal segments.
+- Do not smooth over major bends, headlands, beaches, ridgelines, or obvious turns in the route.
+- Do not guess a broad corridor if the exact endpoints are known.
+- Use official waypoint-style coordinates if they exist.
+- Keep the route aligned to the actual walking corridor.
+- If exact endpoints are known but the returned first or last coordinate does not match them closely, revise the route before answering.
+- Do not return markdown.
+- Do not wrap the JSON in backticks.
+
+Here is the hike:
+Extra accuracy notes for this hike:
+- The start at Pretty Beach should be exact.
+- The finish at Maloneys Beach should be exact.
+- The route should stay on the visible coastal corridor rather than cutting inland.
+- Try to match the red reference line closely through Pebbly Beach, Depot Beach, South Durras, Oaky Beach, North Head, and Maloneys Beach.
+- Prefer following the beach and headland shape over drawing a simplified diagonal line.
+- If you must estimate, keep most intermediate points close to the visible coast alignment.
+
+{
+  "id": "murramarang-south-coast-walk",
+  "name": "Murramarang South Coast Walk",
+  "state": "NSW",
+  "days_min": 3,
+  "days_max": 3,
+  "distance_km": 34,
+  "lat": -35.584,
+  "lng": 150.314,
+  "location": "Murramarang National Park",
+  "region": "South Coast",
+  "description": "A coastal walk through spotted gum forest, beaches and headlands from Pretty Beach to Maloneys Beach.",
+  "source": "https://www.nationalparks.nsw.gov.au/things-to-do/walking-tracks/murramarang-south-coast-walk/visitor-info"
+}
+
+can you insert it in my code for me on one line.
+
+
+====================================================================================================
+
+Hike 3: Tomaree Coastal Walk
+
+Find the best route geometry you can for this Australian multi-day hike. Prioritise official park or trail sources first. If an official GPX, KML, GeoJSON, map guide, camp sequence, daily stage plan, route description, huts, beaches, passes, camps, or trailheads exist, use them. If exact downloadable geometry does not exist, reconstruct the route from the most authoritative sources you can find.
+
+Use this process:
+1. Identify the exact named start location and exact named finish location for the walk.
+2. Find the exact start and finish coordinates from official or highly authoritative sources whenever possible.
+3. Find intermediate waypoint-style coordinates or named locations along the walk in hiking order.
+4. Build the route by connecting those real points along the actual walking corridor.
+5. Prefer exact route anchors and official waypoint locations over broad visual approximation.
+
+Before returning the answer, do an internal quality check:
+- confirm the route truly starts at the named start location
+- confirm the route truly ends at the named finish location
+- confirm the line follows the intended coast, ridge, valley, or track corridor rather than a broad shortcut
+- if the route still looks like a rough corridor, refine it before answering
+
+Return JSON only in exactly this shape:
+
+{
+  "id": "same hike id",
+  "verified_start": "name of exact start place used",
+  "verified_finish": "name of exact finish place used",
+  "route_quality": "short description like Official GPX-derived or Estimated from official itinerary",
+  "route_source": "main source url",
+  "supporting_sources": ["url1", "url2"],
+  "route_notes": "1-2 sentence explanation of how the route was built",
+  "route": [[lat, lng], [lat, lng], [lat, lng]]
+}
+
+Rules:
+- The id must exactly match the hike id.
+- The route must be in hiking order from start to finish.
+- Aim for about one point every 500 m.
+- Start by locking the exact start and finish points before shaping the middle of the route.
+- The first route coordinate must be the verified start point, you need to get this point exactly on or you will have fucked up the entire route and i would be very disappointed and have to go back in a prompt you.
+- The last route coordinate must also be exactly on point or ill also kill you.
+- The route must pass through real named intermediate locations in the correct order whenever those are known.
+- In route_notes, explicitly state the exact named start used and the exact named finish used.
+- In route_notes, explicitly state the key intermediate named locations used to shape the route.
+- Prefer many smaller shape-following segments over a few broad diagonal segments.
+- Do not smooth over major bends, headlands, beaches, ridgelines, or obvious turns in the route.
+- Do not guess a broad corridor if the exact endpoints are known.
+- Use official waypoint-style coordinates if they exist.
+- Keep the route aligned to the actual walking corridor.
+- If exact endpoints are known but the returned first or last coordinate does not match them closely, revise the route before answering.
+- Do not return markdown.
+- Do not wrap the JSON in backticks.
+
+Here is the hike:
+Extra accuracy notes for this hike:
+- The start at Tomaree Head should be exact.
+- The finish at Birubi Point should be exact.
+- The route should stay on the visible coastal corridor rather than cutting across town or inland.
+- Try to match the coastal sequence through Zenith Beach, Box Beach, Fingal Beach, One Mile Beach, and Birubi Point.
+- Prefer following the beach and headland shape over drawing a simplified shortcut arc.
+- If exact start or finish points are known, the first and last coordinates must match them very closely.
+
+{
+  "id": "tomaree-coastal-walk",
+  "name": "Tomaree Coastal Walk",
+  "state": "NSW",
+  "days_min": 3,
+  "days_max": 3,
+  "distance_km": 27,
+  "lat": -32.721,
+  "lng": 152.143,
+  "location": "Tomaree National Park, Port Stephens",
+  "region": "North Coast",
+  "description": "A relaxed 3-day self-guided version of the Tomaree Coastal Walk from Tomaree Head to Birubi Point.",
+  "source": "https://www.nationalparks.nsw.gov.au/things-to-do/experiences/tomaree-coastal-walk"
+}
+
+can you insert it in my code for me on one line.
+
+
+====================================================================================================
+
+Hike 4: Snowies Alpine Walk
+
+Find the best route geometry you can for this Australian multi-day hike. Prioritise official park or trail sources first. If an official GPX, KML, GeoJSON, map guide, camp sequence, daily stage plan, route description, huts, beaches, passes, camps, or trailheads exist, use them. If exact downloadable geometry does not exist, reconstruct the route from the most authoritative sources you can find.
+
+Use this process:
+1. Identify the exact named start location and exact named finish location for the walk.
+2. Find the exact start and finish coordinates from official or highly authoritative sources whenever possible.
+3. Find intermediate waypoint-style coordinates or named locations along the walk in hiking order.
+4. Build the route by connecting those real points along the actual walking corridor.
+5. Prefer exact route anchors and official waypoint locations over broad visual approximation.
+
+Before returning the answer, do an internal quality check:
+- confirm the route truly starts at the named start location
+- confirm the route truly ends at the named finish location
+- confirm the line follows the intended coast, ridge, valley, or track corridor rather than a broad shortcut
+- if the route still looks like a rough corridor, refine it before answering
+
+Return JSON only in exactly this shape:
+
+{
+  "id": "same hike id",
+  "verified_start": "name of exact start place used",
+  "verified_finish": "name of exact finish place used",
+  "route_quality": "short description like Official GPX-derived or Estimated from official itinerary",
+  "route_source": "main source url",
+  "supporting_sources": ["url1", "url2"],
+  "route_notes": "1-2 sentence explanation of how the route was built",
+  "route": [[lat, lng], [lat, lng], [lat, lng]]
+}
+
+Rules:
+- The id must exactly match the hike id.
+- The route must be in hiking order from start to finish.
+- Aim for about one point every 500 m.
+- Start by locking the exact start and finish points before shaping the middle of the route.
+- The first route coordinate must be the verified start point, you need to get this point exactly on or you will have fucked up the entire route and i would be very disappointed and have to go back in a prompt you.
+- The last route coordinate must also be exactly on point or ill also kill you.
+- The route must pass through real named intermediate locations in the correct order whenever those are known.
+- In route_notes, explicitly state the exact named start used and the exact named finish used.
+- In route_notes, explicitly state the key intermediate named locations used to shape the route.
+- Prefer many smaller shape-following segments over a few broad diagonal segments.
+- Do not smooth over major bends, headlands, beaches, ridgelines, or obvious turns in the route.
+- Do not guess a broad corridor if the exact endpoints are known.
+- Use official waypoint-style coordinates if they exist.
+- Keep the route aligned to the actual walking corridor.
+- If exact endpoints are known but the returned first or last coordinate does not match them closely, revise the route before answering.
+- Do not return markdown.
+- Do not wrap the JSON in backticks.
+
+Here is the hike:
+{
+  "id": "snowies-alpine-walk",
+  "name": "Snowies Alpine Walk",
+  "state": "NSW",
+  "days_min": 4,
+  "days_max": 4,
+  "distance_km": 56,
+  "lat": -36.449,
+  "lng": 148.407,
+  "location": "Kosciuszko National Park",
+  "region": "Snowy Mountains",
+  "description": "A 4-day self-guided alpine walk linking Guthega, Perisher Valley and Charlotte Pass.",
+  "source": "https://www.nationalparks.nsw.gov.au/things-to-do/experiences/snowies-alpine-walk"
+}
+
+can you insert it in my code for me on one line.
+
+
+====================================================================================================
+
+Hike 5: Gidjuum Gulganyi Walk
+
+Find the best route geometry you can for this Australian multi-day hike. Prioritise official park or trail sources first. If an official GPX, KML, GeoJSON, map guide, camp sequence, daily stage plan, route description, huts, beaches, passes, camps, or trailheads exist, use them. If exact downloadable geometry does not exist, reconstruct the route from the most authoritative sources you can find.
+
+Use this process:
+1. Identify the exact named start location and exact named finish location for the walk.
+2. Find the exact start and finish coordinates from official or highly authoritative sources whenever possible.
+3. Find intermediate waypoint-style coordinates or named locations along the walk in hiking order.
+4. Build the route by connecting those real points along the actual walking corridor.
+5. Prefer exact route anchors and official waypoint locations over broad visual approximation.
+
+Before returning the answer, do an internal quality check:
+- confirm the route truly starts at the named start location
+- confirm the route truly ends at the named finish location
+- confirm the line follows the intended coast, ridge, valley, or track corridor rather than a broad shortcut
+- if the route still looks like a rough corridor, refine it before answering
+
+Return JSON only in exactly this shape:
+
+{
+  "id": "same hike id",
+  "verified_start": "name of exact start place used",
+  "verified_finish": "name of exact finish place used",
+  "route_quality": "short description like Official GPX-derived or Estimated from official itinerary",
+  "route_source": "main source url",
+  "supporting_sources": ["url1", "url2"],
+  "route_notes": "1-2 sentence explanation of how the route was built",
+  "route": [[lat, lng], [lat, lng], [lat, lng]]
+}
+
+Rules:
+- The id must exactly match the hike id.
+- The route must be in hiking order from start to finish.
+- Aim for about one point every 500 m.
+- Start by locking the exact start and finish points before shaping the middle of the route.
+- The first route coordinate must be the verified start point, you need to get this point exactly on or you will have fucked up the entire route and i would be very disappointed and have to go back in a prompt you.
+- The last route coordinate must also be exactly on point or ill also kill you.
+- The route must pass through real named intermediate locations in the correct order whenever those are known.
+- In route_notes, explicitly state the exact named start used and the exact named finish used.
+- In route_notes, explicitly state the key intermediate named locations used to shape the route.
+- Prefer many smaller shape-following segments over a few broad diagonal segments.
+- Do not smooth over major bends, headlands, beaches, ridgelines, or obvious turns in the route.
+- Do not guess a broad corridor if the exact endpoints are known.
+- Use official waypoint-style coordinates if they exist.
+- Keep the route aligned to the actual walking corridor.
+- If exact endpoints are known but the returned first or last coordinate does not match them closely, revise the route before answering.
+- Do not return markdown.
+- Do not wrap the JSON in backticks.
+
+Here is the hike:
+{
+  "id": "gidjuum-gulganyi-walk",
+  "name": "Gidjuum Gulganyi Walk",
+  "state": "NSW",
+  "days_min": 4,
+  "days_max": 4,
+  "distance_km": 42,
+  "lat": -28.468,
+  "lng": 153.279,
+  "location": "Mount Jerusalem National Park",
+  "region": "Northern Rivers",
+  "description": "A 4-day rainforest and ridgeline walk through the Tweed caldera landscapes.",
+  "source": "https://www.nationalparks.nsw.gov.au/things-to-do/walking-tracks/gidjuum-gulganyi-walk"
+}
+
+can you insert it in my code for me on one line.
+
+
+====================================================================================================
+
+Hike 6: New England Wilderness Walk
+
+Find the best route geometry you can for this Australian multi-day hike. Prioritise official park or trail sources first. If an official GPX, KML, GeoJSON, map guide, camp sequence, daily stage plan, route description, huts, beaches, passes, camps, or trailheads exist, use them. If exact downloadable geometry does not exist, reconstruct the route from the most authoritative sources you can find.
+
+Use this process:
+1. Identify the exact named start location and exact named finish location for the walk.
+2. Find the exact start and finish coordinates from official or highly authoritative sources whenever possible.
+3. Find intermediate waypoint-style coordinates or named locations along the walk in hiking order.
+4. Build the route by connecting those real points along the actual walking corridor.
+5. Prefer exact route anchors and official waypoint locations over broad visual approximation.
+
+Before returning the answer, do an internal quality check:
+- confirm the route truly starts at the named start location
+- confirm the route truly ends at the named finish location
+- confirm the line follows the intended coast, ridge, valley, or track corridor rather than a broad shortcut
+- if the route still looks like a rough corridor, refine it before answering
+
+Return JSON only in exactly this shape:
+
+{
+  "id": "same hike id",
+  "verified_start": "name of exact start place used",
+  "verified_finish": "name of exact finish place used",
+  "route_quality": "short description like Official GPX-derived or Estimated from official itinerary",
+  "route_source": "main source url",
+  "supporting_sources": ["url1", "url2"],
+  "route_notes": "1-2 sentence explanation of how the route was built",
+  "route": [[lat, lng], [lat, lng], [lat, lng]]
+}
+
+Rules:
+- The id must exactly match the hike id.
+- The route must be in hiking order from start to finish.
+- Aim for about one point every 500 m.
+- Start by locking the exact start and finish points before shaping the middle of the route.
+- The first route coordinate must be the verified start point, you need to get this point exactly on or you will have fucked up the entire route and i would be very disappointed and have to go back in a prompt you.
+- The last route coordinate must also be exactly on point or ill also kill you.
+- The route must pass through real named intermediate locations in the correct order whenever those are known.
+- In route_notes, explicitly state the exact named start used and the exact named finish used.
+- In route_notes, explicitly state the key intermediate named locations used to shape the route.
+- Prefer many smaller shape-following segments over a few broad diagonal segments.
+- Do not smooth over major bends, headlands, beaches, ridgelines, or obvious turns in the route.
+- Do not guess a broad corridor if the exact endpoints are known.
+- Use official waypoint-style coordinates if they exist.
+- Keep the route aligned to the actual walking corridor.
+- If exact endpoints are known but the returned first or last coordinate does not match them closely, revise the route before answering.
+- Do not return markdown.
+- Do not wrap the JSON in backticks.
+
+Here is the hike:
+{
+  "id": "new-england-wilderness-walk",
+  "name": "New England Wilderness Walk",
+  "state": "NSW",
+  "days_min": 3,
+  "days_max": 3,
+  "distance_km": 33,
+  "lat": -30.49,
+  "lng": 152.423,
+  "location": "New England National Park",
+  "region": "North Coast and Country",
+  "description": "A challenging 3-day route with lookouts, river flats and creek crossings in the New England wilderness.",
+  "source": "https://www.nationalparks.nsw.gov.au/things-to-do/walking-tracks/new-england-wilderness-walk"
+}
+
+can you insert it in my code for me on one line.
+
+
+====================================================================================================
+
+Hike 7: Ngaro Track
+
+Find the best route geometry you can for this Australian multi-day hike. Prioritise official park or trail sources first. If an official GPX, KML, GeoJSON, map guide, camp sequence, daily stage plan, route description, huts, beaches, passes, camps, or trailheads exist, use them. If exact downloadable geometry does not exist, reconstruct the route from the most authoritative sources you can find.
+
+Use this process:
+1. Identify the exact named start location and exact named finish location for the walk.
+2. Find the exact start and finish coordinates from official or highly authoritative sources whenever possible.
+3. Find intermediate waypoint-style coordinates or named locations along the walk in hiking order.
+4. Build the route by connecting those real points along the actual walking corridor.
+5. Prefer exact route anchors and official waypoint locations over broad visual approximation.
+
+Before returning the answer, do an internal quality check:
+- confirm the route truly starts at the named start location
+- confirm the route truly ends at the named finish location
+- confirm the line follows the intended coast, ridge, valley, or track corridor rather than a broad shortcut
+- if the route still looks like a rough corridor, refine it before answering
+
+Return JSON only in exactly this shape:
+
+{
+  "id": "same hike id",
+  "verified_start": "name of exact start place used",
+  "verified_finish": "name of exact finish place used",
+  "route_quality": "short description like Official GPX-derived or Estimated from official itinerary",
+  "route_source": "main source url",
+  "supporting_sources": ["url1", "url2"],
+  "route_notes": "1-2 sentence explanation of how the route was built",
+  "route": [[lat, lng], [lat, lng], [lat, lng]]
+}
+
+Rules:
+- The id must exactly match the hike id.
+- The route must be in hiking order from start to finish.
+- Aim for about one point every 500 m.
+- Start by locking the exact start and finish points before shaping the middle of the route.
+- The first route coordinate must be the verified start point, you need to get this point exactly on or you will have fucked up the entire route and i would be very disappointed and have to go back in a prompt you.
+- The last route coordinate must also be exactly on point or ill also kill you.
+- The route must pass through real named intermediate locations in the correct order whenever those are known.
+- In route_notes, explicitly state the exact named start used and the exact named finish used.
+- In route_notes, explicitly state the key intermediate named locations used to shape the route.
+- Prefer many smaller shape-following segments over a few broad diagonal segments.
+- Do not smooth over major bends, headlands, beaches, ridgelines, or obvious turns in the route.
+- Do not guess a broad corridor if the exact endpoints are known.
+- Use official waypoint-style coordinates if they exist.
+- Keep the route aligned to the actual walking corridor.
+- If exact endpoints are known but the returned first or last coordinate does not match them closely, revise the route before answering.
+- Do not return markdown.
+- Do not wrap the JSON in backticks.
+
+Here is the hike:
+{
+  "id": "ngaro-track",
+  "name": "Ngaro Track",
+  "state": "QLD",
+  "days_min": 3,
+  "days_max": 3,
+  "distance_km": 32,
+  "lat": -20.183,
+  "lng": 149.029,
+  "location": "Whitsunday Island, Whitsunday Islands National Park",
+  "region": "Whitsundays",
+  "description": "A 3-day island traverse from Whitehaven Beach to Hill Inlet with two bespoke campsites.",
+  "source": "https://parks.qld.gov.au/parks/whitsunday-islands/journeys/ngaro-track"
+}
+
+can you insert it in my code for me on one line.
+
+
+====================================================================================================
+
+Hike 8: Sunshine Coast Hinterland Great Walk
+
+Find the best route geometry you can for this Australian multi-day hike. Prioritise official park or trail sources first. If an official GPX, KML, GeoJSON, map guide, camp sequence, daily stage plan, route description, huts, beaches, passes, camps, or trailheads exist, use them. If exact downloadable geometry does not exist, reconstruct the route from the most authoritative sources you can find.
+
+Use this process:
+1. Identify the exact named start location and exact named finish location for the walk.
+2. Find the exact start and finish coordinates from official or highly authoritative sources whenever possible.
+3. Find intermediate waypoint-style coordinates or named locations along the walk in hiking order.
+4. Build the route by connecting those real points along the actual walking corridor.
+5. Prefer exact route anchors and official waypoint locations over broad visual approximation.
+
+Before returning the answer, do an internal quality check:
+- confirm the route truly starts at the named start location
+- confirm the route truly ends at the named finish location
+- confirm the line follows the intended coast, ridge, valley, or track corridor rather than a broad shortcut
+- if the route still looks like a rough corridor, refine it before answering
+
+Return JSON only in exactly this shape:
+
+{
+  "id": "same hike id",
+  "verified_start": "name of exact start place used",
+  "verified_finish": "name of exact finish place used",
+  "route_quality": "short description like Official GPX-derived or Estimated from official itinerary",
+  "route_source": "main source url",
+  "supporting_sources": ["url1", "url2"],
+  "route_notes": "1-2 sentence explanation of how the route was built",
+  "route": [[lat, lng], [lat, lng], [lat, lng]]
+}
+
+Rules:
+- The id must exactly match the hike id.
+- The route must be in hiking order from start to finish.
+- Aim for about one point every 500 m.
+- Start by locking the exact start and finish points before shaping the middle of the route.
+- The first route coordinate must be the verified start point, you need to get this point exactly on or you will have fucked up the entire route and i would be very disappointed and have to go back in a prompt you.
+- The last route coordinate must also be exactly on point or ill also kill you.
+- The route must pass through real named intermediate locations in the correct order whenever those are known.
+- In route_notes, explicitly state the exact named start used and the exact named finish used.
+- In route_notes, explicitly state the key intermediate named locations used to shape the route.
+- Prefer many smaller shape-following segments over a few broad diagonal segments.
+- Do not smooth over major bends, headlands, beaches, ridgelines, or obvious turns in the route.
+- Do not guess a broad corridor if the exact endpoints are known.
+- Use official waypoint-style coordinates if they exist.
+- Keep the route aligned to the actual walking corridor.
+- If exact endpoints are known but the returned first or last coordinate does not match them closely, revise the route before answering.
+- Do not return markdown.
+- Do not wrap the JSON in backticks.
+
+Here is the hike:
+{
+  "id": "sunshine-coast-hinterland-great-walk",
+  "name": "Sunshine Coast Hinterland Great Walk",
+  "state": "QLD",
+  "days_min": 4,
+  "days_max": 4,
+  "distance_km": 58.8,
+  "lat": -26.705,
+  "lng": 152.87,
+  "location": "Blackall Range",
+  "region": "Sunshine Coast Hinterland",
+  "description": "A 4-day great walk through Kondalilla, Mapleton Falls and Mapleton national parks.",
+  "source": "https://parks.qld.gov.au/parks/great-walks-sunshine-coast/walking"
+}
+
+can you insert it in my code for me on one line.
+
+
+====================================================================================================
+
+Hike 9: Cooloola Great Walk
+
+Find the best route geometry you can for this Australian multi-day hike. Prioritise official park or trail sources first. If an official GPX, KML, GeoJSON, map guide, camp sequence, daily stage plan, route description, huts, beaches, passes, camps, or trailheads exist, use them. If exact downloadable geometry does not exist, reconstruct the route from the most authoritative sources you can find.
+
+Use this process:
+1. Identify the exact named start location and exact named finish location for the walk.
+2. Find the exact start and finish coordinates from official or highly authoritative sources whenever possible.
+3. Find intermediate waypoint-style coordinates or named locations along the walk in hiking order.
+4. Build the route by connecting those real points along the actual walking corridor.
+5. Prefer exact route anchors and official waypoint locations over broad visual approximation.
+
+Before returning the answer, do an internal quality check:
+- confirm the route truly starts at the named start location
+- confirm the route truly ends at the named finish location
+- confirm the line follows the intended coast, ridge, valley, or track corridor rather than a broad shortcut
+- if the route still looks like a rough corridor, refine it before answering
+
+Return JSON only in exactly this shape:
+
+{
+  "id": "same hike id",
+  "verified_start": "name of exact start place used",
+  "verified_finish": "name of exact finish place used",
+  "route_quality": "short description like Official GPX-derived or Estimated from official itinerary",
+  "route_source": "main source url",
+  "supporting_sources": ["url1", "url2"],
+  "route_notes": "1-2 sentence explanation of how the route was built",
+  "route": [[lat, lng], [lat, lng], [lat, lng]]
+}
+
+Rules:
+- The id must exactly match the hike id.
+- The route must be in hiking order from start to finish.
+- Aim for about one point every 500 m.
+- Start by locking the exact start and finish points before shaping the middle of the route.
+- The first route coordinate must be the verified start point, you need to get this point exactly on or you will have fucked up the entire route and i would be very disappointed and have to go back in a prompt you.
+- The last route coordinate must also be exactly on point or ill also kill you.
+- The route must pass through real named intermediate locations in the correct order whenever those are known.
+- In route_notes, explicitly state the exact named start used and the exact named finish used.
+- In route_notes, explicitly state the key intermediate named locations used to shape the route.
+- Prefer many smaller shape-following segments over a few broad diagonal segments.
+- Do not smooth over major bends, headlands, beaches, ridgelines, or obvious turns in the route.
+- Do not guess a broad corridor if the exact endpoints are known.
+- Use official waypoint-style coordinates if they exist.
+- Keep the route aligned to the actual walking corridor.
+- If exact endpoints are known but the returned first or last coordinate does not match them closely, revise the route before answering.
+- Do not return markdown.
+- Do not wrap the JSON in backticks.
+
+Here is the hike:
+{
+  "id": "cooloola-great-walk",
+  "name": "Cooloola Great Walk",
+  "state": "QLD",
+  "days_min": 5,
+  "days_max": 5,
+  "distance_km": 102,
+  "lat": -25.98,
+  "lng": 153.018,
+  "location": "Cooloola Recreation Area, Great Sandy National Park",
+  "region": "Sunshine Coast",
+  "description": "A remote 5-day coastal and inland traverse between Noosa North Shore and Rainbow Beach.",
+  "source": "https://parks.qld.gov.au/parks/cooloola/journeys/cooloola-great-walk"
+}
+
+can you insert it in my code for me on one line.
+
+
+====================================================================================================
+
+Hike 10: Cooloola Wilderness Trail
+
+Find the best route geometry you can for this Australian multi-day hike. Prioritise official park or trail sources first. If an official GPX, KML, GeoJSON, map guide, camp sequence, daily stage plan, route description, huts, beaches, passes, camps, or trailheads exist, use them. If exact downloadable geometry does not exist, reconstruct the route from the most authoritative sources you can find.
+
+Use this process:
+1. Identify the exact named start location and exact named finish location for the walk.
+2. Find the exact start and finish coordinates from official or highly authoritative sources whenever possible.
+3. Find intermediate waypoint-style coordinates or named locations along the walk in hiking order.
+4. Build the route by connecting those real points along the actual walking corridor.
+5. Prefer exact route anchors and official waypoint locations over broad visual approximation.
+
+Before returning the answer, do an internal quality check:
+- confirm the route truly starts at the named start location
+- confirm the route truly ends at the named finish location
+- confirm the line follows the intended coast, ridge, valley, or track corridor rather than a broad shortcut
+- if the route still looks like a rough corridor, refine it before answering
+
+Return JSON only in exactly this shape:
+
+{
+  "id": "same hike id",
+  "verified_start": "name of exact start place used",
+  "verified_finish": "name of exact finish place used",
+  "route_quality": "short description like Official GPX-derived or Estimated from official itinerary",
+  "route_source": "main source url",
+  "supporting_sources": ["url1", "url2"],
+  "route_notes": "1-2 sentence explanation of how the route was built",
+  "route": [[lat, lng], [lat, lng], [lat, lng]]
+}
+
+Rules:
+- The id must exactly match the hike id.
+- The route must be in hiking order from start to finish.
+- Aim for about one point every 500 m.
+- Start by locking the exact start and finish points before shaping the middle of the route.
+- The first route coordinate must be the verified start point, you need to get this point exactly on or you will have fucked up the entire route and i would be very disappointed and have to go back in a prompt you.
+- The last route coordinate must also be exactly on point or ill also kill you.
+- The route must pass through real named intermediate locations in the correct order whenever those are known.
+- In route_notes, explicitly state the exact named start used and the exact named finish used.
+- In route_notes, explicitly state the key intermediate named locations used to shape the route.
+- Prefer many smaller shape-following segments over a few broad diagonal segments.
+- Do not smooth over major bends, headlands, beaches, ridgelines, or obvious turns in the route.
+- Do not guess a broad corridor if the exact endpoints are known.
+- Use official waypoint-style coordinates if they exist.
+- Keep the route aligned to the actual walking corridor.
+- If exact endpoints are known but the returned first or last coordinate does not match them closely, revise the route before answering.
+- Do not return markdown.
+- Do not wrap the JSON in backticks.
+
+Here is the hike:
+{
+  "id": "cooloola-wilderness-trail",
+  "name": "Cooloola Wilderness Trail",
+  "state": "QLD",
+  "days_min": 3,
+  "days_max": 5,
+  "distance_km": 48,
+  "lat": -25.933,
+  "lng": 152.99,
+  "location": "Cooloola Recreation Area, Great Sandy National Park",
+  "region": "Sunshine Coast",
+  "description": "An inland wilderness trail through the Upper Noosa River catchment with a flexible 3 to 5 day schedule.",
+  "source": "https://parks.qld.gov.au/parks/cooloola/journeys/cooloola-wilderness-trail"
+}
+
+can you insert it in my code for me on one line.
+
+
+====================================================================================================
+
+Hike 11: Mackay Highlands Great Walk
+
+Find the best route geometry you can for this Australian multi-day hike. Prioritise official park or trail sources first. If an official GPX, KML, GeoJSON, map guide, camp sequence, daily stage plan, route description, huts, beaches, passes, camps, or trailheads exist, use them. If exact downloadable geometry does not exist, reconstruct the route from the most authoritative sources you can find.
+
+Use this process:
+1. Identify the exact named start location and exact named finish location for the walk.
+2. Find the exact start and finish coordinates from official or highly authoritative sources whenever possible.
+3. Find intermediate waypoint-style coordinates or named locations along the walk in hiking order.
+4. Build the route by connecting those real points along the actual walking corridor.
+5. Prefer exact route anchors and official waypoint locations over broad visual approximation.
+
+Before returning the answer, do an internal quality check:
+- confirm the route truly starts at the named start location
+- confirm the route truly ends at the named finish location
+- confirm the line follows the intended coast, ridge, valley, or track corridor rather than a broad shortcut
+- if the route still looks like a rough corridor, refine it before answering
+
+Return JSON only in exactly this shape:
+
+{
+  "id": "same hike id",
+  "verified_start": "name of exact start place used",
+  "verified_finish": "name of exact finish place used",
+  "route_quality": "short description like Official GPX-derived or Estimated from official itinerary",
+  "route_source": "main source url",
+  "supporting_sources": ["url1", "url2"],
+  "route_notes": "1-2 sentence explanation of how the route was built",
+  "route": [[lat, lng], [lat, lng], [lat, lng]]
+}
+
+Rules:
+- The id must exactly match the hike id.
+- The route must be in hiking order from start to finish.
+- Aim for about one point every 500 m.
+- Start by locking the exact start and finish points before shaping the middle of the route.
+- The first route coordinate must be the verified start point, you need to get this point exactly on or you will have fucked up the entire route and i would be very disappointed and have to go back in a prompt you.
+- The last route coordinate must also be exactly on point or ill also kill you.
+- The route must pass through real named intermediate locations in the correct order whenever those are known.
+- In route_notes, explicitly state the exact named start used and the exact named finish used.
+- In route_notes, explicitly state the key intermediate named locations used to shape the route.
+- Prefer many smaller shape-following segments over a few broad diagonal segments.
+- Do not smooth over major bends, headlands, beaches, ridgelines, or obvious turns in the route.
+- Do not guess a broad corridor if the exact endpoints are known.
+- Use official waypoint-style coordinates if they exist.
+- Keep the route aligned to the actual walking corridor.
+- If exact endpoints are known but the returned first or last coordinate does not match them closely, revise the route before answering.
+- Do not return markdown.
+- Do not wrap the JSON in backticks.
+
+Here is the hike:
+{
+  "id": "mackay-highlands-great-walk",
+  "name": "Mackay Highlands Great Walk",
+  "state": "QLD",
+  "days_min": 3,
+  "days_max": 5,
+  "distance_km": 56,
+  "lat": -21.109,
+  "lng": 148.585,
+  "location": "Eungella and Homevale national parks",
+  "region": "Mackay Highlands",
+  "description": "A 56 km great walk through rainforest, farmland, peaks and escarpments in central Queensland.",
+  "source": "https://parks.qld.gov.au/parks/great-walks-mackay-highlands/walking"
+}
+
+can you insert it in my code for me on one line.
+
+
+====================================================================================================
+
+Hike 12: Thorsborne Trail
+
+Find the best route geometry you can for this Australian multi-day hike. Prioritise official park or trail sources first. If an official GPX, KML, GeoJSON, map guide, camp sequence, daily stage plan, route description, huts, beaches, passes, camps, or trailheads exist, use them. If exact downloadable geometry does not exist, reconstruct the route from the most authoritative sources you can find.
+
+Use this process:
+1. Identify the exact named start location and exact named finish location for the walk.
+2. Find the exact start and finish coordinates from official or highly authoritative sources whenever possible.
+3. Find intermediate waypoint-style coordinates or named locations along the walk in hiking order.
+4. Build the route by connecting those real points along the actual walking corridor.
+5. Prefer exact route anchors and official waypoint locations over broad visual approximation.
+
+Before returning the answer, do an internal quality check:
+- confirm the route truly starts at the named start location
+- confirm the route truly ends at the named finish location
+- confirm the line follows the intended coast, ridge, valley, or track corridor rather than a broad shortcut
+- if the route still looks like a rough corridor, refine it before answering
+
+Return JSON only in exactly this shape:
+
+{
+  "id": "same hike id",
+  "verified_start": "name of exact start place used",
+  "verified_finish": "name of exact finish place used",
+  "route_quality": "short description like Official GPX-derived or Estimated from official itinerary",
+  "route_source": "main source url",
+  "supporting_sources": ["url1", "url2"],
+  "route_notes": "1-2 sentence explanation of how the route was built",
+  "route": [[lat, lng], [lat, lng], [lat, lng]]
+}
+
+Rules:
+- The id must exactly match the hike id.
+- The route must be in hiking order from start to finish.
+- Aim for about one point every 500 m.
+- Start by locking the exact start and finish points before shaping the middle of the route.
+- The first route coordinate must be the verified start point, you need to get this point exactly on or you will have fucked up the entire route and i would be very disappointed and have to go back in a prompt you.
+- The last route coordinate must also be exactly on point or ill also kill you.
+- The route must pass through real named intermediate locations in the correct order whenever those are known.
+- In route_notes, explicitly state the exact named start used and the exact named finish used.
+- In route_notes, explicitly state the key intermediate named locations used to shape the route.
+- Prefer many smaller shape-following segments over a few broad diagonal segments.
+- Do not smooth over major bends, headlands, beaches, ridgelines, or obvious turns in the route.
+- Do not guess a broad corridor if the exact endpoints are known.
+- Use official waypoint-style coordinates if they exist.
+- Keep the route aligned to the actual walking corridor.
+- If exact endpoints are known but the returned first or last coordinate does not match them closely, revise the route before answering.
+- Do not return markdown.
+- Do not wrap the JSON in backticks.
+
+Here is the hike:
+{
+  "id": "thorsborne-trail",
+  "name": "Thorsborne Trail",
+  "state": "QLD",
+  "days_min": 4,
+  "days_max": 4,
+  "distance_km": 32,
+  "lat": -18.375,
+  "lng": 146.216,
+  "location": "Hinchinbrook Island National Park",
+  "region": "Tropical North Queensland",
+  "description": "A classic 4-day island wilderness walk with beaches, creeks, waterfalls and limited camping numbers.",
+  "source": "https://parks.qld.gov.au/parks/hinchinbrook/journeys/thorsborne-trail"
+}
+
+can you insert it in my code for me on one line.
+
+
+====================================================================================================
+
+Hike 13: Falls to Hotham Alpine Crossing
+
+Find the best route geometry you can for this Australian multi-day hike. Prioritise official park or trail sources first. If an official GPX, KML, GeoJSON, map guide, camp sequence, daily stage plan, route description, huts, beaches, passes, camps, or trailheads exist, use them. If exact downloadable geometry does not exist, reconstruct the route from the most authoritative sources you can find.
+
+Use this process:
+1. Identify the exact named start location and exact named finish location for the walk.
+2. Find the exact start and finish coordinates from official or highly authoritative sources whenever possible.
+3. Find intermediate waypoint-style coordinates or named locations along the walk in hiking order.
+4. Build the route by connecting those real points along the actual walking corridor.
+5. Prefer exact route anchors and official waypoint locations over broad visual approximation.
+
+Before returning the answer, do an internal quality check:
+- confirm the route truly starts at the named start location
+- confirm the route truly ends at the named finish location
+- confirm the line follows the intended coast, ridge, valley, or track corridor rather than a broad shortcut
+- if the route still looks like a rough corridor, refine it before answering
+
+Return JSON only in exactly this shape:
+
+{
+  "id": "same hike id",
+  "verified_start": "name of exact start place used",
+  "verified_finish": "name of exact finish place used",
+  "route_quality": "short description like Official GPX-derived or Estimated from official itinerary",
+  "route_source": "main source url",
+  "supporting_sources": ["url1", "url2"],
+  "route_notes": "1-2 sentence explanation of how the route was built",
+  "route": [[lat, lng], [lat, lng], [lat, lng]]
+}
+
+Rules:
+- The id must exactly match the hike id.
+- The route must be in hiking order from start to finish.
+- Aim for about one point every 500 m.
+- Start by locking the exact start and finish points before shaping the middle of the route.
+- The first route coordinate must be the verified start point, you need to get this point exactly on or you will have fucked up the entire route and i would be very disappointed and have to go back in a prompt you.
+- The last route coordinate must also be exactly on point or ill also kill you.
+- The route must pass through real named intermediate locations in the correct order whenever those are known.
+- In route_notes, explicitly state the exact named start used and the exact named finish used.
+- In route_notes, explicitly state the key intermediate named locations used to shape the route.
+- Prefer many smaller shape-following segments over a few broad diagonal segments.
+- Do not smooth over major bends, headlands, beaches, ridgelines, or obvious turns in the route.
+- Do not guess a broad corridor if the exact endpoints are known.
+- Use official waypoint-style coordinates if they exist.
+- Keep the route aligned to the actual walking corridor.
+- If exact endpoints are known but the returned first or last coordinate does not match them closely, revise the route before answering.
+- Do not return markdown.
+- Do not wrap the JSON in backticks.
+
+Here is the hike:
+{
+  "id": "falls-to-hotham-alpine-crossing",
+  "name": "Falls to Hotham Alpine Crossing",
+  "state": "VIC",
+  "days_min": 3,
+  "days_max": 3,
+  "distance_km": 37,
+  "lat": -36.879,
+  "lng": 147.275,
+  "location": "Alpine National Park",
+  "region": "Victorian High Country",
+  "description": "A 3-day alpine crossing between Falls Creek and Mt Hotham.",
+  "source": "https://www.parks.vic.gov.au/places-to-see/parks/alpine-national-park/things-to-do/falls-to-hotham-alpine-crossing"
+}
+
+can you insert it in my code for me on one line.
+
+
+====================================================================================================
+
+Hike 14: Great Ocean Walk: Shelly Beach to Johanna Beach
+
+Find the best route geometry you can for this Australian multi-day hike. Prioritise official park or trail sources first. If an official GPX, KML, GeoJSON, map guide, camp sequence, daily stage plan, route description, huts, beaches, passes, camps, or trailheads exist, use them. If exact downloadable geometry does not exist, reconstruct the route from the most authoritative sources you can find.
+
+Use this process:
+1. Identify the exact named start location and exact named finish location for the walk.
+2. Find the exact start and finish coordinates from official or highly authoritative sources whenever possible.
+3. Find intermediate waypoint-style coordinates or named locations along the walk in hiking order.
+4. Build the route by connecting those real points along the actual walking corridor.
+5. Prefer exact route anchors and official waypoint locations over broad visual approximation.
+
+Before returning the answer, do an internal quality check:
+- confirm the route truly starts at the named start location
+- confirm the route truly ends at the named finish location
+- confirm the line follows the intended coast, ridge, valley, or track corridor rather than a broad shortcut
+- if the route still looks like a rough corridor, refine it before answering
+
+Return JSON only in exactly this shape:
+
+{
+  "id": "same hike id",
+  "verified_start": "name of exact start place used",
+  "verified_finish": "name of exact finish place used",
+  "route_quality": "short description like Official GPX-derived or Estimated from official itinerary",
+  "route_source": "main source url",
+  "supporting_sources": ["url1", "url2"],
+  "route_notes": "1-2 sentence explanation of how the route was built",
+  "route": [[lat, lng], [lat, lng], [lat, lng]]
+}
+
+Rules:
+- The id must exactly match the hike id.
+- The route must be in hiking order from start to finish.
+- Aim for about one point every 500 m.
+- Start by locking the exact start and finish points before shaping the middle of the route.
+- The first route coordinate must be the verified start point, you need to get this point exactly on or you will have fucked up the entire route and i would be very disappointed and have to go back in a prompt you.
+- The last route coordinate must also be exactly on point or ill also kill you.
+- The route must pass through real named intermediate locations in the correct order whenever those are known.
+- In route_notes, explicitly state the exact named start used and the exact named finish used.
+- In route_notes, explicitly state the key intermediate named locations used to shape the route.
+- Prefer many smaller shape-following segments over a few broad diagonal segments.
+- Do not smooth over major bends, headlands, beaches, ridgelines, or obvious turns in the route.
+- Do not guess a broad corridor if the exact endpoints are known.
+- Use official waypoint-style coordinates if they exist.
+- Keep the route aligned to the actual walking corridor.
+- If exact endpoints are known but the returned first or last coordinate does not match them closely, revise the route before answering.
+- Do not return markdown.
+- Do not wrap the JSON in backticks.
+
+Here is the hike:
+{
+  "id": "great-ocean-walk-4-day",
+  "name": "Great Ocean Walk: Shelly Beach to Johanna Beach",
+  "state": "VIC",
+  "days_min": 4,
+  "days_max": 4,
+  "distance_km": 47,
+  "lat": -38.711,
+  "lng": 143.707,
+  "location": "Great Otway National Park",
+  "region": "Great Ocean Road",
+  "description": "A 4-day Great Ocean Walk itinerary across tall forest, coast and heathland.",
+  "source": "https://www.parks.vic.gov.au/places-to-see/parks/great-otway-national-park/things-to-do/great-ocean-walk/1-3-night-hikes"
+}
+
+can you insert it in my code for me on one line.
+
+
+====================================================================================================
+
+Hike 15: Great Ocean Walk: Apollo Bay to Johanna Beach
+
+Find the best route geometry you can for this Australian multi-day hike. Prioritise official park or trail sources first. If an official GPX, KML, GeoJSON, map guide, camp sequence, daily stage plan, route description, huts, beaches, passes, camps, or trailheads exist, use them. If exact downloadable geometry does not exist, reconstruct the route from the most authoritative sources you can find.
+
+Use this process:
+1. Identify the exact named start location and exact named finish location for the walk.
+2. Find the exact start and finish coordinates from official or highly authoritative sources whenever possible.
+3. Find intermediate waypoint-style coordinates or named locations along the walk in hiking order.
+4. Build the route by connecting those real points along the actual walking corridor.
+5. Prefer exact route anchors and official waypoint locations over broad visual approximation.
+
+Before returning the answer, do an internal quality check:
+- confirm the route truly starts at the named start location
+- confirm the route truly ends at the named finish location
+- confirm the line follows the intended coast, ridge, valley, or track corridor rather than a broad shortcut
+- if the route still looks like a rough corridor, refine it before answering
+
+Return JSON only in exactly this shape:
+
+{
+  "id": "same hike id",
+  "verified_start": "name of exact start place used",
+  "verified_finish": "name of exact finish place used",
+  "route_quality": "short description like Official GPX-derived or Estimated from official itinerary",
+  "route_source": "main source url",
+  "supporting_sources": ["url1", "url2"],
+  "route_notes": "1-2 sentence explanation of how the route was built",
+  "route": [[lat, lng], [lat, lng], [lat, lng]]
+}
+
+Rules:
+- The id must exactly match the hike id.
+- The route must be in hiking order from start to finish.
+- Aim for about one point every 500 m.
+- Start by locking the exact start and finish points before shaping the middle of the route.
+- The first route coordinate must be the verified start point, you need to get this point exactly on or you will have fucked up the entire route and i would be very disappointed and have to go back in a prompt you.
+- The last route coordinate must also be exactly on point or ill also kill you.
+- The route must pass through real named intermediate locations in the correct order whenever those are known.
+- In route_notes, explicitly state the exact named start used and the exact named finish used.
+- In route_notes, explicitly state the key intermediate named locations used to shape the route.
+- Prefer many smaller shape-following segments over a few broad diagonal segments.
+- Do not smooth over major bends, headlands, beaches, ridgelines, or obvious turns in the route.
+- Do not guess a broad corridor if the exact endpoints are known.
+- Use official waypoint-style coordinates if they exist.
+- Keep the route aligned to the actual walking corridor.
+- If exact endpoints are known but the returned first or last coordinate does not match them closely, revise the route before answering.
+- Do not return markdown.
+- Do not wrap the JSON in backticks.
+
+Here is the hike:
+{
+  "id": "great-ocean-walk-5-day",
+  "name": "Great Ocean Walk: Apollo Bay to Johanna Beach",
+  "state": "VIC",
+  "days_min": 5,
+  "days_max": 5,
+  "distance_km": 60,
+  "lat": -38.756,
+  "lng": 143.668,
+  "location": "Great Otway National Park",
+  "region": "Great Ocean Road",
+  "description": "A 5-day sectioned version of the Great Ocean Walk along beaches, cliffs and forest.",
+  "source": "https://www.parks.vic.gov.au/places-to-see/parks/great-otway-national-park/things-to-do/great-ocean-walk/4-7-night-hikes"
+}
+
+can you insert it in my code for me on one line.
+
+
+====================================================================================================
+
+Hike 16: Great Ocean Walk: Shelly Beach to Twelve Apostles
+
+Find the best route geometry you can for this Australian multi-day hike. Prioritise official park or trail sources first. If an official GPX, KML, GeoJSON, map guide, camp sequence, daily stage plan, route description, huts, beaches, passes, camps, or trailheads exist, use them. If exact downloadable geometry does not exist, reconstruct the route from the most authoritative sources you can find.
+
+Use this process:
+1. Identify the exact named start location and exact named finish location for the walk.
+2. Find the exact start and finish coordinates from official or highly authoritative sources whenever possible.
+3. Find intermediate waypoint-style coordinates or named locations along the walk in hiking order.
+4. Build the route by connecting those real points along the actual walking corridor.
+5. Prefer exact route anchors and official waypoint locations over broad visual approximation.
+
+Before returning the answer, do an internal quality check:
+- confirm the route truly starts at the named start location
+- confirm the route truly ends at the named finish location
+- confirm the line follows the intended coast, ridge, valley, or track corridor rather than a broad shortcut
+- if the route still looks like a rough corridor, refine it before answering
+
+Return JSON only in exactly this shape:
+
+{
+  "id": "same hike id",
+  "verified_start": "name of exact start place used",
+  "verified_finish": "name of exact finish place used",
+  "route_quality": "short description like Official GPX-derived or Estimated from official itinerary",
+  "route_source": "main source url",
+  "supporting_sources": ["url1", "url2"],
+  "route_notes": "1-2 sentence explanation of how the route was built",
+  "route": [[lat, lng], [lat, lng], [lat, lng]]
+}
+
+Rules:
+- The id must exactly match the hike id.
+- The route must be in hiking order from start to finish.
+- Aim for about one point every 500 m.
+- Start by locking the exact start and finish points before shaping the middle of the route.
+- The first route coordinate must be the verified start point, you need to get this point exactly on or you will have fucked up the entire route and i would be very disappointed and have to go back in a prompt you.
+- The last route coordinate must also be exactly on point or ill also kill you.
+- The route must pass through real named intermediate locations in the correct order whenever those are known.
+- In route_notes, explicitly state the exact named start used and the exact named finish used.
+- In route_notes, explicitly state the key intermediate named locations used to shape the route.
+- Prefer many smaller shape-following segments over a few broad diagonal segments.
+- Do not smooth over major bends, headlands, beaches, ridgelines, or obvious turns in the route.
+- Do not guess a broad corridor if the exact endpoints are known.
+- Use official waypoint-style coordinates if they exist.
+- Keep the route aligned to the actual walking corridor.
+- If exact endpoints are known but the returned first or last coordinate does not match them closely, revise the route before answering.
+- Do not return markdown.
+- Do not wrap the JSON in backticks.
+
+Here is the hike:
+{
+  "id": "great-ocean-walk-7-day",
+  "name": "Great Ocean Walk: Shelly Beach to Twelve Apostles",
+  "state": "VIC",
+  "days_min": 7,
+  "days_max": 7,
+  "distance_km": 104,
+  "lat": -38.747,
+  "lng": 143.786,
+  "location": "Great Otway National Park",
+  "region": "Great Ocean Road",
+  "description": "A near-full 7-day version of the Great Ocean Walk ending at the Twelve Apostles.",
+  "source": "https://www.parks.vic.gov.au/places-to-see/parks/great-otway-national-park/things-to-do/great-ocean-walk/4-7-night-hikes"
+}
+
+can you insert it in my code for me on one line.
+
+
+====================================================================================================
+
+Hike 17: Gar and Werdug 3-day Hike
+
+Find the best route geometry you can for this Australian multi-day hike. Prioritise official park or trail sources first. If an official GPX, KML, GeoJSON, map guide, camp sequence, daily stage plan, route description, huts, beaches, passes, camps, or trailheads exist, use them. If exact downloadable geometry does not exist, reconstruct the route from the most authoritative sources you can find.
+
+Use this process:
+1. Identify the exact named start location and exact named finish location for the walk.
+2. Find the exact start and finish coordinates from official or highly authoritative sources whenever possible.
+3. Find intermediate waypoint-style coordinates or named locations along the walk in hiking order.
+4. Build the route by connecting those real points along the actual walking corridor.
+5. Prefer exact route anchors and official waypoint locations over broad visual approximation.
+
+Before returning the answer, do an internal quality check:
+- confirm the route truly starts at the named start location
+- confirm the route truly ends at the named finish location
+- confirm the line follows the intended coast, ridge, valley, or track corridor rather than a broad shortcut
+- if the route still looks like a rough corridor, refine it before answering
+
+Return JSON only in exactly this shape:
+
+{
+  "id": "same hike id",
+  "verified_start": "name of exact start place used",
+  "verified_finish": "name of exact finish place used",
+  "route_quality": "short description like Official GPX-derived or Estimated from official itinerary",
+  "route_source": "main source url",
+  "supporting_sources": ["url1", "url2"],
+  "route_notes": "1-2 sentence explanation of how the route was built",
+  "route": [[lat, lng], [lat, lng], [lat, lng]]
+}
+
+Rules:
+- The id must exactly match the hike id.
+- The route must be in hiking order from start to finish.
+- Aim for about one point every 500 m.
+- Start by locking the exact start and finish points before shaping the middle of the route.
+- The first route coordinate must be the verified start point, you need to get this point exactly on or you will have fucked up the entire route and i would be very disappointed and have to go back in a prompt you.
+- The last route coordinate must also be exactly on point or ill also kill you.
+- The route must pass through real named intermediate locations in the correct order whenever those are known.
+- In route_notes, explicitly state the exact named start used and the exact named finish used.
+- In route_notes, explicitly state the key intermediate named locations used to shape the route.
+- Prefer many smaller shape-following segments over a few broad diagonal segments.
+- Do not smooth over major bends, headlands, beaches, ridgelines, or obvious turns in the route.
+- Do not guess a broad corridor if the exact endpoints are known.
+- Use official waypoint-style coordinates if they exist.
+- Keep the route aligned to the actual walking corridor.
+- If exact endpoints are known but the returned first or last coordinate does not match them closely, revise the route before answering.
+- Do not return markdown.
+- Do not wrap the JSON in backticks.
+
+Here is the hike:
+{
+  "id": "gar-and-werdug-3-day-hike",
+  "name": "Gar and Werdug 3-day Hike",
+  "state": "VIC",
+  "days_min": 3,
+  "days_max": 3,
+  "distance_km": 36,
+  "lat": -36.96,
+  "lng": 142.39,
+  "location": "Northern Grampians (Gariwerd)",
+  "region": "Grampians",
+  "description": "A rugged 3-day northern Grampians Peaks Trail itinerary with steep climbs and panoramic views.",
+  "source": "https://www.parks.vic.gov.au/places-to-see/parks/grampians-national-park/things-to-do/grampians-peaks-trail/3-day-hikes"
+}
+
+can you insert it in my code for me on one line.
+
+
+====================================================================================================
+
+Hike 18: Bugiga and Barri Yalug 3-day Hike
+
+Find the best route geometry you can for this Australian multi-day hike. Prioritise official park or trail sources first. If an official GPX, KML, GeoJSON, map guide, camp sequence, daily stage plan, route description, huts, beaches, passes, camps, or trailheads exist, use them. If exact downloadable geometry does not exist, reconstruct the route from the most authoritative sources you can find.
+
+Use this process:
+1. Identify the exact named start location and exact named finish location for the walk.
+2. Find the exact start and finish coordinates from official or highly authoritative sources whenever possible.
+3. Find intermediate waypoint-style coordinates or named locations along the walk in hiking order.
+4. Build the route by connecting those real points along the actual walking corridor.
+5. Prefer exact route anchors and official waypoint locations over broad visual approximation.
+
+Before returning the answer, do an internal quality check:
+- confirm the route truly starts at the named start location
+- confirm the route truly ends at the named finish location
+- confirm the line follows the intended coast, ridge, valley, or track corridor rather than a broad shortcut
+- if the route still looks like a rough corridor, refine it before answering
+
+Return JSON only in exactly this shape:
+
+{
+  "id": "same hike id",
+  "verified_start": "name of exact start place used",
+  "verified_finish": "name of exact finish place used",
+  "route_quality": "short description like Official GPX-derived or Estimated from official itinerary",
+  "route_source": "main source url",
+  "supporting_sources": ["url1", "url2"],
+  "route_notes": "1-2 sentence explanation of how the route was built",
+  "route": [[lat, lng], [lat, lng], [lat, lng]]
+}
+
+Rules:
+- The id must exactly match the hike id.
+- The route must be in hiking order from start to finish.
+- Aim for about one point every 500 m.
+- Start by locking the exact start and finish points before shaping the middle of the route.
+- The first route coordinate must be the verified start point, you need to get this point exactly on or you will have fucked up the entire route and i would be very disappointed and have to go back in a prompt you.
+- The last route coordinate must also be exactly on point or ill also kill you.
+- The route must pass through real named intermediate locations in the correct order whenever those are known.
+- In route_notes, explicitly state the exact named start used and the exact named finish used.
+- In route_notes, explicitly state the key intermediate named locations used to shape the route.
+- Prefer many smaller shape-following segments over a few broad diagonal segments.
+- Do not smooth over major bends, headlands, beaches, ridgelines, or obvious turns in the route.
+- Do not guess a broad corridor if the exact endpoints are known.
+- Use official waypoint-style coordinates if they exist.
+- Keep the route aligned to the actual walking corridor.
+- If exact endpoints are known but the returned first or last coordinate does not match them closely, revise the route before answering.
+- Do not return markdown.
+- Do not wrap the JSON in backticks.
+
+Here is the hike:
+{
+  "id": "bugiga-and-barri-yalug-3-day-hike",
+  "name": "Bugiga and Barri Yalug 3-day Hike",
+  "state": "VIC",
+  "days_min": 3,
+  "days_max": 3,
+  "distance_km": 34,
+  "lat": -37.139,
+  "lng": 142.52,
+  "location": "Central Grampians (Gariwerd)",
+  "region": "Grampians",
+  "description": "A 3-day central Grampians itinerary starting near Halls Gap and passing through Wonderland and the Serra Range.",
+  "source": "https://www.parks.vic.gov.au/places-to-see/parks/grampians-national-park/things-to-do/grampians-peaks-trail/3-day-hikes"
+}
+
+can you insert it in my code for me on one line.
+
+
+====================================================================================================
+
+Hike 19: Duwul and Durd Durd 3-day Hike
+
+Find the best route geometry you can for this Australian multi-day hike. Prioritise official park or trail sources first. If an official GPX, KML, GeoJSON, map guide, camp sequence, daily stage plan, route description, huts, beaches, passes, camps, or trailheads exist, use them. If exact downloadable geometry does not exist, reconstruct the route from the most authoritative sources you can find.
+
+Use this process:
+1. Identify the exact named start location and exact named finish location for the walk.
+2. Find the exact start and finish coordinates from official or highly authoritative sources whenever possible.
+3. Find intermediate waypoint-style coordinates or named locations along the walk in hiking order.
+4. Build the route by connecting those real points along the actual walking corridor.
+5. Prefer exact route anchors and official waypoint locations over broad visual approximation.
+
+Before returning the answer, do an internal quality check:
+- confirm the route truly starts at the named start location
+- confirm the route truly ends at the named finish location
+- confirm the line follows the intended coast, ridge, valley, or track corridor rather than a broad shortcut
+- if the route still looks like a rough corridor, refine it before answering
+
+Return JSON only in exactly this shape:
+
+{
+  "id": "same hike id",
+  "verified_start": "name of exact start place used",
+  "verified_finish": "name of exact finish place used",
+  "route_quality": "short description like Official GPX-derived or Estimated from official itinerary",
+  "route_source": "main source url",
+  "supporting_sources": ["url1", "url2"],
+  "route_notes": "1-2 sentence explanation of how the route was built",
+  "route": [[lat, lng], [lat, lng], [lat, lng]]
+}
+
+Rules:
+- The id must exactly match the hike id.
+- The route must be in hiking order from start to finish.
+- Aim for about one point every 500 m.
+- Start by locking the exact start and finish points before shaping the middle of the route.
+- The first route coordinate must be the verified start point, you need to get this point exactly on or you will have fucked up the entire route and i would be very disappointed and have to go back in a prompt you.
+- The last route coordinate must also be exactly on point or ill also kill you.
+- The route must pass through real named intermediate locations in the correct order whenever those are known.
+- In route_notes, explicitly state the exact named start used and the exact named finish used.
+- In route_notes, explicitly state the key intermediate named locations used to shape the route.
+- Prefer many smaller shape-following segments over a few broad diagonal segments.
+- Do not smooth over major bends, headlands, beaches, ridgelines, or obvious turns in the route.
+- Do not guess a broad corridor if the exact endpoints are known.
+- Use official waypoint-style coordinates if they exist.
+- Keep the route aligned to the actual walking corridor.
+- If exact endpoints are known but the returned first or last coordinate does not match them closely, revise the route before answering.
+- Do not return markdown.
+- Do not wrap the JSON in backticks.
+
+Here is the hike:
+{
+  "id": "duwul-and-durd-durd-3-day-hike",
+  "name": "Duwul and Durd Durd 3-day Hike",
+  "state": "VIC",
+  "days_min": 3,
+  "days_max": 3,
+  "distance_km": 33,
+  "lat": -37.213,
+  "lng": 142.504,
+  "location": "Central to Southern Grampians (Gariwerd)",
+  "region": "Grampians",
+  "description": "A tough 3-day mountain walk across exposed high country in the Grampians Peaks Trail.",
+  "source": "https://www.parks.vic.gov.au/places-to-see/parks/grampians-national-park/things-to-do/grampians-peaks-trail/3-day-hikes"
+}
+
+can you insert it in my code for me on one line.
+
+
+====================================================================================================
+
+Hike 20: Yarram and Wannon 3-day Hike
+
+Find the best route geometry you can for this Australian multi-day hike. Prioritise official park or trail sources first. If an official GPX, KML, GeoJSON, map guide, camp sequence, daily stage plan, route description, huts, beaches, passes, camps, or trailheads exist, use them. If exact downloadable geometry does not exist, reconstruct the route from the most authoritative sources you can find.
+
+Use this process:
+1. Identify the exact named start location and exact named finish location for the walk.
+2. Find the exact start and finish coordinates from official or highly authoritative sources whenever possible.
+3. Find intermediate waypoint-style coordinates or named locations along the walk in hiking order.
+4. Build the route by connecting those real points along the actual walking corridor.
+5. Prefer exact route anchors and official waypoint locations over broad visual approximation.
+
+Before returning the answer, do an internal quality check:
+- confirm the route truly starts at the named start location
+- confirm the route truly ends at the named finish location
+- confirm the line follows the intended coast, ridge, valley, or track corridor rather than a broad shortcut
+- if the route still looks like a rough corridor, refine it before answering
+
+Return JSON only in exactly this shape:
+
+{
+  "id": "same hike id",
+  "verified_start": "name of exact start place used",
+  "verified_finish": "name of exact finish place used",
+  "route_quality": "short description like Official GPX-derived or Estimated from official itinerary",
+  "route_source": "main source url",
+  "supporting_sources": ["url1", "url2"],
+  "route_notes": "1-2 sentence explanation of how the route was built",
+  "route": [[lat, lng], [lat, lng], [lat, lng]]
+}
+
+Rules:
+- The id must exactly match the hike id.
+- The route must be in hiking order from start to finish.
+- Aim for about one point every 500 m.
+- Start by locking the exact start and finish points before shaping the middle of the route.
+- The first route coordinate must be the verified start point, you need to get this point exactly on or you will have fucked up the entire route and i would be very disappointed and have to go back in a prompt you.
+- The last route coordinate must also be exactly on point or ill also kill you.
+- The route must pass through real named intermediate locations in the correct order whenever those are known.
+- In route_notes, explicitly state the exact named start used and the exact named finish used.
+- In route_notes, explicitly state the key intermediate named locations used to shape the route.
+- Prefer many smaller shape-following segments over a few broad diagonal segments.
+- Do not smooth over major bends, headlands, beaches, ridgelines, or obvious turns in the route.
+- Do not guess a broad corridor if the exact endpoints are known.
+- Use official waypoint-style coordinates if they exist.
+- Keep the route aligned to the actual walking corridor.
+- If exact endpoints are known but the returned first or last coordinate does not match them closely, revise the route before answering.
+- Do not return markdown.
+- Do not wrap the JSON in backticks.
+
+Here is the hike:
+{
+  "id": "yarram-and-wannon-3-day-hike",
+  "name": "Yarram and Wannon 3-day Hike",
+  "state": "VIC",
+  "days_min": 3,
+  "days_max": 3,
+  "distance_km": 35,
+  "lat": -37.432,
+  "lng": 142.478,
+  "location": "Southern Grampians (Gariwerd)",
+  "region": "Grampians",
+  "description": "A quieter 3-day southern section of the Grampians Peaks Trail through remote terrain.",
+  "source": "https://www.parks.vic.gov.au/places-to-see/parks/grampians-national-park/things-to-do/grampians-peaks-trail/3-day-hikes"
+}
+
+can you insert it in my code for me on one line.
+
+
+====================================================================================================
+
+Hike 21: Djardji-djawara and Mud-dadjug 3-day Hike
+
+Find the best route geometry you can for this Australian multi-day hike. Prioritise official park or trail sources first. If an official GPX, KML, GeoJSON, map guide, camp sequence, daily stage plan, route description, huts, beaches, passes, camps, or trailheads exist, use them. If exact downloadable geometry does not exist, reconstruct the route from the most authoritative sources you can find.
+
+Use this process:
+1. Identify the exact named start location and exact named finish location for the walk.
+2. Find the exact start and finish coordinates from official or highly authoritative sources whenever possible.
+3. Find intermediate waypoint-style coordinates or named locations along the walk in hiking order.
+4. Build the route by connecting those real points along the actual walking corridor.
+5. Prefer exact route anchors and official waypoint locations over broad visual approximation.
+
+Before returning the answer, do an internal quality check:
+- confirm the route truly starts at the named start location
+- confirm the route truly ends at the named finish location
+- confirm the line follows the intended coast, ridge, valley, or track corridor rather than a broad shortcut
+- if the route still looks like a rough corridor, refine it before answering
+
+Return JSON only in exactly this shape:
+
+{
+  "id": "same hike id",
+  "verified_start": "name of exact start place used",
+  "verified_finish": "name of exact finish place used",
+  "route_quality": "short description like Official GPX-derived or Estimated from official itinerary",
+  "route_source": "main source url",
+  "supporting_sources": ["url1", "url2"],
+  "route_notes": "1-2 sentence explanation of how the route was built",
+  "route": [[lat, lng], [lat, lng], [lat, lng]]
+}
+
+Rules:
+- The id must exactly match the hike id.
+- The route must be in hiking order from start to finish.
+- Aim for about one point every 500 m.
+- Start by locking the exact start and finish points before shaping the middle of the route.
+- The first route coordinate must be the verified start point, you need to get this point exactly on or you will have fucked up the entire route and i would be very disappointed and have to go back in a prompt you.
+- The last route coordinate must also be exactly on point or ill also kill you.
+- The route must pass through real named intermediate locations in the correct order whenever those are known.
+- In route_notes, explicitly state the exact named start used and the exact named finish used.
+- In route_notes, explicitly state the key intermediate named locations used to shape the route.
+- Prefer many smaller shape-following segments over a few broad diagonal segments.
+- Do not smooth over major bends, headlands, beaches, ridgelines, or obvious turns in the route.
+- Do not guess a broad corridor if the exact endpoints are known.
+- Use official waypoint-style coordinates if they exist.
+- Keep the route aligned to the actual walking corridor.
+- If exact endpoints are known but the returned first or last coordinate does not match them closely, revise the route before answering.
+- Do not return markdown.
+- Do not wrap the JSON in backticks.
+
+Here is the hike:
+{
+  "id": "djardji-djawara-and-mud-dadjug-3-day-hike",
+  "name": "Djardji-djawara and Mud-dadjug 3-day Hike",
+  "state": "VIC",
+  "days_min": 3,
+  "days_max": 3,
+  "distance_km": 36,
+  "lat": -37.621,
+  "lng": 142.35,
+  "location": "Southern Grampians (Gariwerd) to Dunkeld",
+  "region": "Grampians",
+  "description": "A 3-day ridgeline journey finishing near Dunkeld on the southern skyline of Gariwerd.",
+  "source": "https://www.parks.vic.gov.au/places-to-see/parks/grampians-national-park/things-to-do/grampians-peaks-trail/3-day-hikes"
+}
+
+can you insert it in my code for me on one line.
+
+
+====================================================================================================
+
+Hike 22: Hume and Hovell Track
+
+Find the best route geometry you can for this Australian multi-day hike. Prioritise official park or trail sources first. If an official GPX, KML, GeoJSON, map guide, camp sequence, daily stage plan, route description, huts, beaches, passes, camps, or trailheads exist, use them. If exact downloadable geometry does not exist, reconstruct the route from the most authoritative sources you can find.
+
+Use this process:
+1. Identify the exact named start location and exact named finish location for the walk.
+2. Find the exact start and finish coordinates from official or highly authoritative sources whenever possible.
+3. Find intermediate waypoint-style coordinates or named locations along the walk in hiking order.
+4. Build the route by connecting those real points along the actual walking corridor.
+5. Prefer exact route anchors and official waypoint locations over broad visual approximation.
+
+Before returning the answer, do an internal quality check:
+- confirm the route truly starts at the named start location
+- confirm the route truly ends at the named finish location
+- confirm the line follows the intended coast, ridge, valley, or track corridor rather than a broad shortcut
+- if the route still looks like a rough corridor, refine it before answering
+
+Return JSON only in exactly this shape:
+
+{
+  "id": "same hike id",
+  "verified_start": "name of exact start place used",
+  "verified_finish": "name of exact finish place used",
+  "route_quality": "short description like Official GPX-derived or Estimated from official itinerary",
+  "route_source": "main source url",
+  "supporting_sources": ["url1", "url2"],
+  "route_notes": "1-2 sentence explanation of how the route was built",
+  "route": [[lat, lng], [lat, lng], [lat, lng]]
+}
+
+Rules:
+- The id must exactly match the hike id.
+- The route must be in hiking order from start to finish.
+- Aim for about one point every 500 m.
+- Start by locking the exact start and finish points before shaping the middle of the route.
+- The first route coordinate must be the verified start point, you need to get this point exactly on or you will have fucked up the entire route and i would be very disappointed and have to go back in a prompt you.
+- The last route coordinate must also be exactly on point or ill also kill you.
+- The route must pass through real named intermediate locations in the correct order whenever those are known.
+- In route_notes, explicitly state the exact named start used and the exact named finish used.
+- In route_notes, explicitly state the key intermediate named locations used to shape the route.
+- Prefer many smaller shape-following segments over a few broad diagonal segments.
+- Do not smooth over major bends, headlands, beaches, ridgelines, or obvious turns in the route.
+- Do not guess a broad corridor if the exact endpoints are known.
+- Use official waypoint-style coordinates if they exist.
+- Keep the route aligned to the actual walking corridor.
+- If exact endpoints are known but the returned first or last coordinate does not match them closely, revise the route before answering.
+- Do not return markdown.
+- Do not wrap the JSON in backticks.
+
+Here is the hike:
+{
+  "id": "hume-and-hovell-track",
+  "name": "Hume and Hovell Track",
+  "state": "NSW",
+  "days_min": 18,
+  "days_max": 26,
+  "distance_km": 426,
+  "lat": -35.948,
+  "lng": 147.812,
+  "location": "Yass to Albury, South-Eastern NSW",
+  "region": "Snowy Valleys and Riverina",
+  "description": "A fully signposted long-distance walking track across south-eastern NSW following the historic Hume and Hovell expedition route.",
+  "source": "https://www.humeandhovelltrack.com.au/"
+}
+
+can you insert it in my code for me on one line.
+
+
+====================================================================================================
+
+Hike 23: 8-day NSW North Coast and Tablelands Walking Tour
+
+Find the best route geometry you can for this Australian multi-day hike. Prioritise official park or trail sources first. If an official GPX, KML, GeoJSON, map guide, camp sequence, daily stage plan, route description, huts, beaches, passes, camps, or trailheads exist, use them. If exact downloadable geometry does not exist, reconstruct the route from the most authoritative sources you can find.
+
+Use this process:
+1. Identify the exact named start location and exact named finish location for the walk.
+2. Find the exact start and finish coordinates from official or highly authoritative sources whenever possible.
+3. Find intermediate waypoint-style coordinates or named locations along the walk in hiking order.
+4. Build the route by connecting those real points along the actual walking corridor.
+5. Prefer exact route anchors and official waypoint locations over broad visual approximation.
+
+Before returning the answer, do an internal quality check:
+- confirm the route truly starts at the named start location
+- confirm the route truly ends at the named finish location
+- confirm the line follows the intended coast, ridge, valley, or track corridor rather than a broad shortcut
+- if the route still looks like a rough corridor, refine it before answering
+
+Return JSON only in exactly this shape:
+
+{
+  "id": "same hike id",
+  "verified_start": "name of exact start place used",
+  "verified_finish": "name of exact finish place used",
+  "route_quality": "short description like Official GPX-derived or Estimated from official itinerary",
+  "route_source": "main source url",
+  "supporting_sources": ["url1", "url2"],
+  "route_notes": "1-2 sentence explanation of how the route was built",
+  "route": [[lat, lng], [lat, lng], [lat, lng]]
+}
+
+Rules:
+- The id must exactly match the hike id.
+- The route must be in hiking order from start to finish.
+- Aim for about one point every 500 m.
+- Start by locking the exact start and finish points before shaping the middle of the route.
+- The first route coordinate must be the verified start point, you need to get this point exactly on or you will have fucked up the entire route and i would be very disappointed and have to go back in a prompt you.
+- The last route coordinate must also be exactly on point or ill also kill you.
+- The route must pass through real named intermediate locations in the correct order whenever those are known.
+- In route_notes, explicitly state the exact named start used and the exact named finish used.
+- In route_notes, explicitly state the key intermediate named locations used to shape the route.
+- Prefer many smaller shape-following segments over a few broad diagonal segments.
+- Do not smooth over major bends, headlands, beaches, ridgelines, or obvious turns in the route.
+- Do not guess a broad corridor if the exact endpoints are known.
+- Use official waypoint-style coordinates if they exist.
+- Keep the route aligned to the actual walking corridor.
+- If exact endpoints are known but the returned first or last coordinate does not match them closely, revise the route before answering.
+- Do not return markdown.
+- Do not wrap the JSON in backticks.
+
+Here is the hike:
+{
+  "id": "nsw-north-coast-and-tablelands-walking-tour",
+  "name": "8-day NSW North Coast and Tablelands Walking Tour",
+  "state": "NSW",
+  "days_min": 8,
+  "days_max": 8,
+  "distance_km": null,
+  "lat": -30.341,
+  "lng": 152.739,
+  "location": "Dorrigo National Park and surrounds",
+  "region": "North Coast and Northern Tablelands",
+  "description": "An official NSW National Parks guided walking tour linking coastal, rainforest and tablelands landscapes over 8 days.",
+  "source": "https://www.nationalparks.nsw.gov.au/things-to-do/guided-tours/8-day-nsw-north-coast-tablelands-walking-tour"
+}
+
+can you insert it in my code for me on one line.
+
+
+====================================================================================================
+
+Hike 24: K'gari Great Walk
+
+Find the best route geometry you can for this Australian multi-day hike. Prioritise official park or trail sources first. If an official GPX, KML, GeoJSON, map guide, camp sequence, daily stage plan, route description, huts, beaches, passes, camps, or trailheads exist, use them. If exact downloadable geometry does not exist, reconstruct the route from the most authoritative sources you can find.
+
+Use this process:
+1. Identify the exact named start location and exact named finish location for the walk.
+2. Find the exact start and finish coordinates from official or highly authoritative sources whenever possible.
+3. Find intermediate waypoint-style coordinates or named locations along the walk in hiking order.
+4. Build the route by connecting those real points along the actual walking corridor.
+5. Prefer exact route anchors and official waypoint locations over broad visual approximation.
+
+Before returning the answer, do an internal quality check:
+- confirm the route truly starts at the named start location
+- confirm the route truly ends at the named finish location
+- confirm the line follows the intended coast, ridge, valley, or track corridor rather than a broad shortcut
+- if the route still looks like a rough corridor, refine it before answering
+
+Return JSON only in exactly this shape:
+
+{
+  "id": "same hike id",
+  "verified_start": "name of exact start place used",
+  "verified_finish": "name of exact finish place used",
+  "route_quality": "short description like Official GPX-derived or Estimated from official itinerary",
+  "route_source": "main source url",
+  "supporting_sources": ["url1", "url2"],
+  "route_notes": "1-2 sentence explanation of how the route was built",
+  "route": [[lat, lng], [lat, lng], [lat, lng]]
+}
+
+Rules:
+- The id must exactly match the hike id.
+- The route must be in hiking order from start to finish.
+- Aim for about one point every 500 m.
+- Start by locking the exact start and finish points before shaping the middle of the route.
+- The first route coordinate must be the verified start point, you need to get this point exactly on or you will have fucked up the entire route and i would be very disappointed and have to go back in a prompt you.
+- The last route coordinate must also be exactly on point or ill also kill you.
+- The route must pass through real named intermediate locations in the correct order whenever those are known.
+- In route_notes, explicitly state the exact named start used and the exact named finish used.
+- In route_notes, explicitly state the key intermediate named locations used to shape the route.
+- Prefer many smaller shape-following segments over a few broad diagonal segments.
+- Do not smooth over major bends, headlands, beaches, ridgelines, or obvious turns in the route.
+- Do not guess a broad corridor if the exact endpoints are known.
+- Use official waypoint-style coordinates if they exist.
+- Keep the route aligned to the actual walking corridor.
+- If exact endpoints are known but the returned first or last coordinate does not match them closely, revise the route before answering.
+- Do not return markdown.
+- Do not wrap the JSON in backticks.
+
+Here is the hike:
+{
+  "id": "kgari-great-walk",
+  "name": "K'gari Great Walk",
+  "state": "QLD",
+  "days_min": 8,
+  "days_max": 8,
+  "distance_km": 90,
+  "lat": -25.425,
+  "lng": 153.037,
+  "location": "K'gari, Great Sandy National Park",
+  "region": "Fraser Coast",
+  "description": "An 8-day island crossing through rainforest, dunes, lakes and cultural sites on K'gari.",
+  "source": "https://parks.qld.gov.au/parks/kgari-fraser/journeys/kgari-fraser-island-great-walk"
+}
+
+can you insert it in my code for me on one line.
+
+
+====================================================================================================
+
+Hike 25: Great Ocean Walk: The Whole Eight Days
+
+Find the best route geometry you can for this Australian multi-day hike. Prioritise official park or trail sources first. If an official GPX, KML, GeoJSON, map guide, camp sequence, daily stage plan, route description, huts, beaches, passes, camps, or trailheads exist, use them. If exact downloadable geometry does not exist, reconstruct the route from the most authoritative sources you can find.
+
+Use this process:
+1. Identify the exact named start location and exact named finish location for the walk.
+2. Find the exact start and finish coordinates from official or highly authoritative sources whenever possible.
+3. Find intermediate waypoint-style coordinates or named locations along the walk in hiking order.
+4. Build the route by connecting those real points along the actual walking corridor.
+5. Prefer exact route anchors and official waypoint locations over broad visual approximation.
+
+Before returning the answer, do an internal quality check:
+- confirm the route truly starts at the named start location
+- confirm the route truly ends at the named finish location
+- confirm the line follows the intended coast, ridge, valley, or track corridor rather than a broad shortcut
+- if the route still looks like a rough corridor, refine it before answering
+
+Return JSON only in exactly this shape:
+
+{
+  "id": "same hike id",
+  "verified_start": "name of exact start place used",
+  "verified_finish": "name of exact finish place used",
+  "route_quality": "short description like Official GPX-derived or Estimated from official itinerary",
+  "route_source": "main source url",
+  "supporting_sources": ["url1", "url2"],
+  "route_notes": "1-2 sentence explanation of how the route was built",
+  "route": [[lat, lng], [lat, lng], [lat, lng]]
+}
+
+Rules:
+- The id must exactly match the hike id.
+- The route must be in hiking order from start to finish.
+- Aim for about one point every 500 m.
+- Start by locking the exact start and finish points before shaping the middle of the route.
+- The first route coordinate must be the verified start point, you need to get this point exactly on or you will have fucked up the entire route and i would be very disappointed and have to go back in a prompt you.
+- The last route coordinate must also be exactly on point or ill also kill you.
+- The route must pass through real named intermediate locations in the correct order whenever those are known.
+- In route_notes, explicitly state the exact named start used and the exact named finish used.
+- In route_notes, explicitly state the key intermediate named locations used to shape the route.
+- Prefer many smaller shape-following segments over a few broad diagonal segments.
+- Do not smooth over major bends, headlands, beaches, ridgelines, or obvious turns in the route.
+- Do not guess a broad corridor if the exact endpoints are known.
+- Use official waypoint-style coordinates if they exist.
+- Keep the route aligned to the actual walking corridor.
+- If exact endpoints are known but the returned first or last coordinate does not match them closely, revise the route before answering.
+- Do not return markdown.
+- Do not wrap the JSON in backticks.
+
+Here is the hike:
+{
+  "id": "great-ocean-walk-8-day",
+  "name": "Great Ocean Walk: The Whole Eight Days",
+  "state": "VIC",
+  "days_min": 8,
+  "days_max": 8,
+  "distance_km": 110,
+  "lat": -38.759,
+  "lng": 143.67,
+  "location": "Apollo Bay to Twelve Apostles",
+  "region": "Great Ocean Road",
+  "description": "The full 8-day end-to-end Great Ocean Walk along beaches, cliffs, heathland and tall forest.",
+  "source": "https://www.parks.vic.gov.au/places-to-see/parks/great-otway-national-park/things-to-do/great-ocean-walk/the-whole-eight-days"
+}
+
+can you insert it in my code for me on one line.
+
+
+====================================================================================================
+
+Hike 26: Great South West Walk
+
+Find the best route geometry you can for this Australian multi-day hike. Prioritise official park or trail sources first. If an official GPX, KML, GeoJSON, map guide, camp sequence, daily stage plan, route description, huts, beaches, passes, camps, or trailheads exist, use them. If exact downloadable geometry does not exist, reconstruct the route from the most authoritative sources you can find.
+
+Use this process:
+1. Identify the exact named start location and exact named finish location for the walk.
+2. Find the exact start and finish coordinates from official or highly authoritative sources whenever possible.
+3. Find intermediate waypoint-style coordinates or named locations along the walk in hiking order.
+4. Build the route by connecting those real points along the actual walking corridor.
+5. Prefer exact route anchors and official waypoint locations over broad visual approximation.
+
+Before returning the answer, do an internal quality check:
+- confirm the route truly starts at the named start location
+- confirm the route truly ends at the named finish location
+- confirm the line follows the intended coast, ridge, valley, or track corridor rather than a broad shortcut
+- if the route still looks like a rough corridor, refine it before answering
+
+Return JSON only in exactly this shape:
+
+{
+  "id": "same hike id",
+  "verified_start": "name of exact start place used",
+  "verified_finish": "name of exact finish place used",
+  "route_quality": "short description like Official GPX-derived or Estimated from official itinerary",
+  "route_source": "main source url",
+  "supporting_sources": ["url1", "url2"],
+  "route_notes": "1-2 sentence explanation of how the route was built",
+  "route": [[lat, lng], [lat, lng], [lat, lng]]
+}
+
+Rules:
+- The id must exactly match the hike id.
+- The route must be in hiking order from start to finish.
+- Aim for about one point every 500 m.
+- Start by locking the exact start and finish points before shaping the middle of the route.
+- The first route coordinate must be the verified start point, you need to get this point exactly on or you will have fucked up the entire route and i would be very disappointed and have to go back in a prompt you.
+- The last route coordinate must also be exactly on point or ill also kill you.
+- The route must pass through real named intermediate locations in the correct order whenever those are known.
+- In route_notes, explicitly state the exact named start used and the exact named finish used.
+- In route_notes, explicitly state the key intermediate named locations used to shape the route.
+- Prefer many smaller shape-following segments over a few broad diagonal segments.
+- Do not smooth over major bends, headlands, beaches, ridgelines, or obvious turns in the route.
+- Do not guess a broad corridor if the exact endpoints are known.
+- Use official waypoint-style coordinates if they exist.
+- Keep the route aligned to the actual walking corridor.
+- If exact endpoints are known but the returned first or last coordinate does not match them closely, revise the route before answering.
+- Do not return markdown.
+- Do not wrap the JSON in backticks.
+
+Here is the hike:
+{
+  "id": "great-south-west-walk",
+  "name": "Great South West Walk",
+  "state": "VIC",
+  "days_min": 12,
+  "days_max": 12,
+  "distance_km": 250,
+  "lat": -38.346,
+  "lng": 141.605,
+  "location": "Portland and south-west Victoria",
+  "region": "Great South West",
+  "description": "A 12-day circular walk through coastline, forest, river gorge and volcanic landscapes in far western Victoria.",
+  "source": "https://www.parks.vic.gov.au/places-to-see/parks/lower-glenelg-national-park/where-to-stay/great-south-west-walk"
+}
+
+can you insert it in my code for me on one line.
+
+
+====================================================================================================
+
+Hike 27: Wilderness Coast Walk
+
+Find the best route geometry you can for this Australian multi-day hike. Prioritise official park or trail sources first. If an official GPX, KML, GeoJSON, map guide, camp sequence, daily stage plan, route description, huts, beaches, passes, camps, or trailheads exist, use them. If exact downloadable geometry does not exist, reconstruct the route from the most authoritative sources you can find.
+
+Use this process:
+1. Identify the exact named start location and exact named finish location for the walk.
+2. Find the exact start and finish coordinates from official or highly authoritative sources whenever possible.
+3. Find intermediate waypoint-style coordinates or named locations along the walk in hiking order.
+4. Build the route by connecting those real points along the actual walking corridor.
+5. Prefer exact route anchors and official waypoint locations over broad visual approximation.
+
+Before returning the answer, do an internal quality check:
+- confirm the route truly starts at the named start location
+- confirm the route truly ends at the named finish location
+- confirm the line follows the intended coast, ridge, valley, or track corridor rather than a broad shortcut
+- if the route still looks like a rough corridor, refine it before answering
+
+Return JSON only in exactly this shape:
+
+{
+  "id": "same hike id",
+  "verified_start": "name of exact start place used",
+  "verified_finish": "name of exact finish place used",
+  "route_quality": "short description like Official GPX-derived or Estimated from official itinerary",
+  "route_source": "main source url",
+  "supporting_sources": ["url1", "url2"],
+  "route_notes": "1-2 sentence explanation of how the route was built",
+  "route": [[lat, lng], [lat, lng], [lat, lng]]
+}
+
+Rules:
+- The id must exactly match the hike id.
+- The route must be in hiking order from start to finish.
+- Aim for about one point every 500 m.
+- Start by locking the exact start and finish points before shaping the middle of the route.
+- The first route coordinate must be the verified start point, you need to get this point exactly on or you will have fucked up the entire route and i would be very disappointed and have to go back in a prompt you.
+- The last route coordinate must also be exactly on point or ill also kill you.
+- The route must pass through real named intermediate locations in the correct order whenever those are known.
+- In route_notes, explicitly state the exact named start used and the exact named finish used.
+- In route_notes, explicitly state the key intermediate named locations used to shape the route.
+- Prefer many smaller shape-following segments over a few broad diagonal segments.
+- Do not smooth over major bends, headlands, beaches, ridgelines, or obvious turns in the route.
+- Do not guess a broad corridor if the exact endpoints are known.
+- Use official waypoint-style coordinates if they exist.
+- Keep the route aligned to the actual walking corridor.
+- If exact endpoints are known but the returned first or last coordinate does not match them closely, revise the route before answering.
+- Do not return markdown.
+- Do not wrap the JSON in backticks.
+
+Here is the hike:
+{
+  "id": "wilderness-coast-walk",
+  "name": "Wilderness Coast Walk",
+  "state": "VIC",
+  "days_min": 8,
+  "days_max": 10,
+  "distance_km": 100,
+  "lat": -37.756,
+  "lng": 149.419,
+  "location": "Croajingolong National Park to Nadgee border",
+  "region": "Far East Gippsland",
+  "description": "A remote 8 to 10 day wilderness coast trek across beaches, headlands and river crossings in far-east Victoria.",
+  "source": "https://www.parks.vic.gov.au/projects/eastern-victoria/croajingolong-coastal-wilderness-experience"
+}
+
+can you insert it in my code for me on one line.
+
+
+====================================================================================================
+
+Hike 28: Full Grampians Peaks Trail
+
+Find the best route geometry you can for this Australian multi-day hike. Prioritise official park or trail sources first. If an official GPX, KML, GeoJSON, map guide, camp sequence, daily stage plan, route description, huts, beaches, passes, camps, or trailheads exist, use them. If exact downloadable geometry does not exist, reconstruct the route from the most authoritative sources you can find.
+
+Use this process:
+1. Identify the exact named start location and exact named finish location for the walk.
+2. Find the exact start and finish coordinates from official or highly authoritative sources whenever possible.
+3. Find intermediate waypoint-style coordinates or named locations along the walk in hiking order.
+4. Build the route by connecting those real points along the actual walking corridor.
+5. Prefer exact route anchors and official waypoint locations over broad visual approximation.
+
+Before returning the answer, do an internal quality check:
+- confirm the route truly starts at the named start location
+- confirm the route truly ends at the named finish location
+- confirm the line follows the intended coast, ridge, valley, or track corridor rather than a broad shortcut
+- if the route still looks like a rough corridor, refine it before answering
+
+Return JSON only in exactly this shape:
+
+{
+  "id": "same hike id",
+  "verified_start": "name of exact start place used",
+  "verified_finish": "name of exact finish place used",
+  "route_quality": "short description like Official GPX-derived or Estimated from official itinerary",
+  "route_source": "main source url",
+  "supporting_sources": ["url1", "url2"],
+  "route_notes": "1-2 sentence explanation of how the route was built",
+  "route": [[lat, lng], [lat, lng], [lat, lng]]
+}
+
+Rules:
+- The id must exactly match the hike id.
+- The route must be in hiking order from start to finish.
+- Aim for about one point every 500 m.
+- Start by locking the exact start and finish points before shaping the middle of the route.
+- The first route coordinate must be the verified start point, you need to get this point exactly on or you will have fucked up the entire route and i would be very disappointed and have to go back in a prompt you.
+- The last route coordinate must also be exactly on point or ill also kill you.
+- The route must pass through real named intermediate locations in the correct order whenever those are known.
+- In route_notes, explicitly state the exact named start used and the exact named finish used.
+- In route_notes, explicitly state the key intermediate named locations used to shape the route.
+- Prefer many smaller shape-following segments over a few broad diagonal segments.
+- Do not smooth over major bends, headlands, beaches, ridgelines, or obvious turns in the route.
+- Do not guess a broad corridor if the exact endpoints are known.
+- Use official waypoint-style coordinates if they exist.
+- Keep the route aligned to the actual walking corridor.
+- If exact endpoints are known but the returned first or last coordinate does not match them closely, revise the route before answering.
+- Do not return markdown.
+- Do not wrap the JSON in backticks.
+
+Here is the hike:
+{
+  "id": "full-grampians-peaks-trail",
+  "name": "Full Grampians Peaks Trail",
+  "state": "VIC",
+  "days_min": 13,
+  "days_max": 13,
+  "distance_km": 160,
+  "lat": -37.168,
+  "lng": 142.526,
+  "location": "Mt Zero to Dunkeld, Grampians (Gariwerd)",
+  "region": "Grampians",
+  "description": "The full 13-day Grampians Peaks Trail traversing the entire mountain spine of Gariwerd.",
+  "source": "https://www.parks.vic.gov.au/places-to-see/parks/grampians-national-park/things-to-do/grampians-peaks-trail/the-full-grampians-peaks-trail"
+}
+
+can you insert it in my code for me on one line.
+
+
+====================================================================================================
+
+Hike 29: Wilsons Prom Southern Circuit
+
+Find the best route geometry you can for this Australian multi-day hike. Prioritise official park or trail sources first. If an official GPX, KML, GeoJSON, map guide, camp sequence, daily stage plan, route description, huts, beaches, passes, camps, or trailheads exist, use them. If exact downloadable geometry does not exist, reconstruct the route from the most authoritative sources you can find.
+
+Use this process:
+1. Identify the exact named start location and exact named finish location for the walk.
+2. Find the exact start and finish coordinates from official or highly authoritative sources whenever possible.
+3. Find intermediate waypoint-style coordinates or named locations along the walk in hiking order.
+4. Build the route by connecting those real points along the actual walking corridor.
+5. Prefer exact route anchors and official waypoint locations over broad visual approximation.
+
+Before returning the answer, do an internal quality check:
+- confirm the route truly starts at the named start location
+- confirm the route truly ends at the named finish location
+- confirm the line follows the intended coast, ridge, valley, or track corridor rather than a broad shortcut
+- if the route still looks like a rough corridor, refine it before answering
+
+Return JSON only in exactly this shape:
+
+{
+  "id": "same hike id",
+  "verified_start": "name of exact start place used",
+  "verified_finish": "name of exact finish place used",
+  "route_quality": "short description like Official GPX-derived or Estimated from official itinerary",
+  "route_source": "main source url",
+  "supporting_sources": ["url1", "url2"],
+  "route_notes": "1-2 sentence explanation of how the route was built",
+  "route": [[lat, lng], [lat, lng], [lat, lng]]
+}
+
+Rules:
+- The id must exactly match the hike id.
+- The route must be in hiking order from start to finish.
+- Aim for about one point every 500 m.
+- Start by locking the exact start and finish points before shaping the middle of the route.
+- The first route coordinate must be the verified start point, you need to get this point exactly on or you will have fucked up the entire route and i would be very disappointed and have to go back in a prompt you.
+- The last route coordinate must also be exactly on point or ill also kill you.
+- The route must pass through real named intermediate locations in the correct order whenever those are known.
+- In route_notes, explicitly state the exact named start used and the exact named finish used.
+- In route_notes, explicitly state the key intermediate named locations used to shape the route.
+- Prefer many smaller shape-following segments over a few broad diagonal segments.
+- Do not smooth over major bends, headlands, beaches, ridgelines, or obvious turns in the route.
+- Do not guess a broad corridor if the exact endpoints are known.
+- Use official waypoint-style coordinates if they exist.
+- Keep the route aligned to the actual walking corridor.
+- If exact endpoints are known but the returned first or last coordinate does not match them closely, revise the route before answering.
+- Do not return markdown.
+- Do not wrap the JSON in backticks.
+
+Here is the hike:
+{
+  "id": "wilsons-prom-southern-circuit",
+  "name": "Wilsons Prom Southern Circuit",
+  "state": "VIC",
+  "days_min": 3,
+  "days_max": 5,
+  "distance_km": 60,
+  "lat": -39.031,
+  "lng": 146.322,
+  "location": "Wilsons Promontory National Park",
+  "region": "Gippsland",
+  "description": "A classic Southern Prom overnight circuit through rainforest, beaches and remote campsites.",
+  "source": "https://www.parks.vic.gov.au/places-to-see/parks/wilsons-promontory-national-park/where-to-stay/"
+}
+
+can you insert it in my code for me on one line.
